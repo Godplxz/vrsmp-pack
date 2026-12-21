@@ -5,19 +5,19 @@
     "",
     "&6Módulo de Carga:&r o porão cresce de 1 para 3 fileiras. &6Módulo de Piloto Automático:&r define o destino no próprio módulo e a nave voa sozinha, e o módulo de pouso para de abrir crateras. &6Motor a Hidrogênio:&r troca o motor de Combustível para Hidrogênio (esvazie o tanque antes). &6Módulo de Escudo:&r escudos térmicos no casco.",
     "",
-    "A maioria dos módulos é fabricada com desh, um metal lunar, ou encontrada nos baús da Esfera Lunar. A gente volta a essa prateleira depois do primeiro pouso.",
+    "A maioria dos módulos é fabricada com desh, um metal lunar, ou encontrada nos baús da Esfera Lunar. A gente volta a essa prateleira depois do primeiro pouso."
   ],
   "quest.677608F2F0A93B44.title": "TIREM ESSA COISA DE MIM",
   "task.6E1A455DD4C07359.title": "Conhecer o catálogo de módulos do foguete",
   "quest.44DF48BE87ACCC94.quest_desc": [
     "Escolha &6Órbita da Terra&r na tela de destinos e o módulo de pouso deixa você no lugar mais rarefeito que dá pra alcançar: gravidade 0,5, menos 270 graus, nada de ar. O planeta enche o céu inteiro embaixo, e nada vive aqui além do que a gente trouxer.",
     "",
-    "Vá com o traje completo e oxigênio carregado. Também não tem chão pra pisar, não até a gente construir um. Esse céu negro é o único lugar da galáxia onde dá pra erguer uma estação espacial.",
+    "Vá com o traje completo e oxigênio carregado. Também não tem chão pra pisar, não até a gente construir um. Esse céu negro é o único lugar da galáxia onde dá pra erguer uma estação espacial."
   ],
   "quest.12058BED6DA0F944.quest_desc": [
     "Oito lingotes só pra começar, e isso é só a ponta. O corpo do foguete sozinho consome oito, e quase toda máquina que a gente monta pede mais alguns.",
     "",
-    "Funda o Titânio Bruto numa fornalha ou alto-forno. Enquanto o metal esquenta, adiante a leitura: existem blocos de revestimento, lajes, escadas e pilares pra quando a sua base merecer cara de centro de lançamento.",
+    "Funda o Titânio Bruto numa fornalha ou alto-forno. Enquanto o metal esquenta, adiante a leitura: existem blocos de revestimento, lajes, escadas e pilares pra quando a sua base merecer cara de centro de lançamento."
   ],
   "quest.5E451F5E0515D769.title": "Revestimento para a Plataforma",
   "quest.1AB510AAA30320FF.title": "Derrubar a Guardiã",
@@ -30,19 +30,19 @@
     "",
     "O aldeão evoluído é o mais perigoso: aura de infecção até 4 blocos a cada 1,5 segundos, e golpes que empilham Fraqueza e Lentidão por cima da infecção. Só a vacina deixa essa luta segura.",
     "",
-    "Um progresso oficial confirma o livro completo.",
+    "Um progresso oficial confirma o livro completo."
   ],
   "task.58F10D7631196A8C.title": "Ler sobre o próximo mundo",
   "quest.0A599B4386B91DFB.quest_desc": [
     "Petróleo não é um bloco que a gente cava, é uma reserva escondida dentro do próprio chunk. Mais ou menos um chunk em cada 32 guarda uma jazida, de 10 a 50.000 mB, e toda jazida é &lfinita&r: uma vez drenada, acabou.",
     "",
-    "Dá pra achar lagos de petróleo na superfície e no subsolo enquanto explora também, mas o suprimento constante é uma Bomba de Extração num chunk confirmado. Primeiro a gente precisa da ferramenta que enxerga o subsolo.",
+    "Dá pra achar lagos de petróleo na superfície e no subsolo enquanto explora também, mas o suprimento constante é uma Bomba de Extração num chunk confirmado. Primeiro a gente precisa da ferramenta que enxerga o subsolo."
   ],
   "task.30BBCDD9881F8916.title": "Entender como o módulo de pouso funciona",
   "quest.2045DBD6D4235282.quest_desc": [
     "A Lua tem vilas: estruturas de verdade onde &6Alienígenas&r vivem e trabalham. Eles assumem a aparência do bioma e uma das treze profissões, e cada profissão tem a &lprópria tabela de trocas&r, nada parecido com o que um aldeão da Terra oferece.",
     "",
-    "São pacíficos, se reproduzem como aldeões, não precisam de oxigênio e não pegam a infecção. Entre numa vila e dê uma olhada. As mercadorias daqui já valem a viagem.",
+    "São pacíficos, se reproduzem como aldeões, não precisam de oxigênio e não pegam a infecção. Entre numa vila e dê uma olhada. As mercadorias daqui já valem a viagem."
   ],
   "task.3C2D07F7A7BF4C68.title": "Confirmar que os marcos do programa estão concluídos",
   "quest.1A84E9EE32AD3A1A.title": "O Cômodo que Respira",
@@ -50,12 +50,12 @@
   "quest.2CACC7F66C876699.quest_desc": [
     "O bioma &6Lago Azul Lunar&r acumula um fluido que definitivamente não é água: o &6Líquido Azul&r. Cardumes de &6Peixe Azul&r nadam nele tranquilos, de três a sete por vez, e não existem em nenhum outro lugar.",
     "",
-    "Recolha um pouco do líquido enquanto estiver aqui; um lago estranho desses vale um balde de amostra. Os peixes soltam &6Plasma Azul&r, ingrediente da vacina e o coração do Painel de Luz Estelar. Traga um plasma agora.",
+    "Recolha um pouco do líquido enquanto estiver aqui; um lago estranho desses vale um balde de amostra. Os peixes soltam &6Plasma Azul&r, ingrediente da vacina e o coração do Painel de Luz Estelar. Traga um plasma agora."
   ],
   "quest.4CD31646E6B7D364.quest_desc": [
     "A &6Bomba de Água&r vai &lexatamente em cima&r de um bloco de água fonte. Não ao lado, não embaixo. A cada ciclo ela engole a fonte, guarda 1.000 mB e empurra a água pela face de cima pra um tubo.",
     "",
-    "Como a fonte é consumida, monte a bomba sobre uma nascente infinita pra água voltar e ela nunca secar. Custa 1.500 FE a cada 1.000 mB bombeados.",
+    "Como a fonte é consumida, monte a bomba sobre uma nascente infinita pra água voltar e ela nunca secar. Custa 1.500 FE a cada 1.000 mB bombeados."
   ],
   "quest.229852EBBD2B964A.title": "Aprendendo a Voar",
   "quest.4D35E1719A092E9E.title": "Soltando o Manche",
@@ -65,19 +65,19 @@
     "As missões fora do caminho principal são &bopcionais&r. Elas rendem mais história do que recursos, e nada adiante fica esperando por elas.",
     "",
     "",
-    "&8&lNota:&r visitas de dimensão e progressos só contam depois que a missão é acompanhada pelo seu livro. Se você já voou antes de abrir este capítulo, algumas missões podem pedir uma nova viagem.&r",
+    "&8&lNota:&r visitas de dimensão e progressos só contam depois que a missão é acompanhada pelo seu livro. Se você já voou antes de abrir este capítulo, algumas missões podem pedir uma nova viagem.&r"
   ],
   "quest.05071EBC1C9D0E2B.title": "Checagem Pré-Voo",
   "quest.6F973629788228BA.quest_subtitle": "Uma bancada, três oficinas",
   "quest.05071EBC1C9D0E2B.quest_desc": [
     "Três coisas antes da contagem. &lCombustível:&r o tanque leva 3.000 mB e cada decolagem queima 1.000; um balde ou célula de Combustível no slot soma 1.000 por vez. &lCéu livre:&r o foguete se recusa a partir se algo bloquear o ar acima da plataforma. &lCarga:&r o que estiver no porão pousa com você.",
     "",
-    "Embarque e acione o motor quando estiver pronto, que a contagem de 10 segundos começa. A 400 blocos de altura a tela de destinos abre e você escolhe um mundo.",
+    "Embarque e acione o motor quando estiver pronto, que a contagem de 10 segundos começa. A 400 blocos de altura a tela de destinos abre e você escolhe um mundo."
   ],
   "quest.6D7658B44ADF9D32.quest_desc": [
     "Não existe fio energizado nesse sistema, só reservatórios. Geradores, máquinas e bancos de energia guardam o próprio FE, e os cabos só movem carga da reserva mais cheia pra mais vazia.",
     "",
-    "É por isso que a base sobrevive a um gerador apagado, e por que a solução pra uma base lenta nunca é um cabo mais grosso: é mais geração, ou uma reserva maior.",
+    "É por isso que a base sobrevive a um gerador apagado, e por que a solução pra uma base lenta nunca é um cabo mais grosso: é mais geração, ou uma reserva maior."
   ],
   "quest.15961D434AF37681.title": "O Gerador Pesado",
   "quest.52860AE90D8D294A.quest_desc": [
@@ -85,7 +85,7 @@
     "",
     "A AURA, a assistente do traje, confirma o seu pouso e fica de olho em você daqui em diante. Cuidado com os pulos: tudo cai mais devagar, o que é uma diversão até a viagem de volta fazer a Terra parecer duas vezes mais pesada.",
     "",
-    "Fique perto do módulo de pouso até o traje mostrar serviço. Depois olhe em volta: esse deserto cinza é o coração de recursos do programa inteiro.",
+    "Fique perto do módulo de pouso até o traje mostrar serviço. Depois olhe em volta: esse deserto cinza é o coração de recursos do programa inteiro."
   ],
   "task.3A88F2FE55F92F31.title": "Sobreviver a um turno de trabalho em órbita aberta",
   "quest.46C06EC4085C06DA.title": "Ar pelo Corredor",
@@ -95,12 +95,12 @@
     "",
     "Lá dentro tem a &6Wiki&r completa de cada máquina e criatura, um leitor de &6Cartões SD&r com os registros que as missões anteriores deixaram, o app &6Planetas&r com dados de gravidade e atmosfera, e &6Estatísticas&r da missão.",
     "",
-    "Agache e clique num bloco, ou solte um item sobre o Tabulete no inventário, e ele pula direto pra página. Na dúvida, consulte.",
+    "Agache e clique num bloco, ou solte um item sobre o Tabulete no inventário, e ele pula direto pra página. Na dúvida, consulte."
   ],
   "quest.6CF267EBB35D9A3E.quest_desc": [
     "O programa antes do nosso deixou equipamento pela Terra inteira: &6satélites&r caídos e &6bases de operação&r que comandavam a quarentena. O livro marca um satélite nesta missão; as bases são exploração extra. Os baús guardam cartões SD, registros de rastreamento, diretrizes de comando, até as requisições dos carregamentos de mel que ninguém entendia.",
     "",
-    "Uma diretriz de base dizia: manter os esporos fora da Terra, manter os pesquisadores vivos. Dá pra imaginar como as duas metades disso terminaram.",
+    "Uma diretriz de base dizia: manter os esporos fora da Terra, manter os pesquisadores vivos. Dá pra imaginar como as duas metades disso terminaram."
   ],
   "quest.6E978651BF338940.quest_subtitle": "Treine aqui, respire lá",
   "quest.4ECDD8F37D2492DF.title": "Nave com Pintura Nova",
@@ -110,7 +110,7 @@
     "",
     "Em repouso você respira 1 mB por segundo. Correr dobra isso e voar de propulsor quadruplica, então um voo longo se paga em ar além de combustível.",
     "",
-    "Recarregue o capacete num Distribuidor de Oxigênio, ou despeje uma célula de fluido com oxigênio segurando ela na mão. Respirar funciona até debaixo d'água.",
+    "Recarregue o capacete num Distribuidor de Oxigênio, ou despeje uma célula de fluido com oxigênio segurando ela na mão. Respirar funciona até debaixo d'água."
   ],
   "task.0F1468703FF801E7.title": "Fazer uma troca com um Alienígena",
   "quest.169C28DB19A26128.quest_desc": [
@@ -118,7 +118,7 @@
     "",
     "&lSem piloto automático ele bate com força suficiente pra abrir cratera&r, então pouse longe de qualquer coisa que você goste. Com um Módulo de Piloto Automático instalado, ele desce suave.",
     "",
-    "Esvazie ele à mão ou deixe um Descarregador de Carga tirar tudo. E traga o foguete de volta com você se o plano incluir voltar pra casa.",
+    "Esvazie ele à mão ou deixe um Descarregador de Carga tirar tudo. E traga o foguete de volta com você se o plano incluir voltar pra casa."
   ],
   "quest.1FBB699895BACDE6.title": "Primeiros Watts",
   "quest.421A0A4DA0A18F51.title": "Ar nas Costas",
@@ -127,7 +127,7 @@
     "",
     "Pense neste capítulo como o nosso plano de voo. Seguindo a linha principal, cada sistema é explicado uma máquina por vez. As missões laterais são opcionais e nunca bloqueiam o caminho.",
     "",
-    "Clique numa missão pra ler o briefing. Mãos à obra.",
+    "Clique numa missão pra ler o briefing. Mãos à obra."
   ],
   "quest.4CD31646E6B7D364.title": "Tirando Água",
   "quest.287BA93731FEC83F.title": "Lendo o Inimigo",
@@ -139,19 +139,19 @@
     "",
     "O oxigênio só é gasto por criatura que respira, 1 mB a cada atualização. Um cômodo vazio custa só os 15 FE da atualização.",
     "",
-    "{image:atm:textures/questpics/stellaris/oxygen_distributor.png width:160 height:160 align:center}",
+    "{image:atm:textures/questpics/stellaris/oxygen_distributor.png width:160 height:160 align:center}"
   ],
   "quest.538E11C948B4BB25.title": "Duro Como Prego",
   "quest.4ECDD8F37D2492DF.quest_desc": [
     "Nem todo módulo é maquinário. As &6Aparências&r repintam o casco: Galáxia, Gelo ou Militar. Os &6Modelos de Foguete&r remodelam a nave inteira: Minúsculo, Pequeno e Grande.",
     "",
-    "Esta missão quer o &6Modelo Minúsculo de Foguete&r: sai barato, só ferro e um cone do nariz, enquanto silhuetas maiores pedem titânio e desh. Pura estética, e vale a pena no dia do lançamento.",
+    "Esta missão quer o &6Modelo Minúsculo de Foguete&r: sai barato, só ferro e um cone do nariz, enquanto silhuetas maiores pedem titânio e desh. Pura estética, e vale a pena no dia do lançamento."
   ],
   "quest.5D73AFF145322C4D.title": "Derramando o Concreto",
   "quest.1AD93FB86F93CCB6.quest_desc": [
     "A receita que a pesquisa finalmente soletra pra gente: um &6Frasco de Mel&r, um &6Plasma Azul&r dos peixes do lago, um &6Dente de Parasita Lunar&r e um &6Agregado de Espinhos de Rastejante Lunar&r. Uma parte cura, três partes lua.",
     "",
-    "Combine tudo na aba &6Vacina&r do Laboratório. O dente sai de parasitas mortos uma vez em cinco mais ou menos, o agregado cai da Mãe Rastejante e tá nos baús da esfera dela, o plasma vem dos peixes azuis e o mel vem de casa.",
+    "Combine tudo na aba &6Vacina&r do Laboratório. O dente sai de parasitas mortos uma vez em cinco mais ou menos, o agregado cai da Mãe Rastejante e tá nos baús da esfera dela, o plasma vem dos peixes azuis e o mel vem de casa."
   ],
   "quest.34920FBD01F40072.title": "Sombra na Parede da Cratera",
   "quest.677608F2F0A93B44.quest_desc": [
@@ -159,24 +159,24 @@
     "",
     "Leite não resolve. A única saída é a vacina, e é por isso que o laboratório importa. Se você for marcado por um, essa missão registra, e é um bom motivo pra ler adiante sobre a cura.",
     "",
-    "Nota de campo dos túneis: eles caçam por calor e som, mel queima eles, frio retarda. Não deixe encostarem em pele nua.",
+    "Nota de campo dos túneis: eles caçam por calor e som, mel queima eles, frio retarda. Não deixe encostarem em pele nua."
   ],
   "quest.5E451F5E0515D769.quest_desc": [
     "Foguete não decola da terra. Oito &6Blocos de Revestimento de Titânio&r em anel viram a plataforma de lançamento, então forje eles agora e guarde.",
     "",
-    "O mesmo revestimento vem em lajes, escadas e pilares, e depois em desh e ferro, caso um hangar precise de um piso à altura da nave.",
+    "O mesmo revestimento vem em lajes, escadas e pilares, e depois em desh e ferro, caso um hangar precise de um piso à altura da nave."
   ],
   "quest.292BE01E4FC2D031.title": "Ficou Pior",
   "quest.421A0A4DA0A18F51.quest_subtitle": "O módulo mais importante da galáxia",
   "quest.35D032B681A0C5F6.quest_desc": [
     "A dica do planejador sempre lista o que uma estação pede. Pra &6Estação Pequena&r: 16 blocos de titânio, 24 lingotes de desh, 12 de silício, 32 blocos de ferro, uma antena, 48 de quartzo liso, 32 de revestimento de titânio e 32 de vidro. A Média quase dobra, a Grande triplica a ambição.",
     "",
-    "O desh vem da Lua, então uma estação é projeto pra &ldepois&r do primeiro pouso, não antes. Junte a pilha, planeje o projeto e leve tudo no porão do foguete.",
+    "O desh vem da Lua, então uma estação é projeto pra &ldepois&r do primeiro pouso, não antes. Junte a pilha, planeje o projeto e leve tudo no porão do foguete."
   ],
   "quest.0D8A53E286DEAA48.quest_desc": [
     "As cartas celestes da Companhia já pintam &6Marte&r no horizonte, e o manipulador de gravidade até tem um ajuste pronto pra ele. Só que o corredor de voo não tá aberto, não existe dimensão marciana nesta versão.",
     "",
-    "Trate o ponto vermelho como promessa, não como destino. Quando a Companhia terminar as cartas, este capítulo vai ter um lugar novo pra apontar o foguete.",
+    "Trate o ponto vermelho como promessa, não como destino. Quando a Companhia terminar as cartas, este capítulo vai ter um lugar novo pra apontar o foguete."
   ],
   "quest.538133FC5D656547.quest_desc": [
     "A &6Bomba de Extração&r extrai óleo em qualquer ponto dentro de um chunk confirmado; o lugar exato dentro do chunk não importa. Dê energia a ela e ela tira 5 mB por tick a 30 FE por mB, 150 FE/t enquanto bombeia, e a interface mostra quanto ainda resta embaixo.",
@@ -185,44 +185,44 @@
     "",
     "&lCuidado ao mudar de lugar:&r quebrar a bomba devolve tudo menos a broca. Escolha o ponto uma vez e deixe ela trabalhar.",
     "",
-    "{image:atm:textures/questpics/stellaris/pumpjack.png width:160 height:160 align:center}",
+    "{image:atm:textures/questpics/stellaris/pumpjack.png width:160 height:160 align:center}"
   ],
   "quest.169C28DB19A26128.title": "Aterrissar é a Parte Difícil",
   "quest.52DD11B192F6C7D9.quest_desc": [
     "A Lua não é uma paisagem só, são cinco: o Deserto Lunar, as Crateras Lunares onde fica a maioria das ruínas, a Floresta Lunar, a Floresta Queimada marcada pelo fogo, e o estranho Lago Azul Lunar.",
     "",
-    "Caminhe até pisar na floresta e no campo de crateras. A floresta tem bicho próprio, e nenhum é amigável depois de escurecer.",
+    "Caminhe até pisar na floresta e no campo de crateras. A floresta tem bicho próprio, e nenhum é amigável depois de escurecer."
   ],
   "quest.664B2D0030C54D75.quest_desc": [
     "Nem todo minério sai de uma mina. &6Meteoritos&r caídos marcam a superfície do mundo, e os maiores pontos de impacto escondem veios de &6Novita&r, um metal que nenhuma rocha terrestre tem.",
     "",
-    "Funda os pedaços brutos em lingotes. Só uma máquina pede novita, e ela só faz sentido sob um céu noturno sem ar. Guarde alguns lingotes pra depois.",
+    "Funda os pedaços brutos em lingotes. Só uma máquina pede novita, e ela só faz sentido sob um céu noturno sem ar. Guarde alguns lingotes pra depois."
   ],
   "quest.52860AE90D8D294A.quest_subtitle": "A Lua",
   "quest.56240DD5B0414A39.quest_desc": [
     "A Lua não é vazia. A superfície, os lagos e as ruínas têm moradores. Alguns inofensivos, outros nem tanto.",
     "",
-    "A &6Wiki&r do Tabulete tem uma seção de Criaturas com um render 3D de cada um; consulte antes de sair brigando. A fileira de caçadas abaixo cobre os que você vai encontrar de verdade.",
+    "A &6Wiki&r do Tabulete tem uma seção de Criaturas com um render 3D de cada um; consulte antes de sair brigando. A fileira de caçadas abaixo cobre os que você vai encontrar de verdade."
   ],
   "quest.5D73AFF145322C4D.quest_desc": [
     "Posicione a &6Plataforma de Lançamento de Foguetes&r e a estrutura 3x3 inteira se monta de uma vez; quebre o centro e ela desmonta de volta.",
     "",
     "A plataforma aceita dois upgrades, os dois instalados clicando no centro: as &6Torres da Plataforma de Lançamento&r pra silhueta completa de dia de lançamento (não mudam nada além do visual, e só existem como saque na Lua), e uma &6Antena&r, que registra a plataforma como ponto de pouso.",
     "",
-    "Um Descarregador de Carga ao lado esvazia o módulo de pouso sempre que um voo volta pra casa.",
+    "Um Descarregador de Carga ao lado esvazia o módulo de pouso sempre que um voo volta pra casa."
   ],
   "quest.6F973629788228BA.title": "A Estação de Engenharia",
   "task.632C3F360E035BE0.title": "Usar a Vacina e ganhar imunidade permanente",
   "quest.287BA93731FEC83F.quest_desc": [
     "Rode as análises até desbloquear o estágio 4, que é quando a pesquisa revela o último ingrediente da vacina. Prepare-se pra queimar várias células cheias; cada estágio consome centenas de parasitas.",
     "",
-    "Cada estágio também te entrega um cartão SD. Os cartões do laboratório contam a história do programa de vacinas melhor que qualquer briefing, então leia-os no Tabulete entre uma rodada e outra.",
+    "Cada estágio também te entrega um cartão SD. Os cartões do laboratório contam a história do programa de vacinas melhor que qualquer briefing, então leia-os no Tabulete entre uma rodada e outra."
   ],
   "quest.36862D1C576AB952.quest_subtitle": "Relatório de missão",
   "quest.42AE42F63D04D8C7.quest_desc": [
     "A ordem de evacuação menciona um transporte que nunca saiu da plataforma. Alguém virou monstro no porão e rasgou as linhas de combustível. A &6nave destruída&r ainda repousa onde caiu no regolito.",
     "",
-    "Percorra os destroços de arma em punho: as naves mortas criam os próprios monstros. Qualquer carga que sobrou é saque pra quem ler a caixa-preta.",
+    "Percorra os destroços de arma em punho: as naves mortas criam os próprios monstros. Qualquer carga que sobrou é saque pra quem ler a caixa-preta."
   ],
   "quest.04229666DE83F5D1.title": "Entre o Ferro e o Diamante",
   "quest.532BADA61C869F51.quest_desc": [
@@ -232,7 +232,7 @@
     "",
     "Comer exige as duas mãos: segure a lata e uma bebida, uma garrafa de água serve, e clique com o direito.",
     "",
-    "{image:atm:textures/questpics/stellaris/vacuumator.png width:160 height:160 align:center}",
+    "{image:atm:textures/questpics/stellaris/vacuumator.png width:160 height:160 align:center}"
   ],
   "quest.1AD93FB86F93CCB6.quest_subtitle": "Estágio 4 concluído",
   "task.31BA5662B5780115.title": "Conheça a fauna lunar",
@@ -241,30 +241,30 @@
     "",
     "A receita é a mais exótica do programa: plasma azul, desh e novita. Um ingrediente do lago, um da rocha profunda, um de uma cratera de meteorito lá de casa.",
     "",
-    "Ele também carrega itens no slot, que nem o irmão.",
+    "Ele também carrega itens no slot, que nem o irmão."
   ],
   "quest.03647D3F914AEF7A.quest_desc": [
     "Coloque o projeto planejado &lem qualquer slot do inventário do foguete&r, voe até a Órbita da Terra e aperte &6Construir Estação Espacial&r. A estrutura se ergue ao redor do local de pouso. Mesmo uma estação pequena já tem vários cômodos de casco.",
     "",
-    "Toda estação chega com uma antena já instalada, então ela vira um ponto de pouso no momento em que existe. O livro não enxerga a estação subindo, então marque isto quando estiver de pé dentro dela.",
+    "Toda estação chega com uma antena já instalada, então ela vira um ponto de pouso no momento em que existe. O livro não enxerga a estação subindo, então marque isto quando estiver de pé dentro dela."
   ],
   "quest.16BF6F4CD96CDA92.quest_subtitle": "Seu melhor amigo é um tablet",
   "quest.7714D18235F1B346.quest_desc": [
     "Abra a aba &6Estação de Foguetes&r da Estação de Engenharia e monte a nave: cone do nariz em cima, oito lingotes de titânio no casco, quatro aletas nas laterais, motor embaixo.",
     "",
-    "Tire o item-foguete e a nave é sua. Clique no centro da plataforma com ele pra posicionar ela no ponto de lançamento.",
+    "Tire o item-foguete e a nave é sua. Clique no centro da plataforma com ele pra posicionar ela no ponto de lançamento."
   ],
   "quest.7FCD49FEAE1EAB87.quest_desc": [
     "O &6Módulo de Visão Noturna&r vai no capacete e enxerga no escuro sob demanda; uma tecla liga e desliga.",
     "",
-    "Ele roda na bateria do capacete, então disputa carga com o módulo Localizador de Petróleo e se desliga quando a bateria zera. Carregue o capacete no slot de item de um banco de energia, e lembra de completar antes de uma pesquisa em caverna.",
+    "Ele roda na bateria do capacete, então disputa carga com o módulo Localizador de Petróleo e se desliga quando a bateria zera. Carregue o capacete no slot de item de um banco de energia, e lembra de completar antes de uma pesquisa em caverna."
   ],
   "quest.78388E872EEB99B4.title": "AllRightsReserved",
   "quest.6CF267EBB35D9A3E.title": "Sinais de Antes",
   "quest.1E9E1E6667BB63BA.quest_desc": [
     "O &6Módulo de Carga&r triplica o porão do foguete: duas fileiras a mais de inventário que descem com você dentro do módulo de pouso.",
     "",
-    "Fabricado com desh, titânio e um baú, ou tirado do saque da Esfera Lunar. Também serve no Rover, onde soma as mesmas duas fileiras.",
+    "Fabricado com desh, titânio e um baú, ou tirado do saque da Esfera Lunar. Também serve no Rover, onde soma as mesmas duas fileiras."
   ],
   "quest.2CACC7F66C876699.title": "O Lago que Não É de Água",
   "quest.79CFFAB71C2DE2E3.title": "O Metal da Lua",
@@ -273,7 +273,7 @@
     "",
     "Dois truques que valem nota: ele carrega itens no slot de saída, e &lmantém a carga ao ser quebrado&r. Um banco cheio na mochila é uma linha de transmissão que você carrega pra um lugar sem nada.",
     "",
-    "{image:atm:textures/questpics/stellaris/power_bank.png width:160 height:160 align:center}",
+    "{image:atm:textures/questpics/stellaris/power_bank.png width:160 height:160 align:center}"
   ],
   "quest.07F94736A736253E.quest_desc": [
     "Terra de cultivo comum é peso morto fora da Terra: a planta não cresce e nem pode ser plantada sem ar. A &6Fazenda Espacial&r ignora tudo isso e cresce no próprio relógio interno.",
@@ -282,32 +282,32 @@
     "",
     "Uma fileira dessas é uma fazenda totalmente automática na Lua.",
     "",
-    "{image:atm:textures/questpics/stellaris/space_farm.png width:160 height:160 align:center}",
+    "{image:atm:textures/questpics/stellaris/space_farm.png width:160 height:160 align:center}"
   ],
   "quest.36862D1C576AB952.title": "O Programa Resiste",
   "quest.538E11C948B4BB25.quest_subtitle": "Titânio, a espinha dorsal",
   "quest.34920FBD01F40072.quest_desc": [
     "A &6Sombra de Luna&r caça nas florestas lunares depois de escurecer. É rápida, é silenciosa, e é o motivo de uma caminhada noturna na mata lunar ser má ideia.",
     "",
-    "Leve uma arma de verdade; golpes leves só ricocheteiam. Cace uma pra riscar ela do livro da Companhia.",
+    "Leve uma arma de verdade; golpes leves só ricocheteiam. Cace uma pra riscar ela do livro da Companhia."
   ],
   "quest.04229666DE83F5D1.quest_desc": [
     "O titânio rende um conjunto completo de ferramentas, espada inclusa, que fica bem entre ferro e diamante: 1.200 de durabilidade, velocidade de mineração 6,0 e encantabilidade 14.",
     "",
-    "Não é obrigatório pra missão, mas uma picareta de titânio é um belo jeito do minério pagar a própria escavação.",
+    "Não é obrigatório pra missão, mas uma picareta de titânio é um belo jeito do minério pagar a própria escavação."
   ],
   "quest.72BB2D762D384F85.title": "Levantamento do Regolito",
   "quest.407BDA43FF92727D.quest_desc": [
     "Estação espacial não se constrói bloco a bloco, ela é &lplanejada&r. A receita do plano é papel e titânio: quatro folhas em volta de um lingote viram um &6Projeto de Estação Espacial&r em branco.",
     "",
-    "Na aba &6Planejador de Estação Espacial&r da Estação de Engenharia, escolha um dos três tamanhos, coloque os oito materiais exigidos na grade com o projeto em branco ao lado, aperte o botão uma vez pra conferir e outra pra planejar. O projeto planejado sai pronto pra voar.",
+    "Na aba &6Planejador de Estação Espacial&r da Estação de Engenharia, escolha um dos três tamanhos, coloque os oito materiais exigidos na grade com o projeto em branco ao lado, aperte o botão uma vez pra conferir e outra pra planejar. O projeto planejado sai pronto pra voar."
   ],
   "quest.283008E69A58F4EF.quest_desc": [
     "No fundo do laboratório profundo repousa o &6Coração de Luna&r: 550 de vida, inchado com cada colono que devorou. Duas vezes na luta ele se recusa a cair até revidar. Desvia golpes e flechas mirados na face, e o rugido dele dobra o dano e deixa infecção suspensa no ar.",
     "",
     "O raio dele é o que mata. Bata por trás, nunca fique na nuvem, e não deixe a luta durar mais que o seu oxigênio.",
     "",
-    "A Dra. Vey desceu até aqui com a última vacina pra acabar com isso na fonte. Ela não voltou. Termine a missão dela.",
+    "A Dra. Vey desceu até aqui com a última vacina pra acabar com isso na fonte. Ela não voltou. Termine a missão dela."
   ],
   "quest.5DB0AEE06DE7C6FF.title": "Fiação da Rede",
   "quest.11470E8D528AC363.title": "Um Ponto de Apoio com Ar",
@@ -317,27 +317,27 @@
     "",
     "Ele guarda uma reserva de 720.000 FE, então continua trabalhando entre um abastecimento e outro. Uma unidade de carvão rende cerca de 24.000 FE, um bloco umas dez vezes isso.",
     "",
-    "{image:atm:textures/questpics/stellaris/coal_generator.png width:160 height:160 align:center}",
+    "{image:atm:textures/questpics/stellaris/coal_generator.png width:160 height:160 align:center}"
   ],
   "quest.60A282BD8C9F15D4.quest_desc": [
     "O &6Descarregador de Carga&r fica ao lado da plataforma e faz o desembarque: quando um módulo de pouso toca o solo num raio de 5 blocos ele tira tudo, primeiro o foguete e os slots de combustível, depois a carga, um pacote por segundo.",
     "",
     "Gasta 1.500 FE por pacote e só procura um módulo novo quando os 30 slots dele estiverem vazios, então esvazie ele entre voos.",
     "",
-    "{image:atm:textures/questpics/stellaris/cargo_unloader.png width:160 height:160 align:center}",
+    "{image:atm:textures/questpics/stellaris/cargo_unloader.png width:160 height:160 align:center}"
   ],
   "quest.726DA92B721D8145.quest_desc": [
     "O &6Módulo Localizador de Petróleo&r monta a ferramenta de prospecção no seu capacete e nunca quebra, ao contrário da versão de mão.",
     "",
     "Os três níveis trocam largura por precisão: varredura de 5x5 chunks ao seu redor, 3x3 ou 1x1. A varredura ampla drena a bateria mais rápido; a estreita diz exatamente qual chunk furar.",
     "",
-    "Mesma bateria da visão noturna: carregue num banco de energia ou no slot de item de um painel solar.",
+    "Mesma bateria da visão noturna: carregue num banco de energia ou no slot de item de um painel solar."
   ],
   "quest.6522EC06CDD60743.title": "Rações para a Viagem",
   "quest.7F6D18BE0C43473A.quest_desc": [
     "Clique com a vacina na mão e ela faz duas coisas de uma vez: limpa a infecção que você já carrega e te deixa &lpermanentemente imune&r, então parasitas nunca mais te infectam.",
     "",
-    "Usar ela antes de concluir a pesquisa só rende um aviso de que você não tá pronto. Com a injeção tomada, a Lua deixa de ser zona de risco e vira local de trabalho.",
+    "Usar ela antes de concluir a pesquisa só rende um aviso de que você não tá pronto. Com a injeção tomada, a Lua deixa de ser zona de risco e vira local de trabalho."
   ],
   "quest.2045DBD6D4235282.title": "Não Estamos Sozinhos",
   "quest.538133FC5D656547.title": "Furando a Jazida",
@@ -348,7 +348,7 @@
     "",
     "Encadeie eles ao longo de um corredor ou de uma ala de estação e o espaço selado cresce sem limite total. Só que um desligado não soma nada, então reserve o FE.",
     "",
-    "{image:atm:textures/questpics/stellaris/oxygen_propagator.png width:160 height:160 align:center}",
+    "{image:atm:textures/questpics/stellaris/oxygen_propagator.png width:160 height:160 align:center}"
   ],
   "quest.5289EAB23C1BBA9C.title": "Contenção de Espécimes",
   "quest.2CBA0B7B5FB779D1.title": "&bStellaris: Da Terra às Estrelas",
@@ -356,24 +356,24 @@
   "quest.772596DD6F46294E.quest_desc": [
     "O &6Liquidificador&r tritura até nove tipos de ingrediente num produto novo. Ligue ele à rede, solte os materiais em qualquer posição da grade 3x3 e aperte &6Blend&r. Ele nunca liga sozinho, então nada parado na grade some por acidente.",
     "",
-    "Também funciona como bancada de receitas sem formato ligada na tomada: toda receita sem formato roda aqui, além das receitas próprias dele. Um clique processa tudo que o slot de saída comportar.",
+    "Também funciona como bancada de receitas sem formato ligada na tomada: toda receita sem formato roda aqui, além das receitas próprias dele. Um clique processa tudo que o slot de saída comportar."
   ],
   "quest.538E11C948B4BB25.quest_desc": [
     "Tudo que a gente voa é feito de titânio. O minério se esconde abaixo de Y=32 na superfície, inclusive nas camadas de ardosiabissal, e, como a gente descobre depois, também na Lua.",
     "",
-    "Cave e traga &6Titânio Bruto&r. Ele funde como qualquer outro minério: cada pedaço vira um lingote.",
+    "Cave e traga &6Titânio Bruto&r. Ele funde como qualquer outro minério: cada pedaço vira um lingote."
   ],
   "quest.67B4306849958734.quest_desc": [
     "Dois módulos pertencem só ao Rover: o &6Módulo de Tanque do Rover&r dobra a reserva pra 6.000 mB, e o &6Módulo de Velocidade do Rover&r multiplica a velocidade máxima por 1,5. É o de velocidade que esta missão confere; o de tanque é um brinde pro mesmo Rover.",
     "",
-    "Os dois só saem no saque da Esfera Lunar, junto do módulo de carga e do motor a hidrogênio que o Rover divide com o foguete. Instale na aba Melhoria como os demais, e esvazie o tanque antes de trocar de motor.",
+    "Os dois só saem no saque da Esfera Lunar, junto do módulo de carga e do motor a hidrogênio que o Rover divide com o foguete. Instale na aba Melhoria como os demais, e esvazie o tanque antes de trocar de motor."
   ],
   "quest.42AE42F63D04D8C7.title": "Destroços do Transporte",
   "task.5F3BA847E2E1BDEC.title": "Varrer chunks até achar petróleo",
   "quest.6E978651BF338940.quest_desc": [
     "Antes de confiar no sistema na Lua, prove ele em casa: feche um cômodo, ligue o distribuidor, alimente ele com oxigênio e leia a linha de status na interface.",
     "",
-    "Se ele recusar, a mensagem diz o motivo: vazamento pro céu, cômodo grande demais, sem oxigênio, sem energia. Corrija o que ele indicar e a luz fica verde. Quando um cômodo respira, tochas, plantações e pessoas funcionam dentro dele.",
+    "Se ele recusar, a mensagem diz o motivo: vazamento pro céu, cômodo grande demais, sem oxigênio, sem energia. Corrija o que ele indicar e a luz fica verde. Quando um cômodo respira, tochas, plantações e pessoas funcionam dentro dele."
   ],
   "quest.43D44D7FC031A761.title": "Luz de Graça, Luz Lenta",
   "quest.664B2D0030C54D75.title": "Metal Caído do Céu",
@@ -383,32 +383,32 @@
   "quest.2673F444580FB511.quest_desc": [
     "O traje pelado não para nada; o &6Módulo de Proteção contra Dano&r é o que transforma ele em armadura. O nível 1 dá a uma peça a proteção do ferro, o 2 a do diamante, o 3 a da netherita.",
     "",
-    "Cada módulo cobre uma peça só, então um conjunto completo leva quatro. Instale conforme o orçamento: capacete e peitoral primeiro, que é onde as porradas chegam.",
+    "Cada módulo cobre uma peça só, então um conjunto completo leva quatro. Instale conforme o orçamento: capacete e peitoral primeiro, que é onde as porradas chegam."
   ],
   "quest.6C561ECCEE2F268A.quest_desc": [
     "O peitoral carrega o propelente do traje, e esta missão pede o &6Módulo de Tanque de Diesel&r: 1.000, 2.000 ou 3.000 mB conforme o nível, alimentando o que as botas queimam. Comece pelo T1 que o livro pede; um &6Módulo de Tanque de Hidrogênio&r fica pra depois.",
     "",
-    "Encha com um balde ou célula do fluido correspondente. Escolha um combustível e fique com ele; um tanque só guarda um tipo por vez.",
+    "Encha com um balde ou célula do fluido correspondente. Escolha um combustível e fique com ele; um tanque só guarda um tipo por vez."
   ],
   "quest.52877BB0A9B1CD91.quest_desc": [
     "Nem toda vila aqui em cima manteve sua gente. As &6vilas destruídas&r ficam como foram deixadas, e as ruas delas pertencem aos &6Aldeões Parasitados Evoluídos&r, o que restou dos colonos.",
     "",
     "E esses caçam mesmo: vem atrás de você na hora, a aura infecta tudo num raio de 4 blocos a cada segundo e meio, e os golpes empilham Fraqueza e Lentidão por cima da infecção. Enfrente vacinado ou deixe eles em paz.",
     "",
-    "Revista as casas atrás de saque e cartões SD quando as ruas estiverem limpas.",
+    "Revista as casas atrás de saque e cartões SD quando as ruas estiverem limpas."
   ],
   "quest.62FD87644F52AFFF.title": "Cérebro num Casco",
   "quest.604EF496D82872ED.title": "A Pegada Antiga",
   "quest.1AC6C0AFAEAF8E2C.quest_desc": [
     "As &6Bagas Lunares&r crescem em trepadeiras penduradas nos biomas de floresta, um lanche fresquinho que não existe em nenhum outro lugar.",
     "",
-    "Uma flecha na trepadeira derruba elas. Lanche útil pra longa caminhada de volta, mas elas seguem a mesma regra de toda comida aqui fora: comer exige ar, ou uma lata selada.",
+    "Uma flecha na trepadeira derruba elas. Lanche útil pra longa caminhada de volta, mas elas seguem a mesma regra de toda comida aqui fora: comer exige ar, ou uma lata selada."
   ],
   "quest.41756307A29CB444.title": "Rodas para o Deserto",
   "quest.2FC0E94A3C2F4AD7.quest_desc": [
     "Dez segundos de barulho e o chão se afasta. A nave sobe até o planeta deixar de ser um lugar e virar um mapa, então a tela de destinos oferece a escolha: Órbita da Terra ou a Lua.",
     "",
-    "Pra onde a gente apontar primeiro, a nave faz o voo. O pouso é trabalho do módulo de descida, e ele não é gentil a menos que a gente tenha feito ele ser.",
+    "Pra onde a gente apontar primeiro, a nave faz o voo. O pouso é trabalho do módulo de descida, e ele não é gentil a menos que a gente tenha feito ele ser."
   ],
   "quest.29DD1B7695C09410.quest_subtitle": "As quatro peças, ou nenhuma",
   "quest.570B5ADAB67AF834.quest_desc": [
@@ -416,13 +416,13 @@
     "",
     "O hidrogênio sai pela face &ldireita&r da máquina, o oxigênio pela &lesquerda&r, mesma mania da refinaria. 10 mB de água viram 10 mB de hidrogênio e 5 mB de oxigênio por tick a 75 FE/t.",
     "",
-    "{image:atm:textures/questpics/stellaris/electrolyzer.png width:160 height:160 align:center}",
+    "{image:atm:textures/questpics/stellaris/electrolyzer.png width:160 height:160 align:center}"
   ],
   "quest.44DF48BE87ACCC94.title": "A Borda do Céu",
   "quest.513992733EAB2CB4.quest_desc": [
     "Tudo que é modular no programa melhora do mesmo jeito: item à esquerda na aba &6Melhoria&r da Estação de Engenharia, módulo no meio, item aprimorado à direita, conservando os módulos que já tinha.",
     "",
-    "Módulos do mesmo tipo se substituem, então instalar um nível maior atualiza o antigo em vez de empilhar. E cada peça do traje aceita só os módulos feitos pra ela: oxigênio e sensores no capacete, tanques no peitoral, propulsores nas botas.",
+    "Módulos do mesmo tipo se substituem, então instalar um nível maior atualiza o antigo em vez de empilhar. E cada peça do traje aceita só os módulos feitos pra ela: oxigênio e sensores no capacete, tanques no peitoral, propulsores nas botas."
   ],
   "quest.0A0A4FC4C933B5CC.quest_desc": [
     "O &6Laboratório&r é onde a infecção vira estudo em vez de sofrimento. Duas abas: &6Pesquisa&r e &6Vacina&r.",
@@ -431,18 +431,18 @@
     "",
     "O estágio 4 revela o último ingrediente da vacina. O estágio 5 só arquiva a papelada.",
     "",
-    "{image:atm:textures/questpics/stellaris/laboratory.png width:160 height:160 align:center}",
+    "{image:atm:textures/questpics/stellaris/laboratory.png width:160 height:160 align:center}"
   ],
   "quest.11470E8D528AC363.quest_desc": [
     "Hora de desempacotar a receita de casa: energia, eletrolisador, distribuidor. Um cômodo de pedra lunar selado com status verde é a primeira base de verdade aqui: um lugar pra ficar sem capacete, carregar o traje, deixar uma tocha acesa.",
     "",
-    "As mesmas regras da Terra, com apostas maiores: vede contra o céu, fique dentro de 3x3 chunks, alimente o oxigênio. Encadeie propagadores pelo corredor se a sua posição crescer pra uma ala de estação.",
+    "As mesmas regras da Terra, com apostas maiores: vede contra o céu, fique dentro de 3x3 chunks, alimente o oxigênio. Encadeie propagadores pelo corredor se a sua posição crescer pra uma ala de estação."
   ],
   "task.1D14E42603EAE6C3.title": "Aprender onde o petróleo se esconde",
   "quest.607E5DC6C9379AB5.quest_desc": [
     "O Liquidificador transforma Pedra Lunar em &6Pó de Pedra Lunar&r, e duas poeiras mais um carvão viram dois silícios. A resposta de fora da Terra ao quartzo.",
     "",
-    "Numa expedição longa, essa é a receita que mantém a linha de silício rodando sem foguete de suprimentos: extrai, tritura, mistura, imprime.",
+    "Numa expedição longa, essa é a receita que mantém a linha de silício rodando sem foguete de suprimentos: extrai, tritura, mistura, imprime."
   ],
   "quest.0CBF87DCBCD2CFF0.title": "Comércio de Fora da Terra",
   "quest.28F3CBE539F1DD72.quest_desc": [
@@ -450,12 +450,12 @@
     "",
     "Entradas de masmorras pequenas se escondem no subsolo da Lua inteira; o complexo completo com o cofre fica mais fundo. Leve luz, um escudo e mais oxigênio do que parece necessário.",
     "",
-    "Os cartões SD nesses corredores são o registro da própria colônia, então colete eles quando o caminho abrir.",
+    "Os cartões SD nesses corredores são o registro da própria colônia, então colete eles quando o caminho abrir."
   ],
   "quest.292BE01E4FC2D031.quest_desc": [
     "A forma &6evoluída&r é a perigosa: aura de infecção até 4 blocos a cada 1,5 segundos, e ataques que empilham Fraqueza e Lentidão por cima da infecção.",
     "",
-    "Não enfrente uma sem vacina se puder evitar, e vigie o oxigênio. Essas lutas demoram.",
+    "Não enfrente uma sem vacina se puder evitar, e vigie o oxigênio. Essas lutas demoram."
   ],
   "quest.1AD93FB86F93CCB6.title": "Os Quatro Ingredientes",
   "quest.60A282BD8C9F15D4.title": "Equipe de Solo",
@@ -464,12 +464,12 @@
   "quest.36A23E238E3B1C77.quest_desc": [
     "Os &6Peixes Azuis&r nadam no bioma Lago Azul Lunar e em nenhum outro lugar: nadadores pacíficos, em cardumes de três a sete.",
     "",
-    "Eles soltam &6Plasma Azul&r, ingrediente da vacina e o coração do Painel de Luz Estelar. Aproveite a visita e colete alguns.",
+    "Eles soltam &6Plasma Azul&r, ingrediente da vacina e o coração do Painel de Luz Estelar. Aproveite a visita e colete alguns."
   ],
   "quest.0CBF87DCBCD2CFF0.quest_desc": [
     "Os mercadores alienígenas têm listas próprias. A moeda é familiar, mas as mercadorias não. Treze profissões, treze catálogos, todos tirados da vida lunar.",
     "",
-    "Feche uma troca pra marcar o primeiro negócio da história fechado fora da Terra. Os fazendeiros, os pedreiros e os bibliotecários são as barracas interessantes.",
+    "Feche uma troca pra marcar o primeiro negócio da história fechado fora da Terra. Os fazendeiros, os pedreiros e os bibliotecários são as barracas interessantes."
   ],
   "quest.1E9E1E6667BB63BA.title": "Três Fileiras de Porão",
   "quest.23EAB6035BA4C48D.title": "Trabalhando no Vazio",
@@ -478,20 +478,20 @@
   "quest.4D35E1719A092E9E.quest_desc": [
     "Clique com o &6Módulo de Piloto Automático&r na mão pra escolher o destino e instale ele. Daí em diante o foguete voa direto pra lá sem abrir a tela de destinos.",
     "",
-    "A razão melhor pra querer um: uma nave com piloto automático desce o módulo de pouso &lsuavemente&r. Sem cratera, sem pernas quebradas. Um pouso que você não precisa sobreviver primeiro.",
+    "A razão melhor pra querer um: uma nave com piloto automático desce o módulo de pouso &lsuavemente&r. Sem cratera, sem pernas quebradas. Um pouso que você não precisa sobreviver primeiro."
   ],
   "task.5749FAA2D2919DAE.title": "Instalar um módulo na Estação de Melhoria",
   "quest.62FD87644F52AFFF.quest_desc": [
     "Os &6Parasitas Lunares&r surgem na Lua inteira, mais no subsolo que na superfície. Eles grudam, e o que deixam pra trás é a &6Infecção&r.",
     "",
-    "Mel queima eles, frio retarda, e matar um solta um &6Parasita&r que o Laboratório estoca. É a matéria-prima da cura.",
+    "Mel queima eles, frio retarda, e matar um solta um &6Parasita&r que o Laboratório estoca. É a matéria-prima da cura."
   ],
   "quest.29DD1B7695C09410.quest_desc": [
     "O Traje Espacial é a diferença entre expedição e funeral: capacete, peitoral, calças e botas, cobre e titânio do início ao fim.",
     "",
     "Vista &las quatro peças&r ou o traje não vale nada. Três peças não te protegem de coisa nenhuma.",
     "",
-    "De fábrica, o traje é uma casca vazia: não bloqueia dano e não carrega ar. Módulos, instalados só na aba Melhoria da Estação de Engenharia, são o que transforma ele em suporte de vida. O traje em si é reparado com titânio.",
+    "De fábrica, o traje é uma casca vazia: não bloqueia dano e não carrega ar. Módulos, instalados só na aba Melhoria da Estação de Engenharia, são o que transforma ele em suporte de vida. O traje em si é reparado com titânio."
   ],
   "quest.0752B5D72A823293.title": "Uma Nave Pelada Só Voa",
   "quest.36A23E238E3B1C77.title": "Tem Peixe Aí",
@@ -499,7 +499,7 @@
   "quest.7025C5AC5860603E.quest_desc": [
     "O &6Localizador de Petróleo&r informa a quantidade exata de óleo sob os seus pés com um clique direito em qualquer lugar: verde pra jazida rica, laranja pra pobre, vermelho pra nada.",
     "",
-    "Ele carrega uma bateria de 15.000 FE e gasta 15 FE por leitura; recarregue no slot de item de um gerador ou banco de energia. Cada leitura também gasta durabilidade, então uma hora ele quebra. Mais tarde, um módulo no capacete faz a varredura contínua sem nunca quebrar.",
+    "Ele carrega uma bateria de 15.000 FE e gasta 15 FE por leitura; recarregue no slot de item de um gerador ou banco de energia. Cada leitura também gasta durabilidade, então uma hora ele quebra. Mais tarde, um módulo no capacete faz a varredura contínua sem nunca quebrar."
   ],
   "quest.61D18A8A3B470E32.title": "No Que Eles se Tornaram",
   "task.10074C661498E27F.title": "Levar um projeto planejado à Órbita e apertar Construir Estação Espacial",
@@ -508,12 +508,12 @@
     "",
     "Dois assentos, uma fileira de carga e embalo suficiente pra machucar o que atropela. Agache e bata no Rover vazio pra recolher ele; ele guarda combustível e módulos, mas derruba a carga.",
     "",
-    "Os módulos dele saem dos baús da Esfera Lunar: módulo de tanque do Rover, módulo de velocidade do Rover, além do módulo de carga e do motor a hidrogênio que divide com o foguete.",
+    "Os módulos dele saem dos baús da Esfera Lunar: módulo de tanque do Rover, módulo de velocidade do Rover, além do módulo de carga e do motor a hidrogênio que divide com o foguete."
   ],
   "quest.6522EC06CDD60743.quest_desc": [
     "As latas vazias vêm nas dezesseis cores e dá pra repintar depois, então a cozinha pode seguir um código: verde pra vegetais, vermelho pra carne, o que mantiver a tripulação honesta.",
     "",
-    "Fabrique algumas latas pequenas, pepitas de ferro e corante, e encha elas na Embaladora a Vácuo antes do primeiro voo. Dezesseis cores, dois tamanhos, zero desculpa pra passar fome no vácuo.",
+    "Fabrique algumas latas pequenas, pepitas de ferro e corante, e encha elas na Embaladora a Vácuo antes do primeiro voo. Dezesseis cores, dois tamanhos, zero desculpa pra passar fome no vácuo."
   ],
   "quest.62857711BE7CB286.title": "Uma Bateria com Pernas",
   "quest.7FCD49FEAE1EAB87.title": "Olhos no Escuro",
@@ -527,14 +527,14 @@
     "",
     "Fabrique ela com diamantes, titânio, uma bancada de trabalho e silício. Abra um espaço no chão, essa aqui vai ficar.",
     "",
-    "{image:atm:textures/questpics/stellaris/craftrocket.png width:160 height:160 align:center click_action:none:}",
+    "{image:atm:textures/questpics/stellaris/craftrocket.png width:160 height:160 align:center click_action:none:}"
   ],
   "quest.44DF48BE87ACCC94.quest_subtitle": "Órbita da Terra",
   "quest.283008E69A58F4EF.title": "Acabe com Isso na Origem",
   "quest.40F165367B9F6088.quest_desc": [
     "Um foguete tem quatro tipos de peça. O &6Cone do Nariz do Foguete&r fura o céu, quatro &6Aletas de Foguete&r mantêm a trajetória reta, e o &6Motor de Foguete&r, blocos de ferro, redstone e titânio, faz a subida.",
     "",
-    "O corpo em si é só lingote de titânio arranjado na montagem. Forje um cone, quatro aletas e um motor agora; os lingotes entram quando a gente montar.",
+    "O corpo em si é só lingote de titânio arranjado na montagem. Forje um cone, quatro aletas e um motor agora; os lingotes entram quando a gente montar."
   ],
   "quest.0D8A53E286DEAA48.title": "O Próximo Ponto no Mapa",
   "quest.7025C5AC5860603E.title": "O Farejador",
@@ -542,7 +542,7 @@
   "quest.51E79322BBADB786.quest_desc": [
     "Alguém ou alguma coisa plantou uma floresta aqui. Os &6Troncos Lunares&r descascam e viram tábuas como qualquer madeira, e existe um conjunto completo, placas e barcos inclusos. As tábuas têm aquele tom pálido de mundo morto que nenhuma tinta dá na Terra.",
     "",
-    "Pegue um tronco pra coleção. Aliás, um barco lunar flutua nos lagos azuis sem problema nenhum.",
+    "Pegue um tronco pra coleção. Aliás, um barco lunar flutua nos lagos azuis sem problema nenhum."
   ],
   "quest.513992733EAB2CB4.title": "A Aba de Melhorias",
   "quest.67B4306849958734.title": "Turbinando o Rover",
@@ -551,24 +551,24 @@
     "",
     "O que restou do último programa, a esfera, as colônias, os registros, a gente achou, aprendeu e concluiu. A Lua agora é local de trabalho, não um aviso.",
     "",
-    "A Companhia não encerra programas; ela estende eles. Mantenha a plataforma livre, mantenha as células carregadas e fique de olho no céu pela próxima marca de destino.",
+    "A Companhia não encerra programas; ela estende eles. Mantenha a plataforma livre, mantenha as células carregadas e fique de olho no céu pela próxima marca de destino."
   ],
   "quest.43D44D7FC031A761.quest_desc": [
     "O &6Painel Solar&r nunca pede combustível, só uma vista limpa do céu. 15 FE por tick não é muito, mas ele não dorme enquanto tem sol.",
     "",
     "Ele também tem um slot de item que recarrega equipamento a 150 FE/t, dez vezes a geração dele. É por esse slot que a gente vai alimentar o Localizador de Petróleo e o capacete do traje.",
     "",
-    "{image:atm:textures/questpics/stellaris/solar_panel.png width:160 height:160 align:center}",
+    "{image:atm:textures/questpics/stellaris/solar_panel.png width:160 height:160 align:center}"
   ],
   "quest.5792B04C4FC884A4.quest_desc": [
     "O &6Motor a Hidrogênio&r troca o motor do foguete de Combustível refinado pro hidrogênio que o eletrolisador já produz, tirando o petróleo do ciclo de voo de vez.",
     "",
-    "Dois avisos. Esvazie o tanque antes de instalar: um tanque só guarda um fluido. E o motor é o módulo mais caro, diamante e blocos de desh, a menos que um baú de masmorra lunar te entregue um antes. Também serve no Rover.",
+    "Dois avisos. Esvazie o tanque antes de instalar: um tanque só guarda um fluido. E o motor é o módulo mais caro, diamante e blocos de desh, a menos que um baú de masmorra lunar te entregue um antes. Também serve no Rover."
   ],
   "quest.36E29BBF361EF35B.quest_desc": [
     "A última tripulação deixou a história dela nos baús: &6Cartões SD&r com ordens de evacuação, diários de pesquisa, memórias de colonos e registros de caixa-preta. Satélites e bases de operação na Terra, meteoritos, e na Lua as vilas, a esfera, as masmorras e as estações mortas.",
     "",
-    "Leia eles no Leitor de Cartões SD do Tabulete; em ordem eles contam o que de fato aconteceu aqui. Os estágios de pesquisa do laboratório também pagam um por sucesso, se você preferir o caminho do arquivo.",
+    "Leia eles no Leitor de Cartões SD do Tabulete; em ordem eles contam o que de fato aconteceu aqui. Os estágios de pesquisa do laboratório também pagam um por sucesso, se você preferir o caminho do arquivo."
   ],
   "quest.7778B652D37F72FD.title": "A Esfera",
   "quest.28F3CBE539F1DD72.title": "O Laboratório Profundo",
@@ -577,7 +577,7 @@
     "",
     "O manipulador pede desh e um bloco de redstone, e vários no mesmo chunk fazem a média dos ajustes. Com ar, gravidade e antena, a estação deixa de ser projeto e vira lugar.",
     "",
-    "{image:atm:textures/questpics/stellaris/gravity_manipulator.png width:160 height:160 align:center}",
+    "{image:atm:textures/questpics/stellaris/gravity_manipulator.png width:160 height:160 align:center}"
   ],
   "quest.52DD11B192F6C7D9.title": "Cinco Tipos de Cinza",
   "quest.6E978651BF338940.title": "Primeiro Fôlego Fora de Casa",
@@ -588,27 +588,27 @@
     "",
     "Duas regras pra memorizar: cabo transporta energia, nunca fluido; e cada máquina guarda a própria reserva, então segue rodando um tempo depois de você cortar o fio. Fabrique oito agora.",
     "",
-    "{image:atm:textures/questpics/stellaris/cable.png width:160 height:160 align:center}",
+    "{image:atm:textures/questpics/stellaris/cable.png width:160 height:160 align:center}"
   ],
   "quest.78388E872EEB99B4.quest_desc": [
-    "Esta missão foi criada pela &6Equipe AllTheMods&r ou por um &2contribuidor da Comunidade&r para uso nos modpacks AllTheMods. \n\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta missão não pode ser usada em pacotes públicos não lançados pela &6Equipe AllTheMods&r sem permissão explícita. \n\nEsta missão é intencionalmente oculta; se você a está vendo, está no modo de edição.",
+    "Esta missão foi criada pela &6Equipe AllTheMods&r ou por um &2contribuidor da Comunidade&r para uso nos modpacks AllTheMods. \n\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta missão não pode ser usada em pacotes públicos não lançados pela &6Equipe AllTheMods&r sem permissão explícita. \n\nEsta missão é intencionalmente oculta; se você a está vendo, está no modo de edição."
   ],
   "quest.33A8B5BC07C075FB.quest_desc": [
     "&6Combustível&r é o que o foguete bebe. Uma decolagem custa 1.000 mB e o tanque comporta 3.000 mB, então cada balde aqui é um terço do tanque cheio.",
     "",
-    "&6Diesel&r, a outra metade da refinaria, é pro solo: alimenta o gerador a diesel e, depois, o Rover. Não confunda os dois; um tanque só guarda um fluido por vez.",
+    "&6Diesel&r, a outra metade da refinaria, é pro solo: alimenta o gerador a diesel e, depois, o Rover. Não confunda os dois; um tanque só guarda um fluido por vez."
   ],
   "quest.36CCF8C0A1B62260.quest_desc": [
     "A &6Refinaria de Combustível&r é onde o petróleo vira missão. Dê energia e óleo a ela e ela separa 10 mB por tick em &6Combustível&r e &6Diesel&r ao mesmo tempo, cinco e cinco.",
     "",
     "Os dois produtos saem por faces diferentes: o Combustível sai pelo lado &ldireito&r da máquina, o Diesel pelo &lesquerdo&r. Planeje a tubulação com isso em mente, ou retire cada um com células nos slots próprios.",
     "",
-    "{image:atm:textures/questpics/stellaris/fuel_refinery.png width:160 height:160 align:center}",
+    "{image:atm:textures/questpics/stellaris/fuel_refinery.png width:160 height:160 align:center}"
   ],
   "quest.03A014D7C04B8F3E.quest_desc": [
     "Dois quartzos e um carvão no Liquidificador viram três Silícios. É o chip dentro de tudo que a Companhia fabrica de inteligente: o Tabulete, o localizador de petróleo, a antena, a estação de engenharia.",
     "",
-    "Produza nove agora; a próxima máquina já quer a parte dela. Mais tarde, na Lua, poeira de rocha vira silício do mesmo jeito.",
+    "Produza nove agora; a próxima máquina já quer a parte dela. Mais tarde, na Lua, poeira de rocha vira silício do mesmo jeito."
   ],
   "task.26D5BACFAAFC247E.title": "Concluir o estágio 4 de pesquisa no Laboratório",
   "quest.7778B652D37F72FD.quest_desc": [
@@ -616,21 +616,21 @@
     "",
     "Algo cresceu guardando ela. Uma &6Mãe Rastejante Estelar&r circunda a estrutura, 400 de vida sob placas de armadura e nenhum alcance seguro. Golpes lentos e pesados vencem os rápidos e leves.",
     "",
-    "Os baús lá dentro são o filé: módulos de Rover, módulo de escudo, torres de plataforma, módulos de foguete, plasma azul, enlatados e cartões SD. Revista cada sala.",
+    "Os baús lá dentro são o filé: módulos de Rover, módulo de escudo, torres de plataforma, módulos de foguete, plasma azul, enlatados e cartões SD. Revista cada sala."
   ],
   "quest.79CFFAB71C2DE2E3.quest_desc": [
     "&6Desh&r é a razão de a Lua importar: um metal raro que não se forma &lem nenhum outro lugar da galáxia&r, escondido abaixo de Y=32 na rocha lunar.",
     "",
     "Extraia ele como Desh Bruto e funde ou vai ao alto-forno como titânio. Os lingotes vão pra prateleira de cima do programa: módulos de foguete, o manipulador de gravidade, projetos de estação, os melhores painéis geradores.",
     "",
-    "Traga quatro pedaços agora, e lembra desse minério quando a lista de materiais da estação chegar.",
+    "Traga quatro pedaços agora, e lembra desse minério quando a lista de materiais da estação chegar."
   ],
   "quest.72BB2D762D384F85.quest_desc": [
     "A superfície é um depósito do construtor: &6Pedra Lunar&r sob tudo, &6Areia Lunar&r clara nos desertos e veios de &6Minério de Ferro Lunar&r entranhados na rocha. Ferro de graça, longe da fornalha mais próxima de casa.",
     "",
     "A pedra lunar vira poeira no Liquidificador, e a poeira vira silício. Numa estadia longa, as próprias rochas alimentam a linha de chips.",
     "",
-    "Colete um pedaço de cada, e uma pilha inteira de &6Areia Lunar&r por cima: o livro pede oito porções dela. A família inteira de rocha lunar, tijolos, pilares, cortes polidos, constrói muito bem.",
+    "Colete um pedaço de cada, e uma pilha inteira de &6Areia Lunar&r por cima: o livro pede oito porções dela. A família inteira de rocha lunar, tijolos, pilares, cortes polidos, constrói muito bem."
   ],
   "quest.6D7658B44ADF9D32.title": "Tudo Tem Reserva",
   "quest.0A599B4386B91DFB.title": "Geologia Negra",
@@ -639,14 +639,14 @@
     "",
     "Instale clicando no centro da plataforma; o bloco logo abaixo do centro precisa ser macio: terra, areia, ar, água, areia lunar ou pedra lunar. Depois abra ela com a mão vazia pra nomear e definir pública ou privada.",
     "",
-    "Plataformas privadas usam lista de convidados: adicione jogadores a uma &6Lista de Amigos&r e clique na antena com ela. Estações espaciais já vêm com antena embutida.",
+    "Plataformas privadas usam lista de convidados: adicione jogadores a uma &6Lista de Amigos&r e clique na antena com ela. Estações espaciais já vêm com antena embutida."
   ],
   "quest.7F6D18BE0C43473A.title": "Imunizado",
   "quest.374FC20CBAA68FAB.title": "Como Este Capítulo Funciona",
   "quest.1AB510AAA30320FF.quest_desc": [
     "A Mãe lê a distância e escolhe a resposta dela: esmagamento de perto, investida de longe, e um salto do céu que encerra luta. Quanto mais a briga corre, mais resposta nova ela aprende.",
     "",
-    "A couraça dispersa golpes leves, então leve a arma lenta e pesada e fique de olho no salto. O troféu e o saque fazem a briga valer a pena agendar.",
+    "A couraça dispersa golpes leves, então leve a arma lenta e pesada e fique de olho no salto. O troféu e o saque fazem a briga valer a pena agendar."
   ],
   "quest.772596DD6F46294E.title": "O Moedor",
   "task.4B92F458E9359B44.title": "Vedar um cômodo e ler 'Atmosfera respirável'",
@@ -662,33 +662,33 @@
   "quest.23EAB6035BA4C48D.quest_desc": [
     "Treino de órbita que vale antes da grande obra: fique no espaço aberto, veja o medidor de oxigênio cair e sinta como as coisas caem devagar a meia gravidade.",
     "",
-    "Nada pra coletar, nada pra matar. Só você, um traje e o planeta girando embaixo. Acostume-se com o silêncio; a gente vai passar tempo de verdade aqui.",
+    "Nada pra coletar, nada pra matar. Só você, um traje e o planeta girando embaixo. Acostume-se com o silêncio; a gente vai passar tempo de verdade aqui."
   ],
   "quest.54D4829A316825E7.title": "Hidráulica Básica",
   "quest.5289EAB23C1BBA9C.quest_desc": [
     "Mate um parasita lunar você mesmo e ele solta um &6Parasita&r, a matéria-prima da cura. A &6Célula de Armazenamento de Patógenos&r (ametista e titânio) armazena eles: clique com a célula na mão pra carregar todo parasita do inventário, até 500.",
     "",
-    "Uma célula, uma viagem, um programa de pesquisa inteiro no bolso. O laboratório vai consumir eles às centenas.",
+    "Uma célula, uma viagem, um programa de pesquisa inteiro no bolso. O laboratório vai consumir eles às centenas."
   ],
   "quest.53EA03FE1CC9FC20.quest_desc": [
     "&6Meteoritos&r ainda caem. Rocha batida fica pelos campos e florestas, quente ao toque dias depois, se os relatórios antigos estiverem certos. Os grandes pontos de impacto escondem novita e seus próprios cartões SD.",
     "",
-    "Lendo os registros de meteoro, a história da infecção começa a fazer um sentido sinistro: a equipe de prospecção abriu um e achou filamentos de algo orgânico lá dentro.",
+    "Lendo os registros de meteoro, a história da infecção começa a fazer um sentido sinistro: a equipe de prospecção abriu um e achou filamentos de algo orgânico lá dentro."
   ],
   "quest.61D18A8A3B470E32.quest_desc": [
     "Os que vagam pelas vilas destruídas são a cepa &6Evoluída&r, e esses caçam mesmo. Um &6Aldeão Parasitado&r comum é o que um &6Parasita Lunar&r faz de um aldeão ou de um &6Alienígena&r, e a conversão só funciona aqui na Lua.",
     "",
-    "Cada golpe infecta por 16 segundos e retarda por 4. Ferido abaixo de 70%, ele pode evoluir após uns dois minutos para algo que também caça. Finalize rápido ou deixe-o em paz.",
+    "Cada golpe infecta por 16 segundos e retarda por 4. Ferido abaixo de 70%, ele pode evoluir após uns dois minutos para algo que também caça. Finalize rápido ou deixe-o em paz."
   ],
   "quest.15961D434AF37681.quest_desc": [
     "O &6Gerador a Diesel&r é o motor mais forte do mod: 75 FE por tick queimando diesel, 375 FE pra cada mB, tanque de 10.000 mB e reserva de 900.000 FE.",
     "",
-    "Alimente ele por tubo, balde ou célula. Um desses sustenta um distribuidor, um propagador e uma ou duas luzes; bases de verdade crescem somando geradores, não achando um maior.",
+    "Alimente ele por tubo, balde ou célula. Um desses sustenta um distribuidor, um propagador e uma ou duas luzes; bases de verdade crescem somando geradores, não achando um maior."
   ],
   "quest.604EF496D82872ED.quest_desc": [
     "Em algum lugar nos campos de crateras tá o &6local do primeiro pouso&r: a missão que veio antes da nossa, bandeira e tudo.",
     "",
-    "Mais peregrinação que missão. Encontre, pise onde eles pisaram e leia o chão. A Companhia gosta que suas tripulações saibam em cujas pegadas caminham.",
+    "Mais peregrinação que missão. Encontre, pise onde eles pisaram e leia o chão. A Companhia gosta que suas tripulações saibam em cujas pegadas caminham."
   ],
   "quest.33A8B5BC07C075FB.title": "Grau de Fogueiro",
   "task.52D8C541EBDFCA75.title": "AllRightsReserved",
@@ -703,17 +703,17 @@
     "",
     "Útil quando a refinaria produz mais rápido que o foguete consome, ou quando uma linha de água precisa de reservatório entre a bomba e o eletrolisador.",
     "",
-    "{image:atm:textures/questpics/stellaris/fluid_tank.png width:160 height:160 align:center}",
+    "{image:atm:textures/questpics/stellaris/fluid_tank.png width:160 height:160 align:center}"
   ],
   "quest.54D4829A316825E7.quest_desc": [
     "&6Tubos&r movem fluidos: 250 mB por tick. Petróleo, combustível, diesel, água, oxigênio, hidrogênio, tudo. Cabo nunca carrega uma gota; essa é toda a divisão de trabalho do mod.",
     "",
-    "As &6Células de Fluido&r guardam 3.000 mB, três baldes, e não deixam recipiente vazio pra trás. Elas abastecem máquinas, tanques, o slot de combustível do foguete e até os tanques do traje, direto da sua mão. Fabrique oito tubos e três células.",
+    "As &6Células de Fluido&r guardam 3.000 mB, três baldes, e não deixam recipiente vazio pra trás. Elas abastecem máquinas, tanques, o slot de combustível do foguete e até os tanques do traje, direto da sua mão. Fabrique oito tubos e três células."
   ],
   "quest.3D208516E87A59B1.quest_desc": [
     "Ande em grade e clique. Um chunk em 32 significa uma descoberta a cada poucos minutos de busca, e deserto e planície facilitam levantamentos longos.",
     "",
-    "Quando a barra mostrar um número em vez de nada, anote as coordenadas. Aquele chunk vale combustível de verdade. Confirme aqui quando tiver uma jazida marcada.",
+    "Quando a barra mostrar um número em vez de nada, anote as coordenadas. Aquele chunk vale combustível de verdade. Confirme aqui quando tiver uma jazida marcada."
   ],
   "quest.08D0F5470C27B89B.title": "Luz Quando o Sol Se Põe",
   "quest.2CBA0B7B5FB779D1.quest_subtitle": "Início da missão",
@@ -722,7 +722,7 @@
     "",
     "O modo de propulsão alterna entre desligado, normal, pairar e élitro. Faça as contas: o propulsor bebe combustível do tanque do peitoral e quadruplica o seu consumo de oxigênio enquanto ligado.",
     "",
-    "Baixa gravidade com propulsor é o que este mod tem de mais próximo de teletransporte.",
+    "Baixa gravidade com propulsor é o que este mod tem de mais próximo de teletransporte."
   ],
-  "quest.0D8A53E286DEAA48.quest_subtitle": "Missão secreta!? xD",
+  "quest.0D8A53E286DEAA48.quest_subtitle": "Missão secreta!? xD"
 }

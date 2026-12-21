@@ -1,0 +1,13 @@
+name = "McJtyLib"
+filename = "mcjtylib-26.1.2-10.0.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "659d3b24c36b0c290b6a0543b4fec36d60f85183"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9752903
+project-id = 233105

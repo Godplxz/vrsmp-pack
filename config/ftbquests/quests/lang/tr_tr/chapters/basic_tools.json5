@@ -3,7 +3,7 @@
   "quest.17FE0C7748DD65CA.title": "&5Kırma Kademesi 4",
   "quest.480FA9FE57743B66.quest_subtitle": "&f5 &cSaldırı Hasarı",
   "quest.2A6753C806D2AF8D.quest_desc": [
-    "İhtiyacın olandan daha fazla hasar verir! Yine de bazı olumsuz yanları var.",
+    "İhtiyacın olandan daha fazla hasar verir! Yine de bazı olumsuz yanları var."
   ],
   "quest.784D6D11C4F41215.quest_subtitle": "&f6.5 &cSaldırı Hasarı",
   "quest.56970D44D4C9015A.quest_subtitle": "&f7 &cSaldırı Hasarı",
@@ -23,7 +23,7 @@
   "quest.41C661E8630D0146.quest_subtitle": "&f5 &cSaldırı Hasarı",
   "quest.7CFEE836C68B3903.quest_subtitle": "&f7.5 &cSaldırı Hasarı",
   "quest.5151CDD8FCDE7A07.quest_desc": [
-    "Aletlere Hoş Geldin!\\\\n\\\\nDaha önce hiç görmediğin veya duymadığın bir alet alıp diğer aletlerin arasında nerede olduğunu öğrenmek istedin mi? O zaman bu görevler senin için mükemmel!\\\\n\\\\n(Kılıçlar temel hasara göre sıralanmıştır. Yükseltilebilen veya daha fazla hasar vermek için kullanılabilen kılıçlar dahil edilmemiştir).\\\\n\\\\nTüm kazma ve kılıçlar için görevler OPSİYONELDİR!",
+    "Aletlere Hoş Geldin!\\\\n\\\\nDaha önce hiç görmediğin veya duymadığın bir alet alıp diğer aletlerin arasında nerede olduğunu öğrenmek istedin mi? O zaman bu görevler senin için mükemmel!\\\\n\\\\n(Kılıçlar temel hasara göre sıralanmıştır. Yükseltilebilen veya daha fazla hasar vermek için kullanılabilen kılıçlar dahil edilmemiştir).\\\\n\\\\nTüm kazma ve kılıçlar için görevler OPSİYONELDİR!"
   ],
   "quest.57F47BA495B27F83.title": "&9Kırma Kademesi 1",
   "task.01EFD73293B10452.title": "Ayarlanmış Soulium Hançerler",
@@ -38,19 +38,19 @@
   "task.68667F586AF5D058.title": "Just Dire Things Elmas Kazmaları",
   "quest.122282C288EAD366.quest_subtitle": "&f6 &cSaldırı Hasarı",
   "quest.6601450C63FEEE61.quest_desc": [
-    "&bKademe 3&r, Demir Kazma seviyesidir. Elmas, Zümrüt ve Altın gibi çoğu cevheri kırar.",
+    "&bKademe 3&r, Demir Kazma seviyesidir. Elmas, Zümrüt ve Altın gibi çoğu cevheri kırar."
   ],
   "quest.6EFA73A4D01F0052.quest_subtitle": "&f7 &cSaldırı Hasarı",
   "quest.70ED849A2EB44DEE.quest_subtitle": "Kademe: &b3",
   "quest.57F47BA495B27F83.quest_desc": [
-    "&9Kademe 1&r Kırma Seviyesi, bir kazma gerektiren, en düşük kazma seviyesidir. Herhangi bir kazma bunları kırabilir. Kademe 1 olan eşyalar Taş, Ocak ve Kömür Cevheri gibi eşyalardır.",
+    "&9Kademe 1&r Kırma Seviyesi, bir kazma gerektiren, en düşük kazma seviyesidir. Herhangi bir kazma bunları kırabilir. Kademe 1 olan eşyalar Taş, Ocak ve Kömür Cevheri gibi eşyalardır."
   ],
   "task.7EA0E7DF4C5C4858.title": "AE2 Kazmaları",
   "quest.7B1818D2C5C2BB18.quest_desc": [
-    "Soulstrider's Pickaxe, cevher parçalarını “vein-mine” gibi kırmak kullanılabilir.",
+    "Soulstrider's Pickaxe, cevher parçalarını “vein-mine” gibi kırmak kullanılabilir."
   ],
   "quest.17FE0C7748DD65CA.quest_desc": [
-    "&5Kademe 4&r, Obsidiyen ve Netherit elde etmek için kullanılan Elmas alet seviyesidir. Ayrıca Uranyum ve Platin gibi bazı modlu cevherleri de.",
+    "&5Kademe 4&r, Obsidiyen ve Netherit elde etmek için kullanılan Elmas alet seviyesidir. Ayrıca Uranyum ve Platin gibi bazı modlu cevherleri de."
   ],
   "quest.09733948CBCB3FB9.title": "&dKırma Kademesi 6",
   "quest.79EF24E396779B9F.quest_subtitle": "Kademe: &f2",
@@ -73,14 +73,14 @@
   "quest.2664388EBA1E8F90.quest_subtitle": "&f8 &cSaldırı Hasarı",
   "quest.106C552DDD95543C.quest_subtitle": "&f10.5 &cSaldırı Hasarı",
   "quest.5CD65553EF60029B.quest_desc": [
-    "Skyseeker's Pickaxe, kırılan blokları doğrudan oyuncunun envanterine ışınlar.",
+    "Skyseeker's Pickaxe, kırılan blokları doğrudan oyuncunun envanterine ışınlar."
   ],
   "quest.3917DECAEF56A06A.quest_desc": [
-    "&fKademe 2&r, taş kazma seviyesidir. Neredeyse, sadece Demir eşyalar çıkarmak içindir.",
+    "&fKademe 2&r, taş kazma seviyesidir. Neredeyse, sadece Demir eşyalar çıkarmak içindir."
   ],
   "quest.01046CFBD7411AA6.quest_subtitle": "Kademe: &54",
   "quest.03E05018D64DDEE1.quest_desc": [
-    "&eKademe 5&r, esasen sadece Allthemodium Cevheri içindir. Başka bir şey için değil.",
+    "&eKademe 5&r, esasen sadece Allthemodium Cevheri içindir. Başka bir şey için değil."
   ],
   "quest.7F076FC4F2187692.quest_subtitle": "&f8 &cSaldırı Hasarı",
   "quest.03E05018D64DDEE1.title": "&eKırma Kademesi 5",
@@ -115,7 +115,7 @@
   "quest.2DB53A77C3CD90F1.quest_subtitle": "Kademe: &b3",
   "task.735F8BA70FBE24BF.title": "Keşif Modu Demir Kazmaları",
   "quest.2DB53A77C3CD90F1.quest_desc": [
-    "Botanist's Pickaxe, etkileşime girdiği blokları, eğer varsa, yosunlu varyantlarına dönüştürür.",
+    "Botanist's Pickaxe, etkileşime girdiği blokları, eğer varsa, yosunlu varyantlarına dönüştürür."
   ],
   "quest.7BCE96070C36D547.quest_subtitle": "&f7.5 &cSaldırı Hasarı",
   "quest.01EE2526B43B6502.quest_subtitle": "Kademe: &b3",
@@ -123,7 +123,7 @@
   "quest.7B1818D2C5C2BB18.quest_subtitle": "Kademe: &e5",
   "quest.2007EF64F0406090.quest_subtitle": "&f24 &cSaldırı Hasarı",
   "quest.09733948CBCB3FB9.quest_desc": [
-    "&dKademe 6&r, en yüksek kademedir. Vibranium ve Unobtainium da dahil olmak üzere kırılabilen her şey onunla çıkarılabilir.",
+    "&dKademe 6&r, en yüksek kademedir. Vibranium ve Unobtainium da dahil olmak üzere kırılabilen her şey onunla çıkarılabilir."
   ],
-  "quest.299F56B753286D0C.quest_subtitle": "Kademe: &e5",
+  "quest.299F56B753286D0C.quest_subtitle": "Kademe: &e5"
 }

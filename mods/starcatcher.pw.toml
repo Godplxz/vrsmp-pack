@@ -1,0 +1,13 @@
+name = "Starcatcher 5.4-NEOFORGE-26.1.2"
+filename = "starcatcher-5.4-NEOFORGE-26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/h2jXvxNR/versions/yOYZrlHo/starcatcher-5.4-NEOFORGE-26.1.2.jar"
+hash-format = "sha512"
+hash = "26cd1d62af0be0e9e573b407dbdceb509190f435acac33d27da8046542a71c3a6155d250e9697607b98c440c83956b15b8e6e9e603dfb7a8bfc918fceddc1a19"
+
+[update]
+[update.modrinth]
+mod-id = "h2jXvxNR"
+version = "yOYZrlHo"

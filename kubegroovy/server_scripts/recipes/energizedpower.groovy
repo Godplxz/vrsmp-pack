@@ -56,7 +56,7 @@ $ServerEvents.recipes((allthemods) -> {
     ["unobtainium", VERY_RARE, 160000]
   ]
 
-  if ($Platform.isLoaded("geore")) for (def shard: georeShards) {
+  for (def shard: georeShards) {
     crystal_growth_chamber("#geore:geore_shards/${shard.get(0)}", "geore:${shard.get(0)}_shard", shard.get(1),
       shard.get(2))
   }

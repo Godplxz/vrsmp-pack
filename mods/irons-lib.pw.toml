@@ -1,0 +1,13 @@
+name = "irons_lib-26.1.2-2.5.0"
+filename = "irons_lib-26.1.2-2.5.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9nfaJPtX/versions/YaLDMXYq/irons_lib-26.1.2-2.5.0.jar"
+hash-format = "sha512"
+hash = "feaa33f6e3c66909aae005b89417a09155955934b3a63dff3ee1ab25f0d78b8105e3d22d424a563192e6be6fe7b46566cdd72c1a9a75435ee87da794b3d14ebc"
+
+[update]
+[update.modrinth]
+mod-id = "9nfaJPtX"
+version = "YaLDMXYq"

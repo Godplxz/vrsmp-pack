@@ -620,12 +620,8 @@
           id: "4F2928D4E8D6F2DB",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "wstweaks:fragment",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "wstweaks:fragment",
-              "ftbquests:missing_item_count": 1,
-            },
           },
           count: 3,
         },
@@ -1856,12 +1852,8 @@
           id: "789A92EEEA7C7F9C",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "reliquary:zombie_heart",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "reliquary:zombie_heart",
-              "ftbquests:missing_item_count": 1,
-            },
           },
         },
         {

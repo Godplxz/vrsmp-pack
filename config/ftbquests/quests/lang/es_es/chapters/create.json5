@@ -10,7 +10,7 @@
     "",
     "Las &dCalderas de Vapor&r dirán qué tan grandes son, cuánta &9Agua&r tienen y cuánto Calor tienen. ",
     "",
-    "Otras &6Máquinas&r, como &6Desplegadores&r o &6Prensas Mecánicas&r, mostrarán cuántas Unidades de Estrés se están utilizando.",
+    "Otras &6Máquinas&r, como &6Desplegadores&r o &6Prensas Mecánicas&r, mostrarán cuántas Unidades de Estrés se están utilizando."
   ],
   "quest.5979DE0E2BA3DAE5.quest_desc": [
     "¡Las &7Vías de Tren&r son... bueno, lo que usarás para mover &5Trenes&r! ",
@@ -19,7 +19,7 @@
     "",
     "Este será el primer Bloque que coloques para obtener &5Trenes&r, ya que será necesario para colocar &5Estaciones de Tren&r. ",
     "",
-    "Sin embargo, tienen algunas limitaciones, no pueden ir en ángulos pronunciados para girar o elevarse. Necesitarás 4 Bloques de espacio para subir un Bloque con &7Vías de Tren&r. ¡Para girar es aún peor! Digamos que, si quieres un círculo perfecto con &7Vías de Tren&r, necesitará un diámetro de 18 Bloques.",
+    "Sin embargo, tienen algunas limitaciones, no pueden ir en ángulos pronunciados para girar o elevarse. Necesitarás 4 Bloques de espacio para subir un Bloque con &7Vías de Tren&r. ¡Para girar es aún peor! Digamos que, si quieres un círculo perfecto con &7Vías de Tren&r, necesitará un diámetro de 18 Bloques."
   ],
   "quest.737DC37E4310090C.quest_desc": [
     "Las &8Cintas Transportadoras de Cadena&r no harán mucho por sí solas. ¡Necesitan otra &8Cinta Transportadora de Cadena&f, &8Cadenas&f, y &dEnergía Rotacional&r! ",
@@ -31,7 +31,7 @@
     "",
     "Cuando las &8Cadenas&r estén en movimiento, puedes conectarte a ellas con una &6Llave Inglesa&r para moverte con las &8Cadenas&r, puedes presionar Shift o cambiar de Objeto para bajarte de la &8Cadena&r. ",
     "",
-    "También puedes colocar &ePaquetes&r sobre ellas, pero sin el &eObjeto&r descrito en la siguiente Misión, ¡simplemente darán vueltas en círculo!",
+    "También puedes colocar &ePaquetes&r sobre ellas, pero sin el &eObjeto&r descrito en la siguiente Misión, ¡simplemente darán vueltas en círculo!"
   ],
   "quest.2D41B04C75FA02BC.title": "&6Prensa Mecánica",
   "quest.483892F0A0F75B97.title": "&bTubería de Fluidos",
@@ -44,14 +44,14 @@
     "",
     "Luego, necesitarás Dejar caer el &eObjeto&r que quieres &6Moler&r, en la parte superior del &6Molino&r. Después de que se &6Muela&r, simplemente Haz Clic Derecho en el &6Molino&r para sacar tus &eObjetos&r. ",
     "",
-    "Ahora, ¿qué &eObjetos&r podemos obtener del &6Molino&r? Podemos obtener Tintes de prácticamente todas las Flores, podemos triturar &7Piedra&r en Grava u otros &7Bloques&r similares a la Piedra en Objetos de Grava similares. ¡Incluso puedes obtener Harina de Trigo a partir de Trigo!",
+    "Ahora, ¿qué &eObjetos&r podemos obtener del &6Molino&r? Podemos obtener Tintes de prácticamente todas las Flores, podemos triturar &7Piedra&r en Grava u otros &7Bloques&r similares a la Piedra en Objetos de Grava similares. ¡Incluso puedes obtener Harina de Trigo a partir de Trigo!"
   ],
   "quest.3D2A03EB2B91E9C1.quest_desc": [
     "¡Estas son literalmente solo Tolvas elegantes! ",
     "",
     "Conectan dos Inventarios, llevando &eObjetos&r del Superior al Inferior. ",
     "",
-    "Las &eCanaletas&r pueden conectarse entre sí, incluso diagonalmente. ¡También puedes usarlas con &6Ventiladores&r para disparar &eObjetos&r hacia arriba por las &eCanaletas&r!",
+    "Las &eCanaletas&r pueden conectarse entre sí, incluso diagonalmente. ¡También puedes usarlas con &6Ventiladores&r para disparar &eObjetos&r hacia arriba por las &eCanaletas&r!"
   ],
   "quest.47897D827C50629D.quest_subtitle": "¿Por qué solo moverse hasta cierto punto?",
   "quest.2BB3DB19D5EFC7E2.quest_desc": [
@@ -59,7 +59,7 @@
     "",
     "Dándole una &4Señal de Redstone&r detendrá el flujo de &dPotencia Rotacional&r a través de él. ",
     "",
-    "Así que toda la &dRotación&r se detendrá en el &dEmbrague&r si está alimentado con &4Redstone&r. ¡Sin embargo, los que &dRotan&r hacia él continuarán &dRotando&r como de costumbre!",
+    "Así que toda la &dRotación&r se detendrá en el &dEmbrague&r si está alimentado con &4Redstone&r. ¡Sin embargo, los que &dRotan&r hacia él continuarán &dRotando&r como de costumbre!"
   ],
   "quest.39A7619B4C5592BE.title": "&bDrenaje de Objetos",
   "quest.3A4C62865C7CC862.quest_desc": [
@@ -69,7 +69,7 @@
     "",
     "Cada &bTanque de Fluido&r puede contener 8 Cubos u 8000mB de &bFluido&r. ¡Pero ese número aumentará cuando los combinemos! ",
     "",
-    "¡Sí, me oíste bien! Podemos colocar múltiples &bTanques de Fluido&r uno al lado del otro para conectar sus Inventarios. Se apilarán cuando se coloquen uno encima del otro hasta 32, o por 2x2 o 3x3.",
+    "¡Sí, me oíste bien! Podemos colocar múltiples &bTanques de Fluido&r uno al lado del otro para conectar sus Inventarios. Se apilarán cuando se coloquen uno encima del otro hasta 32, o por 2x2 o 3x3."
   ],
   "quest.4EE10B8E194F5CA9.title": "&5&lTrenes",
   "quest.72DCE154E1714890.quest_desc": [
@@ -89,7 +89,7 @@
     "",
     "Luego, podemos alimentarla con Bloques de nuestras Manos (con la protección correcta puesta) o a través de &eCintas Transportadoras&r. Los Troncos serán Pelados y los Bloques de Piedra serán Cortados. ",
     "",
-    "Si el Bloque tiene múltiples Recetas a través del Cortador, puedes Filtrar cuál quieres colocando ese Bloque en el Filtro de la &6Sierra Mecánica&r.",
+    "Si el Bloque tiene múltiples Recetas a través del Cortador, puedes Filtrar cuál quieres colocando ese Bloque en el Filtro de la &6Sierra Mecánica&r."
   ],
   "quest.0F16498769DFB3B0.title": "&8Aleaciones de Andesita",
   "quest.30AC43222FF9B18A.quest_desc": [
@@ -103,19 +103,19 @@
     "",
     "Con un montón de &5Señales&r podemos hacer Semáforos para intersecciones de &7Vías&r. Coloca las &5Señales&r donde haya Flechas a ambos lados de la intersección. ",
     "",
-    "Esto hará que los &5Trenes&r se detengan si otro &5Tren&r está en la intersección. Eso previene colisiones que Descarrilan &5Trenes&r. ¡Los &5Trenes&r Descarrilados necesitarán una Llave Inglesa para volver a ponerlos en la &7Vía&r!",
+    "Esto hará que los &5Trenes&r se detengan si otro &5Tren&r está en la intersección. Eso previene colisiones que Descarrilan &5Trenes&r. ¡Los &5Trenes&r Descarrilados necesitarán una Llave Inglesa para volver a ponerlos en la &7Vía&r!"
   ],
   "task.6F72D8976359CFF9.title": "Ruedas Hidráulicas",
   "quest.5134C81D96C55375.quest_desc": [
     "Los &5Observadores de Trenes&r funcionan como un Riel Detector elegante.\\n",
     "Cuando un &5Tren&r pasa sobre él, la &7Vía&r a la que está configurado (que se elige como la &5Estación de Tren&r) dará una &4Señal de Redstone&r.\\n",
-    "También puedes colocar Filtros en el &5Observador&r para obtener solo &4Señales de Redstone&r cuando el &5Tren&r tenga ese &eObjeto &fo &bFluido&r dentro.",
+    "También puedes colocar Filtros en el &5Observador&r para obtener solo &4Señales de Redstone&r cuando el &5Tren&r tenga ese &eObjeto &fo &bFluido&r dentro."
   ],
   "quest.1712C3B3CF158843.title": "&eMecanismo de Precisión",
   "quest.47897D827C50629D.quest_desc": [
     "Los &aPostes de Extensión de Pistón&r son cómo podemos hacer y expandir &aPistones Mecánicos&r. ",
     "",
-    "¡No Pistones normales, lo siento!",
+    "¡No Pistones normales, lo siento!"
   ],
   "quest.64860340A5BEBAB9.quest_subtitle": "Con Manteles",
   "quest.3FBCBBEBB78B83FC.quest_desc": [
@@ -131,7 +131,7 @@
     "",
     "¡También puedes añadir un &5Asiento&r para &5Conductores&r (más sobre eso después) o incluso para ti mismo! ",
     "",
-    "Una vez que esté todo listo, ¡simplemente pulsa \"Ensamblar Tren\" y ya sea que tu &5Tren&r se haga, o te dirá qué hiciste mal!",
+    "Una vez que esté todo listo, ¡simplemente pulsa \"Ensamblar Tren\" y ya sea que tu &5Tren&r se haga, o te dirá qué hiciste mal!"
   ],
   "quest.078C5B50CDC174CB.title": "&aRodamiento Mecánico",
   "quest.7C8CDD259495A31A.quest_desc": [
@@ -139,7 +139,7 @@
     "",
     "Si colocas otra &eCinta Transportadora&r moviéndose perpendicularmente a la &eCinta Transportadora&r en la que está el &eTúnel&r, el &eTúnel&r filtrará 1 &eObjeto&r de la Pila de &eObjetos&r a la &eCinta Transportadora&r perpendicular, mientras deja el resto de los &eObjetos&r en la primera &eCinta Transportadora&r. ",
     "",
-    "Si solo hay 1 &eObjeto&r, se moverá a través del &eTúnel&r como de costumbre.",
+    "Si solo hay 1 &eObjeto&r, se moverá a través del &eTúnel&r como de costumbre."
   ],
   "quest.4194397DFD0199C2.quest_desc": [
     "Los &6Crafters Mecánicos&r se pueden usar para &6Auto-Crafteo&r y Recetas que son más grandes que una Rejilla de Crafteo de 3x3 como la &6Rueda Trituradora&r. ",
@@ -152,7 +152,7 @@
     "",
     "Después de eso, puedes suministrar &dEnergía Rotacional&r a cualquiera de los &6Crafters Mecánicos&r (comparten &dEngranajes&r) para iniciar las Recetas. ",
     "",
-    "Si no funciona, asegúrate de que todos los &eObjetos&r estén dentro, que todas las flechas estén orientadas correctamente y que tenga suficiente &dEnergía Rotacional&r.",
+    "Si no funciona, asegúrate de que todos los &eObjetos&r estén dentro, que todas las flechas estén orientadas correctamente y que tenga suficiente &dEnergía Rotacional&r."
   ],
   "quest.6353A39CBEE599A0.title": "&eVínculo de Stock",
   "quest.72537968598AB884.title": "&6Gafas de Ingeniero",
@@ -163,7 +163,7 @@
     "",
     "Las &bInterfaces de Fluidos Portátiles&r necesitarán un espacio de 1 o 2 Bloques entre un punto de encuentro para que funcionen. ",
     "",
-    "Si tenemos todo eso, la &bInterfaz de Fluidos Portátil&r conectada al &aArtilugio&r detendrá el &aArtilugio&r para tomar &bFluidos&r de entrada o salida de la segunda &bInterfaz de Fluidos Portátil&r para agregarlo a los &bTanques de Fluidos&r dentro del &aArtilugio&r.",
+    "Si tenemos todo eso, la &bInterfaz de Fluidos Portátil&r conectada al &aArtilugio&r detendrá el &aArtilugio&r para tomar &bFluidos&r de entrada o salida de la segunda &bInterfaz de Fluidos Portátil&r para agregarlo a los &bTanques de Fluidos&r dentro del &aArtilugio&r."
   ],
   "quest.133CA315A1443A49.quest_desc": [
     "Las &bBombas Mecánicas&r usarán Potencia Rotacional para mover &bFluidos&r a través de &bTuberías&r. ",
@@ -172,7 +172,7 @@
     "",
     "Luego, aliméntala con &dPotencia Rotacional&r con un &6Engranaje&r cerca de ella. La dirección no cambia nada, pero la Velocidad afectará qué tan rápido se mueven los &bFluidos&r. ",
     "",
-    "¡Las &bBombas Mecánicas&r también serán necesarias para otras Máquinas como la &bPolea de Manguera&r!",
+    "¡Las &bBombas Mecánicas&r también serán necesarias para otras Máquinas como la &bPolea de Manguera&r!"
   ],
   "quest.754B8F1FBCD983C5.title": "&eMarcador de Cotizaciones",
   "quest.5B36DE3826F26963.title": "&d&lPotencia Rotacional",
@@ -187,7 +187,7 @@
     "",
     "Cuando un &8Eje&r se mueve, todos los &8Ejes&r conectados a él (en el mismo eje) se moverán con él. ",
     "",
-    "Craftea 2 &8Aleaciones de Andesita&r para crear 8 &8Ejes&r.",
+    "Craftea 2 &8Aleaciones de Andesita&r para crear 8 &8Ejes&r."
   ],
   "quest.6353A39CBEE599A0.quest_desc": [
     "¿Te gusta combinar Inventarios y crear una forma de ver e interactuar con todos esos Inventarios con unas pocas &6Máquinas&r simples similares a &b&lAE2&r y &7&lAlmacenamiento Sofisticado&r? ",
@@ -198,7 +198,7 @@
     "",
     "También puedes Hacer Clic Derecho en otro &eVínculo de Stock&r con un &eVínculo de Stock&r en la mano para sintonizarlos a la misma &eRed&r. Cuando el nuevo &eVínculo de Stock&r se coloca en otro &eEmpaquetador&r, su Bloque de Inventario se agregará a la misma &eRed&r. ",
     "",
-    "¡Si deseas Interactuar con estas &eRedes&r necesitarás otros Bloques!",
+    "¡Si deseas Interactuar con estas &eRedes&r necesitarás otros Bloques!"
   ],
   "quest.47A6769B6BF1A46D.title": "&eEmbudo de Andesita",
   "quest.72DCE154E1714890.title": "&6Sierra Mecánica",
@@ -213,14 +213,14 @@
     "",
     "Si la Fuente de &9Agua&r es infinita, la &bPolea de Manguera&r no extraerá Bloques de Fuente, pero seguirá extrayendo &bFluido&r. ",
     "",
-    "Esto también funcionará con Bloques de Fuente de &cLava&r, pero esos no son infinitos. ¡Así que quizás quieras echar un vistazo a &c&lEl Nether&r para eso, ya que es prácticamente infinito allí!",
+    "Esto también funcionará con Bloques de Fuente de &cLava&r, pero esos no son infinitos. ¡Así que quizás quieras echar un vistazo a &c&lEl Nether&r para eso, ya que es prácticamente infinito allí!"
   ],
   "quest.7242F591DA474B37.quest_desc": [
     "Los &bFluidos &fy &bLíquidos&r no son lo más importante en todos los aspectos de &6&lCreate&r, pero la suerte sí lo es, ¡lo más probable es que te los encuentres de todos modos! ",
     "",
     "Necesitarás aprender el difícil camino de la &bLogística de Fluidos&r para usarlos y moverlos. ",
     "",
-    "¡Y para empezar, necesitarás &cCobre&r!",
+    "¡Y para empezar, necesitarás &cCobre&r!"
   ],
   "quest.7C8CDD259495A31A.title": "&eTúnel de Andesita",
   "quest.0759CA52EECF3B49.title": "&6Arado Mecánico",
@@ -235,14 +235,14 @@
     "",
     "¿Quieres colocar &9Agua&r? Necesitarás &cCarcasas de Cobre&r. ¿Quieres recoger &9Agua&r? Necesitarás &cCarcasas de Cobre&r. ",
     "",
-    "Se hacen igual que las &8Carcasas de Andesita&r, aplica un &cLingote de Cobre&r a un Tronco Descortezado.",
+    "Se hacen igual que las &8Carcasas de Andesita&r, aplica un &cLingote de Cobre&r a un Tronco Descortezado."
   ],
   "quest.54EC1C7FC1DA9107.quest_desc": [
     "Las &dTransmisiones de Cadena Ajustables&r funcionan como las &dTransmisiones de Cadena Encajonadas&r, solo que con más configuraciones. ",
     "",
     "Si enviamos una &4Señal de Redstone&r a la &dTransmisión de Cadena Ajustable&r a la que está conectado el &8Eje&r original, ¡los otros &8Ejes de Transmisión de Cadena&r duplicarán su Velocidad! ",
     "",
-    "Sin embargo, si enviamos una a una &dTransmisión de Cadena&r diferente, ¡la Velocidad de esa &dTransmisión de Cadena&r se reducirá a la mitad!",
+    "Sin embargo, si enviamos una a una &dTransmisión de Cadena&r diferente, ¡la Velocidad de esa &dTransmisión de Cadena&r se reducirá a la mitad!"
   ],
   "quest.127F9EAC7C305BF5.quest_desc": [
     "¡Confía en mí cuando digo que necesitarás una &6Llave Inglesa&r! ",
@@ -253,7 +253,7 @@
     "",
     "Para Rotar un Bloque simplemente Haz Click Derecho normal en ellos con la &6Llave Inglesa&r. ¡Desafortunadamente esto no nos da &dPotencia Rotacional&r gratis, pero sigue siendo útil para los descuidos! ",
     "",
-    "También será útil para configurar &aArtilugios&r, pero eso es para más tarde.",
+    "También será útil para configurar &aArtilugios&r, pero eso es para más tarde."
   ],
   "quest.4285510271B5223D.title": "&dCaja de Cambios",
   "quest.38CB5044AB3F859B.title": "&aSúper-Pegamento",
@@ -266,7 +266,7 @@
     "",
     "Luego, &aPega&r los lados de los &aChasis Radiales&r para &aPegar&r cada Bloque dentro de un Radio establecido del &aChasis&r. ¡Por cierto, Radio significa círculo! ",
     "",
-    "Puedes cambiar qué tan lejos llega el círculo con una &6Llave Inglesa&r en el &aChasis Radial&r.",
+    "Puedes cambiar qué tan lejos llega el círculo con una &6Llave Inglesa&r en el &aChasis Radial&r."
   ],
   "quest.13AEBC331F29BC3D.title": "&e&lLogística de Objetos",
   "quest.77BE3D9D274F72F1.title": "&5Estaciones de Tren",
@@ -276,7 +276,7 @@
     "",
     "Obviamente, tiene que ser movida por un &aMecanismo&r para funcionar. ",
     "",
-    "También colocará automáticamente los Cultivos recolectados en los Inventarios conectados al &aMecanismo&r. Si no, dejará caer los Cultivos al suelo.",
+    "También colocará automáticamente los Cultivos recolectados en los Inventarios conectados al &aMecanismo&r. Si no, dejará caer los Cultivos al suelo."
   ],
   "quest.3314FBC4FEAE1D08.quest_desc": [
     "¡El &6Desplegador&r es una &6Máquina&r muy divertida para pinchar! ",
@@ -285,7 +285,7 @@
     "",
     "Esto imitará muchas acciones que podemos hacer, como añadir &6Cera&r al &cCobre&r. ",
     "",
-    "Lo más probable es que lo uses para Carcasas de &8Andesita&r/&cCobre&r/&eLatón&r y &4Cuarzo Rosa Pulido&r.",
+    "Lo más probable es que lo uses para Carcasas de &8Andesita&r/&cCobre&r/&eLatón&r y &4Cuarzo Rosa Pulido&r."
   ],
   "quest.3F2C1A81C17D2D67.quest_desc": [
     "Los &6Brazos Mecánicos&r deben configurarse antes de Colocarlos, como el &eEyector Ponderado&r. ",
@@ -295,7 +295,7 @@
     "",
     "Una vez que tenga &dPotencia Rotacional&r, un &eObjeto&r en cualquier Bloque de Entrada, y espacio en cualquier Bloque de Salida, comenzará a mover &eObjetos&r. Irá más rápido cuanta más Velocidad se le dé. ",
     "",
-    "Como el &eTúnel de Latón&r, el &6Brazo Mecánico&r tiene Modos de Distribución. ¡Afortunadamente muchos menos! Round Robin: irá en orden para Entradas y Salidas. Round Robin Forzado: esperará hasta que cada Salida tenga espacio o cada Entrada tenga &eObjetos&r disponibles. Preferir Primer Objetivo: irá por el Bloque más cercano a él.",
+    "Como el &eTúnel de Latón&r, el &6Brazo Mecánico&r tiene Modos de Distribución. ¡Afortunadamente muchos menos! Round Robin: irá en orden para Entradas y Salidas. Round Robin Forzado: esperará hasta que cada Salida tenga espacio o cada Entrada tenga &eObjetos&r disponibles. Preferir Primer Objetivo: irá por el Bloque más cercano a él."
   ],
   "quest.3697AAF8F281B247.title": "&bMáquina de Vapor",
   "quest.67A46ED73E488CEE.quest_desc": [
@@ -303,14 +303,14 @@
     "",
     "Sin embargo, en lugar de detener la &dPotencia Rotacional&r, ¡el &dCambio de Marcha&r cambiará su Dirección! ",
     "",
-    "Si va en &e&oSentido Horario&r hacia el &dCambio de Marcha&r alimentado, saldrá en &9&oSentido Antihorario&r, y viceversa.",
+    "Si va en &e&oSentido Horario&r hacia el &dCambio de Marcha&r alimentado, saldrá en &9&oSentido Antihorario&r, y viceversa."
   ],
   "quest.39A7619B4C5592BE.quest_desc": [
     "¡Los &bDrenajes de Objetos&r son lo que podemos usar para extraer masivamente &bFluido&r de los &eObjetos&r! ",
     "",
     "Si una Botella o Cubo se lanza encima del &bDrenaje&r: ya sea por Cintas, Canaletas o Manos, el &bFluido&r se vaciará en el &bDrenaje&r. ",
     "",
-    "El &eObjeto&r ahora vacío será empujado fuera del &bDrenaje&r en la dirección opuesta, y el &bFluido&r quedará en el &bDrenaje&r esperando ser &bTransportado&r.",
+    "El &eObjeto&r ahora vacío será empujado fuera del &bDrenaje&r en la dirección opuesta, y el &bFluido&r quedará en el &bDrenaje&r esperando ser &bTransportado&r."
   ],
   "quest.3C892B33758B7BA6.quest_desc": [
     "¡Los &dEngranajes &fy los &dEngranajes Grandes&r pueden interactuar entre sí para cambiar Velocidad y Estrés! ",
@@ -319,13 +319,13 @@
     "",
     "Esto también funciona a la inversa, si pones un &dEngranaje Grande&r diagonal a un &dEngranaje&r, el &dEngranaje Grande&r girará a la mitad de Velocidad. ",
     "",
-    "Estos también cambiarán las Unidades de Estrés de los &dEngranajes&r. Más Velocidad, más Estrés. Menos Velocidad, menos Estrés.",
+    "Estos también cambiarán las Unidades de Estrés de los &dEngranajes&r. Más Velocidad, más Estrés. Menos Velocidad, menos Estrés."
   ],
   "quest.51EA6B1452883AB2.quest_desc": [
     "Los Chasis Lineales funcionan como Masilla en la vida real, solo se conectan entre sí.\\n",
     "Los Chasis Lineales, que miran en la misma dirección, se conectarán automáticamente como si estuvieran Pegados.\\nOtros Chasis Lineales o los que miran en direcciones diferentes, no se pegarán.\\n",
     "Puedes usar Pegamento en la Parte Superior e Inferior de los Chasis Lineales para conectar una línea de Bloques desde él.\\nAsí que todos los Bloques encima de esos estarán Pegados al Chasis Lineal. ¡Muy útil para ahorrar Pegamento!\\n",
-    "Con la Llave Inglesa puedes establecer cuántos Bloques se Pegan en la Parte Superior o Inferior de los Chasis Lineales.",
+    "Con la Llave Inglesa puedes establecer cuántos Bloques se Pegan en la Parte Superior o Inferior de los Chasis Lineales."
   ],
   "quest.3B3B38B17CF5D81C.title": "&ePuerto Rana de Paquete",
   "quest.75B14A09FE39EDDA.title": "&aCarro de Pórtico",
@@ -339,7 +339,7 @@
     "",
     "Una vez que tiene un objetivo y está colocado, ¡se le puede alimentar con &dEnergía Rotacional&r para cargarlo! Entonces, cuando se coloca un &eObjeto&r en el &eEjector Contrapesado&r, ¡lo lanzará! ",
     "",
-    "Puedes mantener presionados algunos de los Lados para cambiar el Tamaño de Pila necesario para lanzar &eObjetos&r.",
+    "Puedes mantener presionados algunos de los Lados para cambiar el Tamaño de Pila necesario para lanzar &eObjetos&r."
   ],
   "quest.3D2A03EB2B91E9C1.title": "&eCanaleta",
   "quest.2D96965317D3CFEC.quest_desc": [
@@ -353,18 +353,18 @@
     "",
     "Los &5Horarios&r son Objetos que pueden ser \"Codificados\" para ordenar a nuestros &5Conductores&r que realicen ciertas tareas. Las tareas son ya sea: ir a la &5Estación&r, recoger o dejar Paquetes, cambiar título, o cambiar velocidad máxima. ",
     "",
-    "Una vez que añadimos una tarea, ¡podemos editar sus configuraciones para cambiar cuándo comenzará la siguiente tarea! ¡Estas pueden ser ya sea un cierto Tiempo esperado, Hora del Día, cantidad de cosas en el &5Tren&r, o incluso &4Redstone&r!",
+    "Una vez que añadimos una tarea, ¡podemos editar sus configuraciones para cambiar cuándo comenzará la siguiente tarea! ¡Estas pueden ser ya sea un cierto Tiempo esperado, Hora del Día, cantidad de cosas en el &5Tren&r, o incluso &4Redstone&r!"
   ],
   "quest.459BA85E48B343AE.title": "&aChasis Radial",
   "quest.7D67058592EE5958.quest_desc": [
-    "El Cañón construirá las estructuras a partir de Esquemas, tomando materiales de cofres cercanos y usando pólvora como combustible.",
+    "El Cañón construirá las estructuras a partir de Esquemas, tomando materiales de cofres cercanos y usando pólvora como combustible."
   ],
   "quest.09E34E1F9C751458.quest_desc": [
     "La &dCaja de Cambios Vertical&r es como la &dCaja de Cambios&r normal si alguien la hubiera girado. ",
     "",
     "Tiene 4 &8Ejes&r internos solo que esta vez en lugar de las Direcciones Cardinales, son (desde donde la colocas) Adelante, Atrás, Arriba y Abajo. ",
     "",
-    "¡También como la &dCaja de Cambios&r normal, mantendrá la Velocidad y las Unidades de Estrés del &8Eje&r original!",
+    "¡También como la &dCaja de Cambios&r normal, mantendrá la Velocidad y las Unidades de Estrés del &8Eje&r original!"
   ],
   "quest.76CBFA38D021AC95.title": "&dMolinos de Viento",
   "quest.4285510271B5223D.quest_desc": [
@@ -372,7 +372,7 @@
     "",
     "La &dCaja de Cambios&r normal tendrá 4 &8Ejes&r internos, en cada una de las Direcciones Cardinales: Norte, Este, Sur y Oeste. ",
     "",
-    "Los otros &8Ejes&r coincidirán con la Velocidad y las Unidades de Esfuerzo pero también girarán en direcciones diferentes al &8Eje&r original.",
+    "Los otros &8Ejes&r coincidirán con la Velocidad y las Unidades de Esfuerzo pero también girarán en direcciones diferentes al &8Eje&r original."
   ],
   "quest.1C2309DB4B890E71.title": "&bSurtidor",
   "quest.4EE10B8E194F5CA9.quest_desc": [
@@ -381,7 +381,7 @@
     "",
     "Tritura &5Obsidiana&r para obtener &5Polvo de Obsidiana&r.\\nLuego, usa un &bSurtidor&r para colocar &cLava&r en el &5Obsidiana Triturada&r.\\n",
     "¡Después de eso, Prénsalo dos veces con &6Prensas Mecánicas&r y obtendrás &5Metal Resistente&r!\\n",
-    "¡El &5Metal Resistente&r se puede aplicar a una &eCarcasa de Latón&r para hacer &5Carcasas de Tren&r!",
+    "¡El &5Metal Resistente&r se puede aplicar a una &eCarcasa de Latón&r para hacer &5Carcasas de Tren&r!"
   ],
   "quest.09E34E1F9C751458.title": "&dCaja de Cambios Vertical",
   "quest.3C99017FD32B6DE2.quest_desc": [
@@ -391,7 +391,7 @@
     "",
     "¡Afortunadamente esto es &6&lVR SMP&r así que puedes hacer &eLatón&r de muchas maneras diferentes! ",
     "",
-    "Pero la forma de &6&lCreate&r sería lanzar un &cLingote de Cobre&r y un &7Lingote de Zinc&r en una &8Cuenca&r debajo de un &6Mezclador Mecánico&r, mientras la &8Cuenca&r está calentada.",
+    "Pero la forma de &6&lCreate&r sería lanzar un &cLingote de Cobre&r y un &7Lingote de Zinc&r en una &8Cuenca&r debajo de un &6Mezclador Mecánico&r, mientras la &8Cuenca&r está calentada."
   ],
   "quest.78656C89EEE80DB5.title": "&eTúnel de Latón",
   "quest.16B0C1F7B951C19D.quest_desc": [
@@ -401,7 +401,7 @@
     "",
     "Los &ePaquetes&r son &eObjetos&r y cuando se Colocan en el Suelo se convertirán en Entidades. Puedes Hacer Click Derecho en ellos después de que fueron Colocados para Recogerlos, o Romperlos para sacar los &eObjetos&r. ¡También puedes moverlos como cualquier otra Entidad! ",
     "",
-    "Los &ePaquetes&r también pueden usarse para interactuar con otras &6Máquinas&r. ¡Como ser colocados en &8Cintas Transportadoras de Cadena&f o &eCintas&r!",
+    "Los &ePaquetes&r también pueden usarse para interactuar con otras &6Máquinas&r. ¡Como ser colocados en &8Cintas Transportadoras de Cadena&f o &eCintas&r!"
   ],
   "quest.76CBFA38D021AC95.quest_desc": [
     "Los &dMolinos de Viento&r son un poco más complicados que las &9Ruedas Hidráulicas&r, ¡pero también vienen con más personalización y, por supuesto, Velocidad y Unidades de Estrés! ",
@@ -412,7 +412,7 @@
     "",
     "También necesitaremos al menos 8 Bloques tipo &dAspa de Molino de Viento&r, que son las &dAspas del Molino de Viento&r o Lana. ¡Cuantos más tengamos, más rápido girará el &dMolino de Viento&r! ",
     "",
-    "Una vez que todo esté listo, simplemente haz Clic Derecho en el &dSoporte&r con una Mano Vacía para encenderlo.",
+    "Una vez que todo esté listo, simplemente haz Clic Derecho en el &dSoporte&r con una Mano Vacía para encenderlo."
   ],
   "quest.3F02EF19112D23BE.title": "&6Ruedas Trituradoras",
   "quest.4C31649D721F76B5.title": "&6Cosechadora Mecánica",
@@ -425,7 +425,7 @@
     "",
     "Luego podemos colocar el &5Buzón&r cerca y cuando un &5Tren &fllegue a la &5Estación&r interactuarán con el &5Buzón&r. ",
     "",
-    "En la GUI del &5Buzón&r podemos cambiar su Dirección, lo que afectará si los &ePaquetes&r se entregan o se envían desde él. Si la Dirección del &ePaquete&r coincide con la Dirección del &5Buzón&r, se enviará al &5Buzón&r. ¡Si no coincide, irá del &5Buzón&r a tu &5Tren&r!",
+    "En la GUI del &5Buzón&r podemos cambiar su Dirección, lo que afectará si los &ePaquetes&r se entregan o se envían desde él. Si la Dirección del &ePaquete&r coincide con la Dirección del &5Buzón&r, se enviará al &5Buzón&r. ¡Si no coincide, irá del &5Buzón&r a tu &5Tren&r!"
   ],
   "quest.54EC1C7FC1DA9107.title": "&dTransmisión de Cadena Ajustable",
   "quest.09936F8FCEA72C5C.quest_desc": [
@@ -433,7 +433,7 @@
     "",
     "Los Bloques deben estar &aPegados&r juntos y cualquier Bloque que requiera &dPotencia Rotacional&r funcionará automáticamente.",
     "",
-    "Para \"desmontar\" los Bloques de la &7Vagoneta&r, simplemente apaga la &4señal de Redstone&r y deja que la &7Vagoneta&r pase.",
+    "Para \"desmontar\" los Bloques de la &7Vagoneta&r, simplemente apaga la &4señal de Redstone&r y deja que la &7Vagoneta&r pase."
   ],
   "quest.12274935C3D20C74.quest_desc": [
     "Como la totalidad de Consejos de Construcción en &6&lVR SMP&r, no puedo enseñarte cómo diseñar tu &5Tren&r... ¡pero puedo darte Consejos! ",
@@ -444,7 +444,7 @@
     "",
     "¿Qué tal hacerlo bonito? Bueno, Escaleras, Losas y Trampillas ayudan a darle Forma, así como el Volante o los &dEngranajes&r dan bonitos bordes redondos. ",
     "",
-    "¡Demonios, incluso puedes ponerle una Fogata para hacer una Máquina de Vapor!",
+    "¡Demonios, incluso puedes ponerle una Fogata para hacer una Máquina de Vapor!"
   ],
   "quest.12274935C3D20C74.title": "Decorando tu &5Tren&r",
   "quest.3B3B38B17CF5D81C.quest_desc": [
@@ -460,7 +460,7 @@
     "",
     "Si coincide con la Dirección, el &ePaquete&r será tomado en el &ePuerto Rana&r. ¡Si no hay Dirección coincidente el &ePaquete&r simplemente dará vueltas! ",
     "",
-    "¡Los &ePaquetes&r también pueden enviarse y tomarse automáticamente de los &ePuertos Rana&r con &eTolvas &fy &eCintas&r!",
+    "¡Los &ePaquetes&r también pueden enviarse y tomarse automáticamente de los &ePuertos Rana&r con &eTolvas &fy &eCintas&r!"
   ],
   "quest.754B8F1FBCD983C5.quest_desc": [
     "Los &eMarcadores de Cotizaciones&r pueden configurarse en la &eRed&r haciendo Clic Derecho en el &eEnlace de Cotizaciones &fcon el &eMarcador de Cotizaciones&r en la Mano. ",
@@ -469,11 +469,11 @@
     "",
     "Sabrás que son un &eGuardián de Cotizaciones&r por su estereotipada Visera &aVerde&r. Ahora podemos hacer Clic Derecho en el &eGuardián de Cotizaciones&r para ver y pedir &eObjetos&r de nuestra &eRed&r. ",
     "",
-    "Cuando pidas &eObjetos&r, se colocarán en un &ePaquete &fdesde un &eEmpaquetador &fdebajo del &eEnlace de Cotizaciones&r.",
+    "Cuando pidas &eObjetos&r, se colocarán en un &ePaquete &fdesde un &eEmpaquetador &fdebajo del &eEnlace de Cotizaciones&r."
   ],
   "quest.2C2958E38293717E.title": "&6&lCreate&r 1.21",
   "quest.7EEEEDD5FF31ACD3.quest_desc": [
-    "La &eTolva Inteligente&r es una &eTolva&r con opciones para Filtrar.",
+    "La &eTolva Inteligente&r es una &eTolva&r con opciones para Filtrar."
   ],
   "quest.7242F591DA474B37.title": "&b&lLogística de Fluidos",
   "quest.77BE3D9D274F72F1.quest_desc": [
@@ -487,7 +487,7 @@
     "",
     "También puedes Hacer Clic en \"Crear Nuevo Tren\", para comenzar a hacer tu primer &5Tren&r. Después de Hacer Clic, una de las &7Vías&r aparecerá en &9Azul&r, esta es la &7Vía&r en la que puedes colocar &5Boggies&r. ",
     "",
-    "Haz Clic Derecho en esa &7Vía&r con una &5Carcasa de Tren&r para hacer un &5Boogie&r, también conocido como &5Ruedas de Tren&r. Haz Clic Derecho en las Ruedas reales para cambiar su diseño. Entonces puedes...",
+    "Haz Clic Derecho en esa &7Vía&r con una &5Carcasa de Tren&r para hacer un &5Boogie&r, también conocido como &5Ruedas de Tren&r. Haz Clic Derecho en las Ruedas reales para cambiar su diseño. Entonces puedes..."
   ],
   "quest.13AEBC331F29BC3D.quest_desc": [
     "La &eLogística de Objetos&r es importante para &6&lCreate&r. Los &6Molinos&r necesitan &eObjetos&f, los &6Desplegadores &fnecesitan &eObjetos&f, los &6Mezcladores Mecánicos&f necesitan &eObjetos&r, y así sucesivamente. ",
@@ -504,14 +504,14 @@
     "",
     "Los &eObjetos&r serán llevados a donde vaya la &eCinta&r. Si termina abruptamente, los &eObjetos&r simplemente serán Soltados. Si va a un &eDepósito&r, el &eObjeto&r se colocará en un &eDepósito&r. Si va debajo de una &6Máquina&r, la &6Máquina&r lo usará. ",
     "",
-    "¡Si quieres sacar &eObjetos &fde la &eCinta&r puedes simplemente Hacer Click Derecho en ella!",
+    "¡Si quieres sacar &eObjetos &fde la &eCinta&r puedes simplemente Hacer Click Derecho en ella!"
   ],
   "quest.3AF2BC9A0E298882.quest_desc": [
     "Con nuestras &8Aleaciones de Andesita&r ahora podemos hacer &8Carcasa de Andesita&r. ",
     "",
     "¡Coge algo de Madera, Descortézala con un Hacha, y luego Haz Click Derecho en la Madera Descortezada con la &8Aleación de Andesita&r! ¡Eso nos dará nuestra &8Carcasa de Andesita&r! ",
     "",
-    "¡La &8Carcasa de Andesita&r será necesaria para muchas, muchas, muchas &6Máquinas&r! Y se ve bien para decoración.",
+    "¡La &8Carcasa de Andesita&r será necesaria para muchas, muchas, muchas &6Máquinas&r! Y se ve bien para decoración."
   ],
   "quest.6893D537716AA748.quest_subtitle": "Yo solo los llamo Engranajes",
   "quest.45EC31812FB9934D.quest_desc": [
@@ -523,7 +523,7 @@
     "",
     "¡La mejor parte es que podemos añadir &aPostes de Extensión de Pistón&r a la parte trasera del &aPistón&r para cambiar qué tan lejos puede moverse el &aPistón&r! ",
     "",
-    "Cada nuevo &aPoste&r añade un nuevo Bloque de distancia. ¡No estoy seguro del máximo que puedes añadir, quizás eso sea algo que puedas descubrir por ti mismo!",
+    "Cada nuevo &aPoste&r añade un nuevo Bloque de distancia. ¡No estoy seguro del máximo que puedes añadir, quizás eso sea algo que puedas descubrir por ti mismo!"
   ],
   "quest.38CB5044AB3F859B.quest_desc": [
     "¡El &aSúper-Pegamento&r se usa para pegar Bloques! Para moverlos con &aArtilugios&r. ",
@@ -534,7 +534,7 @@
     "",
     "También puedes combinar otros Bloques &aPegados&r a diferentes Bloques &aPegados&r. ¡Todos reciben &aPegamento&r! ",
     "",
-    "Además esto afectará a otros Bloques cerca del originalmente &aPegado&r. Los Bloques adyacentes a Bloques &aPegados&r se moverán con ellos. Lo mismo con Bloques que están unidos a Bloques &aPegados&r, ¡como Antorchas o Señales!",
+    "Además esto afectará a otros Bloques cerca del originalmente &aPegado&r. Los Bloques adyacentes a Bloques &aPegados&r se moverán con ellos. Lo mismo con Bloques que están unidos a Bloques &aPegados&r, ¡como Antorchas o Señales!"
   ],
   "quest.71B1B53A03A16296.title": "&bInterfaces de Fluidos Portátiles",
   "quest.29917E6196649F5D.quest_desc": [
@@ -544,7 +544,7 @@
     "",
     "Esto es importante porque la Velocidad afectará cómo funcionan otras &6Máquinas&r. Algunas necesitarán una cierta Velocidad y otras funcionarán más eficientemente a mayores Velocidades. ",
     "",
-    "Podemos colocar un Velocímetro (sí, como en un coche) en nuestro Sistema Cinético para ver qué tan rápido se mueve todo.",
+    "Podemos colocar un Velocímetro (sí, como en un coche) en nuestro Sistema Cinético para ver qué tan rápido se mueve todo."
   ],
   "quest.75B14A09FE39EDDA.quest_subtitle": "Postes de Barbería",
   "quest.69EE22CB4FF1E591.title": "&a&lArtilugios",
@@ -563,14 +563,14 @@
     "",
     "¿Por qué sigo diciendo \"configurada para ir\"? ¡Porque hay configuraciones de destino con el Modo de Movimiento! ",
     "",
-    "¡Estas decidirán dónde terminarán deteniéndose los Bloques!",
+    "¡Estas decidirán dónde terminarán deteniéndose los Bloques!"
   ],
   "quest.72C7698072BF0F1D.quest_desc": [
     "La &dManivela&r es la forma más simple y peor de generación de &dEnergía Rotacional&r. ",
     "",
     "Cuando mantienes presionado Clic Derecho se moverá en &e&osentido horario&r y si mantienes presionado Shift Clic Derecho se moverá en &9&osentido antihorario&r. ",
     "",
-    "Solo da una pequeña cantidad de Unidades de Estrés y se detendrá después de que dejes de sostenerla.",
+    "Solo da una pequeña cantidad de Unidades de Estrés y se detendrá después de que dejes de sostenerla."
   ],
   "quest.0A4962728C98DAD9.title": "&eBóvedas de Objetos",
   "quest.483892F0A0F75B97.quest_desc": [
@@ -584,7 +584,7 @@
     "",
     "Sin embargo, cuando consigamos que las &bTuberías&r empiecen a fluir, podemos usarlas para sacar &bFluidos&r de un Bloque Fuente o lo contrario, colocando Bloques Fuente. ",
     "",
-    "Sin embargo, la &bTubería&r necesitará tener un Extremo Abierto para hacerlo, por lo que no puede haber Bloques en el camino.",
+    "Sin embargo, la &bTubería&r necesitará tener un Extremo Abierto para hacerlo, por lo que no puede haber Bloques en el camino."
   ],
   "quest.0759CA52EECF3B49.quest_desc": [
     "¡El &6Arado Mecánico&r arará a través de cualquier cosa en su camino! Bueno, al menos lo que pueda mover. ",
@@ -593,7 +593,7 @@
     "",
     "¡Cuando se usa sobre Tierra o Hierba, hará Tierra de Cultivo! ¡Perfecto para Mega-Granjas! ",
     "",
-    "Puedes usar también el &6Arado&r para mover Mobs sin matarlos. Bueno, el &6Arado&r no los matará, lo que sea que golpeen podría hacerlo.",
+    "Puedes usar también el &6Arado&r para mover Mobs sin matarlos. Bueno, el &6Arado&r no los matará, lo que sea que golpeen podría hacerlo."
   ],
   "quest.1712C3B3CF158843.quest_desc": [
     "Para hacer el &eMecanismo de Precisión&r necesitaremos 3 &6Desplegadores&r, 3 &eDepósitos&f/&eCintas&r, 1 &ePlaca de Oro&r, 5 Engranajes, 5 Ruedas Dentadas Grandes, y 5 &7Pepitas de Hierro&r, ¡además de suerte! ",
@@ -604,7 +604,7 @@
     "",
     "Luego, una vez que haya sido procesado a través de los 3, ¡repítelo! Y hazlo 5 veces seguidas. ",
     "",
-    "Al final, solo hay un 80% de probabilidad de que realmente lo haga. ¡El otro 20% verá todo tu trabajo desaparecer POOF!",
+    "Al final, solo hay un 80% de probabilidad de que realmente lo haga. ¡El otro 20% verá todo tu trabajo desaparecer POOF!"
   ],
   "quest.2D96965317D3CFEC.title": "&5Conductores",
   "quest.1E9B2D814F50A265.quest_desc": [
@@ -624,7 +624,7 @@
     "",
     "En lugar de Lava también podemos colocar Agua frente a él. Esto lavará lo que esté frente a él como Polvo de Hormigón en Hormigón. ",
     "",
-    "¡Y por último, en lugar de Fuego podemos usar Fuego de Alma para embrujar Objetos! Esto cambiará Objetos ya sea en variantes del Nether o en Objetos completamente diferentes.",
+    "¡Y por último, en lugar de Fuego podemos usar Fuego de Alma para embrujar Objetos! Esto cambiará Objetos ya sea en variantes del Nether o en Objetos completamente diferentes."
   ],
   "quest.087F6C09CB5B2D1A.title": "&bTubería de Fluido Inteligente",
   "quest.3314FBC4FEAE1D08.title": "&6Desplegador",
@@ -638,7 +638,7 @@
     "",
     "Los &ePaquetes&r luego se pueden sacar a Mano o con una &eCinta Transportadora&r. También puedes enviar &ePaquetes&r de regreso al &eEmpaquetador&r para volver a poner los &eObjetos&r en un Inventario. ",
     "",
-    "Si colocas y nombras un Letrero en el &eEmpaquetador&r, le dará a todos los &ePaquetes&r que haga una Dirección.",
+    "Si colocas y nombras un Letrero en el &eEmpaquetador&r, le dará a todos los &ePaquetes&r que haga una Dirección."
   ],
   "quest.1B182A30604655E2.quest_desc": [
     "Los &cQuemadores de Blaze&r son bastante fáciles de Fabricar, solo necesitarás algunas &7Placas de Hierro&r con un único Bloque de &4Netherrack&r. ",
@@ -651,7 +651,7 @@
     "",
     "El Combustible de Horno solo los Calentará un poco, ¡pero las &cTortas de Blaze&r los harán &bSúper-Calentados&r! Sí, &bSúper-Calentado&r es más caliente que &6Naranja&r Caliente. ",
     "",
-    "¡Algunas Recetas y &6Máquinas&r necesitarán ser Calentadas, como la &6Elaboración Automatizada&r, la &6Mezcla&r, y la Caldera de Vapor! ",
+    "¡Algunas Recetas y &6Máquinas&r necesitarán ser Calentadas, como la &6Elaboración Automatizada&r, la &6Mezcla&r, y la Caldera de Vapor! "
   ],
   "quest.51EA6B1452883AB2.title": "&aChasis Lineal",
   "quest.672F9CF5B0E626F1.title": "&eEmpaquetadores",
@@ -663,7 +663,7 @@
     "",
     "Luego, si hay un &eObjeto&r que contenga &bFluido&r: Cubo o Botella, entonces se llenará con el &bFluido&r en el Surtidor. ",
     "",
-    "¡Lo llenará automáticamente, no necesita Potencia Rotacional, usa la Gravedad!",
+    "¡Lo llenará automáticamente, no necesita Potencia Rotacional, usa la Gravedad!"
   ],
   "quest.495B0CC178B4CFA9.quest_desc": [
     "El &eEmbudo de Latón&r se coloca y usa de manera similar al &eTúnel de Andesita&r. ",
@@ -673,7 +673,7 @@
     "",
     "El Lado de Salida ahora vendrá con un límite. Puedes Desplazarte para establecer un número del 1 al 64. También puedes elegir si Salida exactamente esa cantidad, o hasta esa cantidad. ",
     "",
-    "Si es exactamente esa cantidad, esperará hasta que esa cantidad esté dentro del Inventario para Salida. Si es hasta, seguirá Salida &eObjetos&r hasta alcanzar ese número.",
+    "Si es exactamente esa cantidad, esperará hasta que esa cantidad esté dentro del Inventario para Salida. Si es hasta, seguirá Salida &eObjetos&r hasta alcanzar ese número."
   ],
   "quest.16B0C1F7B951C19D.title": "&ePaquetes de Cartón",
   "quest.5DC892BA79EB52EC.quest_desc": [
@@ -685,7 +685,7 @@
     "",
     "Lo último es el &6Crafteo sin Forma Automatizado&r. Para el Jugador normal esto podría ser una afirmación confusa pero créeme que no es tan malo. El &6Crafteo sin Forma&r es una Receta que se puede hacer con los ingredientes en cualquier patrón. ",
     "",
-    "¡Como Teñir Lana, el Tinte y la Lana pueden estar en cualquier parte de la Mesa de Crafteo. O incluso partes y patrones de Silent Gear!",
+    "¡Como Teñir Lana, el Tinte y la Lana pueden estar en cualquier parte de la Mesa de Crafteo. O incluso partes y patrones de Silent Gear!"
   ],
   "quest.5DD6631F5996BA71.title": "&9Ruedas Hidráulicas",
   "quest.57A7A5C79389A96A.title": "&6&lCreate&r",
@@ -698,7 +698,7 @@
     "",
     "Puedes colocar la &bTubería de Fluido Inteligente&r más adelante en el &bsistema de Tuberías&r para que solo envíe ese &bFluido&r determinado a través de las &bTuberías&r posteriores. ",
     "",
-    "¡Esto es útil para la clasificación masiva de un montón de &bTanques de Fluido&r!",
+    "¡Esto es útil para la clasificación masiva de un montón de &bTanques de Fluido&r!"
   ],
   "quest.7F0F7111552F95A9.title": "Controlando tu &5Tren",
   "quest.18914FDF9CF9EEA8.quest_desc": [
@@ -708,13 +708,13 @@
     "",
     "Si quieres más Manecillas para tu &aReloj&r, añade más Bloques frente al primer Bloque, pero asegúrate de que estos no estén &aPegados&r juntos. ",
     "",
-    "Puedes cambiar qué Manecillas son cuáles Manteniendo pulsado el &aRodamiento&r para cambiar si la primera Manecilla (Bloque más cercano) es la Manecilla de las Horas o los Minutos. ",
+    "Puedes cambiar qué Manecillas son cuáles Manteniendo pulsado el &aRodamiento&r para cambiar si la primera Manecilla (Bloque más cercano) es la Manecilla de las Horas o los Minutos. "
   ],
   "quest.75CBB5BD8C1DFEA1.title": "&8Receptáculo",
   "quest.50DBB87E53017E60.quest_desc": [
     "Las &bVálvulas de Fluido&r se pueden usar para detener el movimiento de &bFluido&r en las &bTuberías&r.\\n",
     "Dale una Rotación, lo más probable desde una &cManija de Válvula&r, para detener el movimiento de &bFluidos&r.\\n",
-    "¡Simplemente Rótala de nuevo para que los &bFluidos&r vuelvan!",
+    "¡Simplemente Rótala de nuevo para que los &bFluidos&r vuelvan!"
   ],
   "quest.75B14A09FE39EDDA.quest_desc": [
     "¿Te gustan tus &aArtilugios&r yendo solo en línea recta? ¡Entonces, el &aCarro de Pórtico&r es perfecto para ti! ",
@@ -725,7 +725,7 @@
     "",
     "¡Puedes &aPegar&r Bloques y &6Máquinas&r encima del &aCarro de Pórtico&r para que también se muevan con él! ",
     "",
-    "Los &aEjes de Pórtico&r pueden detenerse dándoles una &4Señal de Redstone&r. ¿También notas cómo se parecen a esos postes que tienen las barberías?",
+    "Los &aEjes de Pórtico&r pueden detenerse dándoles una &4Señal de Redstone&r. ¿También notas cómo se parecen a esos postes que tienen las barberías?"
   ],
   "quest.64860340A5BEBAB9.quest_desc": [
     "¡Los &eManteles&r se pueden usar para presumir de &eObjetos&r o para vender &eObjetos&r! ",
@@ -736,7 +736,7 @@
     "",
     "Coloca el &eMantel&r y podrás colocar los &eObjetos&r que quieras vender encima, y el precio debajo. ",
     "",
-    "Cuando alguien compre un &eObjeto&r, enviará un mensaje al &eVínculo de Stock&r, que &eEmpaquetará&f los &eObjetos&r comprados y tomará el precio.",
+    "Cuando alguien compre un &eObjeto&r, enviará un mensaje al &eVínculo de Stock&r, que &eEmpaquetará&f los &eObjetos&r comprados y tomará el precio."
   ],
   "quest.3A4C62865C7CC862.title": "&bTanques de Fluido",
   "quest.4C77ABCD41383F32.quest_desc": [
@@ -748,7 +748,7 @@
     "",
     "La &4Harina de Ceniza&r se crea Triturando &4Netherrack&r a través de dos Ruedas Trituradoras. ",
     "",
-    "Luego, una vez que tengamos nuestra &4Base de Pastel de Blaze&r, ¡podemos llenarla con &cLava&r de un &bSurtidor&r para hacer nuestro &cPastel de Blaze&r!",
+    "Luego, una vez que tengamos nuestra &4Base de Pastel de Blaze&r, ¡podemos llenarla con &cLava&r de un &bSurtidor&r para hacer nuestro &cPastel de Blaze&r!"
   ],
   "quest.57A7A5C79389A96A.quest_desc": [
     "¡La mayoría de los Jugadores ya conocerán &6&lCreate&r especialmente sus miles de millones de Addons! ¡No muchos Mods tienen Modpacks enteros basados en ellos! ",
@@ -757,14 +757,14 @@
     "",
     "Y créeme, querrás aprender &6&lCreate&r, ¡es súper útil! ",
     "",
-    "Para empezar necesitarás &8Andesita&r y mucha.",
+    "Para empezar necesitarás &8Andesita&r y mucha."
   ],
   "quest.2AEA51044AD44BE8.quest_desc": [
     "Los &eDepósitos&r contendrán &eObjetos&r. ¡Pueden contenerlos para procesar los &eObjetos&r, o depositarlos en una &eCanaleta&r, o incluso solo para decoración! ",
     "",
     "Puedes colocar una &eCanaleta&r cerca del final de una &eCinta&r para llevar &eObjetos&f de la &eCinta &f al &eDepósito&r. ",
     "",
-    "El &eDepósito&r también puede colocarse debajo de una &6Máquina&r para procesar &eObjetos&r dentro de él. ",
+    "El &eDepósito&r también puede colocarse debajo de una &6Máquina&r para procesar &eObjetos&r dentro de él. "
   ],
   "quest.47897D827C50629D.title": "&aExtensión de Pistón",
   "quest.4194397DFD0199C2.title": "&6Crafter Mecánico",
@@ -775,7 +775,7 @@
     "Cuando se les da &dPotencia Rotacional&r desde abajo, rotarán cualquier Bloque encima a la misma Velocidad y Dirección. ",
     "¡Los Bloques se &aPegarán&r automáticamente al &aRodamiento Mecánico&r, pero cualquier otro Bloque necesitará &aPegarse&r a ese Bloque para moverse también! ",
     "",
-    "Si usas un &aRodamiento Mecánico&r dentro de un &aArtilugio&r en sí mismo, intentará mantener el Bloque adjunto quieto en lugar de Rotar.",
+    "Si usas un &aRodamiento Mecánico&r dentro de un &aArtilugio&r en sí mismo, intentará mantener el Bloque adjunto quieto en lugar de Rotar."
   ],
   "quest.45EC31812FB9934D.title": "&aPistones Mecánicos",
   "quest.69EE22CB4FF1E591.quest_desc": [
@@ -783,7 +783,7 @@
     "",
     "Necesitarás &6Máquinas&r para mover realmente el &aArtilugio&r como &aChasis Lineales&r, necesitarás las &6Máquinas&r que quieres que funcionen como &6Taladros&r, ¡y necesitarás &aPegamento&r para mantenerlo todo unido! ",
     "",
-    "Una vez que todo esté &aPegado&r, debería moverse cuando se le dé &dPotencia Rotacional&r a la &6Máquina&r móvil del &aArtilugio&r.",
+    "Una vez que todo esté &aPegado&r, debería moverse cuando se le dé &dPotencia Rotacional&r a la &6Máquina&r móvil del &aArtilugio&r."
   ],
   "quest.67A46ED73E488CEE.title": "&dCambio de Marcha",
   "quest.133CA315A1443A49.title": "&bBomba Mecánica",
@@ -801,7 +801,7 @@
     "",
     "A continuación, está el Ángulo. El Ángulo que girará ya sea el &8Eje&r o la Polea. ¡De 360 a 1 grado! ",
     "",
-    "Por último está la Velocidad y Dirección. Cambia qué tan rápido se mueven el Eje o la Polea y ya sea en &e&oSentido Horario&r o &9&oSentido Antihorario&r.",
+    "Por último está la Velocidad y Dirección. Cambia qué tan rápido se mueven el Eje o la Polea y ya sea en &e&oSentido Horario&r o &9&oSentido Antihorario&r."
   ],
   "quest.47A6769B6BF1A46D.quest_desc": [
     "Los &eEmbudos&r son como si una Tolva y un Dispensador tuvieran un bebé. ",
@@ -809,7 +809,7 @@
     "Cuando se colocan sobre un Bloque con un Inventario, como Cofres, automáticamente sacarán &eObjetos&r de uno en uno. ",
     "Si Haces Clic Derecho Agachado, automáticamente introducirán &eObjetos&r en el Inventario. ",
     "",
-    "¡Ambos pueden desactivarse con una &4Señal de Redstone&r!",
+    "¡Ambos pueden desactivarse con una &4Señal de Redstone&r!"
   ],
   "quest.7EEEEDD5FF31ACD3.title": "&eTolva Inteligente",
   "quest.2C2958E38293717E.quest_desc": [
@@ -819,7 +819,7 @@
     "",
     "La Pulpa se hace &6Mezclando&r 4 Retoños y &9Agua&f en un &6Mezclador Mecánico&r y &8Cuenca&r. ",
     "",
-    "¡Puedes combinar &eCartones&r para hacer &eBloques de Cartón&r que pueden hacer los nuevos &eObjetos&r en &6&lCreate&r... o &eArmadura de Cartón&r!",
+    "¡Puedes combinar &eCartones&r para hacer &eBloques de Cartón&r que pueden hacer los nuevos &eObjetos&r en &6&lCreate&r... o &eArmadura de Cartón&r!"
   ],
   "quest.48BE7DAC5082044D.quest_desc": [
     "El Esfuerzo, como la &dEnergía Rotacional&r, es importante y confuso. ",
@@ -828,12 +828,12 @@
     "",
     "Algunas &6Máquinas&r también tienen Unidades de Esfuerzo máximas. Eso significa que si supera la cantidad, lo más probable es que deje de funcionar. ¡O explote, una de dos! ",
     "",
-    "Las Unidades de Esfuerzo se desarrollan a partir de &dEngranajes&r y de nuestras &6Máquinas&r que producen &dEnergía Rotacional&r. ¡Las &9Ruedas Hidráulicas&r dan poco Esfuerzo mientras que los &dMotores de Vapor&r pueden dar una tonelada!",
+    "Las Unidades de Esfuerzo se desarrollan a partir de &dEngranajes&r y de nuestras &6Máquinas&r que producen &dEnergía Rotacional&r. ¡Las &9Ruedas Hidráulicas&r dan poco Esfuerzo mientras que los &dMotores de Vapor&r pueden dar una tonelada!"
   ],
   "quest.0CF69DBA9573A7B3.quest_desc": [
     "La Mesa de Esquemas leerá y escribirá estructuras a/desde tus esquemas.",
     "",
-    "¡Puedes usarla para copiar edificios o para compartirlos con otros!",
+    "¡Puedes usarla para copiar edificios o para compartirlos con otros!"
   ],
   "quest.3AF2BC9A0E298882.title": "&6&lMáquinas",
   "quest.3029E1E133B91ED8.quest_desc": [
@@ -843,14 +843,14 @@
     "",
     "Minará tan rápido como la &dPotencia Rotacional&r le dé. Y si hay un Inventario conectado al &aArtilugio&r, el Bloque Minado se pondrá en él, en lugar de en el suelo. ",
     "",
-    "Sí, el &6Taladro&r tiene un límite, solo tiene Tier Diamante para Minar. ¡Así que nada de Minar &6AllTheModium&r!",
+    "Sí, el &6Taladro&r tiene un límite, solo tiene Tier Diamante para Minar. ¡Así que nada de Minar &6AllTheModium&r!"
   ],
   "quest.7F8E50FA436DB4E6.quest_desc": [
     "Los &dImpulsores de Cadena Encapsulados&r actuarán de forma similar a las &eCintas Transportadoras&r, conectando &8Ejes&r entre sí en una fila. ",
     "",
     "Sin embargo, hay bastantes diferencias, como que los &dImpulsores de Cadena Encapsulados&r pueden usarse con una &6Llave Inglesa&r para rotar. También necesitan colocarse directamente junto a otros &dImpulsores de Cadena&r para seguir &dGirando&r. ",
     "",
-    "Sin embargo, al igual que las &eCintas Transportadoras&r, mantienen la misma Velocidad y Unidades de Estrés que el &8Eje&r original. ¡Además, mantienen la misma dirección!",
+    "Sin embargo, al igual que las &eCintas Transportadoras&r, mantienen la misma Velocidad y Unidades de Estrés que el &8Eje&r original. ¡Además, mantienen la misma dirección!"
   ],
   "quest.3697AAF8F281B247.quest_desc": [
     "¡Este es complicado! ¡Así que escucha con atención! ",
@@ -864,7 +864,7 @@
     "",
     "3º es &9Agua&r. Este es el combustible de nuestra &bMáquina de Vapor&r, no habría Vapor sin &9Agua&r. ",
     "",
-    "¡Sin embargo, cómo &bTransportes&r el &9Agua&r es tu elección, pero para &6&lVR SMP&r recomiendo un Fregadero y &9&lID&r!",
+    "¡Sin embargo, cómo &bTransportes&r el &9Agua&r es tu elección, pero para &6&lVR SMP&r recomiendo un Fregadero y &9&lID&r!"
   ],
   "quest.476C7317510198D9.title": "&eEjector Contrapesado",
   "quest.7F0F7111552F95A9.quest_desc": [
@@ -876,7 +876,7 @@
     "",
     "Al ir Hacia Adelante ganarás mucha Velocidad, puedes verla en la Barra que reemplaza tu &aBarra de Experiencia&r. Hacia Atrás no dará tanta Velocidad. ",
     "",
-    "Si te estás acercando a una &5Estación de Tren&r y no te mueves a la velocidad de la luz, puedes Mantener Espacio para detener el &5Tren&f en la &5Estación&r. Esto es útil para desmontarlos o incluso conectar más &5Boggies&r.",
+    "Si te estás acercando a una &5Estación de Tren&r y no te mueves a la velocidad de la luz, puedes Mantener Espacio para detener el &5Tren&f en la &5Estación&r. Esto es útil para desmontarlos o incluso conectar más &5Boggies&r."
   ],
   "quest.72C7698072BF0F1D.quest_subtitle": "¡Energía Manual!",
   "quest.3314FBC4FEAE1D08.quest_subtitle": "Pinchar",
@@ -891,7 +891,7 @@
     "",
     "Si colocas una &8Cuenca&r debajo de ella, puedes usar la &6Prensa&r para combinar &bLíquidos&r, &eObjetos&r, y Bloques para crear nuevos &eObjetos&r. ",
     "",
-    "Otra opción con la &8Cuenca&r debajo de nuestra Prensa es la Fabricación por Compactación. Esta es la fabricación automatizada para Recetas que contienen solo un tipo de &eObjeto&r, ¡como 9 &7Lingotes de Hierro&f en un &7Bloque de Hierro&r!",
+    "Otra opción con la &8Cuenca&r debajo de nuestra Prensa es la Fabricación por Compactación. Esta es la fabricación automatizada para Recetas que contienen solo un tipo de &eObjeto&r, ¡como 9 &7Lingotes de Hierro&f en un &7Bloque de Hierro&r!"
   ],
   "quest.3F02EF19112D23BE.quest_desc": [
     "Necesitarás &6Fabricadores Mecánicos&r para hacer las &6Ruedas Trituradoras&r, son demasiado grandes para una Mesa de Fabricación de 3x3. También necesitarás un montón de &8Aleaciones de Andesita&r. ",
@@ -903,7 +903,7 @@
     "",
     "Una vez que estén girando (rápido y en las direcciones correctas) puedes dejar caer &eObjetos&r entre ellas y serán &6Triturados&r. ",
     "",
-    "¿Qué &eObjetos&r? Minerales &6Triturados&r de Minerales, &eObjetos&r de Piedras y Netherrack, Arena y Pedernal de Grava, ¡e incluso Verruga del Nether de Bloques de Verruga del Nether!",
+    "¿Qué &eObjetos&r? Minerales &6Triturados&r de Minerales, &eObjetos&r de Piedras y Netherrack, Arena y Pedernal de Grava, ¡e incluso Verruga del Nether de Bloques de Verruga del Nether!"
   ],
   "quest.3F663416E824720C.title": "&cCarcasas de Cobre",
   "quest.3C892B33758B7BA6.title": "¡Trabajo en equipo de &dEngranajes&r!",
@@ -915,14 +915,14 @@
     "",
     "Esto será útil para usar el &6Mezclador Mecánico&r para Mezclar y Elaborar. ",
     "",
-    "¡Y con la &6Prensa Mecánica&r para Fabricación Automática!",
+    "¡Y con la &6Prensa Mecánica&r para Fabricación Automática!"
   ],
   "quest.0F16498769DFB3B0.quest_desc": [
     "¿Para qué necesitaremos toda esa &8Andesita&r? ¡Necesitaremos &8Aleaciones de Andesita&r! ",
     "",
     "Las &8Aleaciones de Andesita&r se hacen combinando 2 &8Andesitas&r con 2 &7Pepitas de Hierro&r o 2 &7Pepitas de Zinc&r. ",
     "",
-    "Las &8Aleaciones de Andesita&r no hacen mucho por sí solas, sino que son el Ingrediente de Fabricación para casi todas las Máquinas y Objetos. Así que sí, necesitaremos unas cuantas.",
+    "Las &8Aleaciones de Andesita&r no hacen mucho por sí solas, sino que son el Ingrediente de Fabricación para casi todas las Máquinas y Objetos. Así que sí, necesitaremos unas cuantas."
   ],
   "quest.5979DE0E2BA3DAE5.title": "&7Vías de Tren",
   "quest.127F9EAC7C305BF5.title": "&6Llave Inglesa",
@@ -936,7 +936,7 @@
     "",
     "La &9Rueda Hidráulica Grande&r ocupa un área de 3x3 y otorga más Unidades de Estrés, solo que a una Velocidad menor. ",
     "",
-    "¡Puedes usar ambas juntas para obtener las mismas Unidades de Estrés y Velocidad!",
+    "¡Puedes usar ambas juntas para obtener las mismas Unidades de Estrés y Velocidad!"
   ],
   "quest.6893D537716AA748.quest_desc": [
     "¡Las &dRuedas Dentadas&r (&dEngranajes&r) son el siguiente Bloque necesario para usar la &dPotencia Rotacional&r! Se pueden conectar a &8Ejes&r u otros &dEngranajes&r para mover la &dPotencia Rotacional&r. ",
@@ -946,7 +946,7 @@
     "",
     "Los &dEngranajes Grandes&r son un poco más difíciles de usar que los &dEngranajes&r. No pueden conectarse a otros &dEngranajes Grandes&r adyacentes, ¡sino que solo pueden conectarse a &dEngranajes&r que estén en diagonal a ellos! ",
     "",
-    "La mayoría de las &6Máquinas&r necesitarán &dPotencia Rotacional&r de &dEngranajes&r conectados. Reconocerás si la &6Máquina&r tiene un &dEngranaje&r interno, eso es lo que debe moverse para usar la &6Máquina&r.",
+    "La mayoría de las &6Máquinas&r necesitarán &dPotencia Rotacional&r de &dEngranajes&r conectados. Reconocerás si la &6Máquina&r tiene un &dEngranaje&r interno, eso es lo que debe moverse para usar la &6Máquina&r."
   ],
   "quest.0A4962728C98DAD9.quest_desc": [
     "¡Las &eBóvedas de Objetos&r, aunque no son nuevas, se usarán muchísimo en la nueva Actualización! ",
@@ -957,7 +957,7 @@
     "",
     "Cada &eBóveda&r tiene muchísimo almacenamiento pero también podemos colocarlas una al lado de la otra para combinar sus Inventarios. ",
     "",
-    "¡Podemos colocarlas en 1x1, 2x2, o 3x3 y su longitud puede ser de hasta 3 veces su ancho! Así que la más grande que podemos tener es 3x3x9.",
+    "¡Podemos colocarlas en 1x1, 2x2, o 3x3 y su longitud puede ser de hasta 3 veces su ancho! Así que la más grande que podemos tener es 3x3x9."
   ],
   "quest.495B0CC178B4CFA9.title": "&eEmbudo de Latón",
   "quest.78656C89EEE80DB5.quest_desc": [
@@ -969,7 +969,7 @@
     "",
     "En la parte superior del &eTúnel&r encontraremos la opción para cambiar sus Modos de Distribución. No los explicaré con demasiado detalle, nuestras Misiones tienen espacio limitado, ¡en su lugar los resumiré! ",
     "",
-    "Dividir: dividirá las pilas de &eObjetos&r equitativamente según cuántas &eCintas Transportadoras&r vayan. División Forzada: se asegurará de que cada &eCinta Transportadora&r reciba una cantidad par, mientras que la División normal podría saltarse algunas. Round Robin: alternará individualmente entre cada &eCinta Transportadora&r. Round Robin Forzado: no se saltará algunos &eObjetos&r y en su lugar esperará, ¡todos tienen su turno! Preferir Más Cercano: enviará los &eObjetos&r a la Salida más cercana. Aleatorizar: envía los &eObjetos&r aleatoriamente a diferentes Salidas. Sincronizar Entradas: solo Saldrá cuando cada &eTúnel de Latón&r tenga un &eObjeto&r esperando para Entrar.",
+    "Dividir: dividirá las pilas de &eObjetos&r equitativamente según cuántas &eCintas Transportadoras&r vayan. División Forzada: se asegurará de que cada &eCinta Transportadora&r reciba una cantidad par, mientras que la División normal podría saltarse algunas. Round Robin: alternará individualmente entre cada &eCinta Transportadora&r. Round Robin Forzado: no se saltará algunos &eObjetos&r y en su lugar esperará, ¡todos tienen su turno! Preferir Más Cercano: enviará los &eObjetos&r a la Salida más cercana. Aleatorizar: envía los &eObjetos&r aleatoriamente a diferentes Salidas. Sincronizar Entradas: solo Saldrá cuando cada &eTúnel de Latón&r tenga un &eObjeto&r esperando para Entrar."
   ],
-  "quest.24E658BA47367A44.title": "&aPolea de Cuerda",
+  "quest.24E658BA47367A44.title": "&aPolea de Cuerda"
 }

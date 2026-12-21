@@ -1,0 +1,13 @@
+name = "Refined-Flow-Analytics 0.0.0"
+filename = "refinedflowanalytics-neoforge-26.1.2-2.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/P12BuuzS/versions/GY3I9oxh/refinedflowanalytics-neoforge-26.1.2-2.0.1.jar"
+hash-format = "sha512"
+hash = "0aca11318ca2af39f482c896c408db9242f3e676a7f447d878a3b965063d9149e6fe40939e912d75d5cd3940764f0e728a048f0b9d234cc3af4dbbe1fef00830"
+
+[update]
+[update.modrinth]
+mod-id = "P12BuuzS"
+version = "GY3I9oxh"

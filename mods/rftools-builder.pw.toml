@@ -1,0 +1,13 @@
+name = "RFTools Builder"
+filename = "rftoolsbuilder-26.1.2-8.0.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9c8de4b4081860f61ea72b0ffd6b81dcaf954ea9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10441830
+project-id = 347706

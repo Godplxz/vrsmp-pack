@@ -1,0 +1,13 @@
+name = "Spider Overhaul 0.1.1-NeoForge-v26.1"
+filename = "SpiderOverhaul-0.1.1-NeoForge-v26.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jEnrr5I7/versions/TzPi44iX/SpiderOverhaul-0.1.1-NeoForge-v26.1.jar"
+hash-format = "sha512"
+hash = "e9e58998b4767df2ea3278ef90f96e14233c4176460111b2ec8b4e4aad0fa09f439152bba5cc5d31346b4712486f0bc935332bbda07158af37931441b577e71f"
+
+[update]
+[update.modrinth]
+mod-id = "jEnrr5I7"
+version = "TzPi44iX"

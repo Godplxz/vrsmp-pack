@@ -1,0 +1,13 @@
+name = "Sussy Sniffers"
+filename = "sussysniffers-26.1.2-0.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "028fcdc301be52b502024b4b358ff7a93cb2194f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9918708
+project-id = 1083346

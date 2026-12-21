@@ -8,20 +8,20 @@
     "",
     "Para introducir un refrigerante, necesitarás un &9Puerto de Fluidos de Forja&r. Esto transportará cualquier fluido como Agua al reactor. Esto también se usará para exportar el vapor creado en el reactor.",
     "",
-    "Si lo deseas, puedes crear un &aPuerto de Fluidos de Mekanism&r para convertir el fluido Vapor de Agua en el gas Vapor de Agua de Mekanism en su lugar.",
+    "Si lo deseas, puedes crear un &aPuerto de Fluidos de Mekanism&r para convertir el fluido Vapor de Agua en el gas Vapor de Agua de Mekanism en su lugar."
   ],
   "quest.14E5349DD740D026.quest_desc": [
     "Para insertar combustible en el reactor, necesitarás elegir uno de los lados que tenga un &9Puerto de Acceso Sólido del Reactor&r y bombear &eUranio&r desde un inventario.",
     "",
     "La forma más fácil de hacer esto es usar algo como un &aCajón de Almacenamiento&r o incluso solo un &aCofre&r con una &9Tubería de Objetos&r conectada en la parte superior, como en la imagen que se muestra a continuación.",
     "",
-    "{image:atm:textures/questpics/extremereactors/importexample.png width:150 height:150 align:1}",
+    "{image:atm:textures/questpics/extremereactors/importexample.png width:150 height:150 align:1}"
   ],
   "quest.6ADDFD55AD0DF7D4.title": "Inanita",
   "quest.25D4406CB86C8CBB.quest_desc": [
     "Ahora que estamos recolectando algunos &9residuos&r de nuestro reactor, parte de la progresión requiere que \"Fluidices\" algunos de los lingotes que obtienes. ¿Sabes lo que eso significa?",
     "",
-    "¡Necesitamos hacer un &aFluidizador&r! El componente principal es el &aControlador del Fluidizador&r. Una vez construido, puedes hacer clic derecho en él para abrir la interfaz. Aquí, puedes encenderlo o apagarlo, ver qué hay dentro, y el nivel de energía actual.",
+    "¡Necesitamos hacer un &aFluidizador&r! El componente principal es el &aControlador del Fluidizador&r. Una vez construido, puedes hacer clic derecho en él para abrir la interfaz. Aquí, puedes encenderlo o apagarlo, ver qué hay dentro, y el nivel de energía actual."
   ],
   "quest.4AD8363D7359A072.quest_desc": [
     "Vamos a construir el reactor pasivo más pequeño posible, el &93x3x3&r. Los requisitos para la misión son las cantidades exactas de lo que necesitarás para construir uno.",
@@ -38,12 +38,12 @@
     "{@pagebreak}",
     "Así es como se verá un reactor de 3x3x3:",
     "",
-    "{image:atm:textures/questpics/extremereactors/3x3sample.png width:150 height:150 align:1}",
+    "{image:atm:textures/questpics/extremereactors/3x3sample.png width:150 height:150 align:1}"
   ],
   "quest.5AD80D3242DD3F60.quest_desc": [
     "¡Uno de los materiales más difíciles de conseguir en el mod!",
     "",
-    "¡Esto también se usa para crear la &6Estrella ATM&r!",
+    "¡Esto también se usa para crear la &6Estrella ATM&r!"
   ],
   "quest.7C4E4793DA887DE4.title": "¡Bienvenido a &9Extreme Reactors&r!",
   "quest.7C4E4793DA887DE4.quest_desc": [
@@ -51,20 +51,20 @@
     "",
     "El elemento principal es, por supuesto, el Uranio. Necesitarás esto y mucho carbón y hierro para empezar a construir.",
     "",
-    "Si alguna vez te pierdes en el camino, ¡consulta &aEl Libro Extremo&r para obtener ayuda! ",
+    "Si alguna vez te pierdes en el camino, ¡consulta &aEl Libro Extremo&r para obtener ayuda! "
   ],
   "quest.5A615BB74A5CD332.title": "Ludicrita \\\\& Ridiculita",
   "quest.5A615BB74A5CD332.quest_desc": [
     "Usando el &aReprocesador&r, podemos combinar todo lo que hemos hecho hasta ahora para hacer algunos lingotes nuevos.",
     "",
-    "Nota: ¡Puede que necesites un &9Fluidificador&r para completar este paso!",
+    "Nota: ¡Puede que necesites un &9Fluidificador&r para completar este paso!"
   ],
   "quest.4B9E9497E44D0096.quest_desc": [
     "Para construir un reactor, necesitarás comenzar haciendo &6Carcasas de Reactor&r.",
     "",
     "Estas conforman el marco y las paredes de tu reactor, aunque las paredes pueden ser reemplazadas por &9Vidrio de Reactor&r si deseas ver el interior de tu reactor.",
     "",
-    "Para referencia futura, cuando una parte dice \"Básica\", esto significa que solo se puede usar con otras partes básicas. Las partes Básicas también solo se pueden usar para construir reactores más pequeños, ya que tiene un cierto límite de tamaño. ¡Ten esto en cuenta!",
+    "Para referencia futura, cuando una parte dice \"Básica\", esto significa que solo se puede usar con otras partes básicas. Las partes Básicas también solo se pueden usar para construir reactores más pequeños, ya que tiene un cierto límite de tamaño. ¡Ten esto en cuenta!"
   ],
   "quest.775D176081DD75F5.quest_desc": [
     "Hacer clic derecho en un Controlador de Turbina cuando está completamente construido mostrará la Interfaz de la Turbina.",
@@ -72,7 +72,7 @@
     "Aquí, puedes ver todas las estadísticas de la Turbina. Pasar el cursor sobre cada una te dará más información sobre cada una.",
     "",
     "En la parte inferior izquierda, tendrás 2 flechas para controlar la &9Tasa de Flujo&r. Esto controla cuánto vapor calentado se bombea a la Turbina. Para saber a cuánto debes configurarlo, verifica la &dTasa de Producción de Vapor&r de tu reactor como punto de partida. ",
-    "{image:atm:textures/questpics/extremereactors/turbineui.png width:200 height:150 align:1}",
+    "{image:atm:textures/questpics/extremereactors/turbineui.png width:200 height:150 align:1}"
   ],
   "quest.3C3FE45CEF5E242B.quest_desc": [
     "Aunque las otras &aPartes del Reprocesador&r tienen un lugar obligatorio al construir, ¡estas tres partes pueden colocarse en cualquier cara vertical siempre que no estén en el marco!",
@@ -81,10 +81,10 @@
     "",
     "El &9Puerto Inyector de Fluidos&r se usa para inyectar el líquido necesario, que dependerá del tipo de residuo inyectado. ¡Para Cianita, eso significa agua!",
     "",
-    "El &aPuerto de Salida&r se usa para sacar el material reprocesado. Puedes hacer clic derecho en él para sacar el material a mano, o transportarlo por tuberías para automatización.",
+    "El &aPuerto de Salida&r se usa para sacar el material reprocesado. Puedes hacer clic derecho en él para sacar el material a mano, o transportarlo por tuberías para automatización."
   ],
   "quest.2D592669F4D41793.quest_desc": [
-    "Al igual que el Reactor, el marco debe construirse con &dCarcasas&r, ¡pero las paredes pueden ser &9Cristal de Turbina&r en su lugar!",
+    "Al igual que el Reactor, el marco debe construirse con &dCarcasas&r, ¡pero las paredes pueden ser &9Cristal de Turbina&r en su lugar!"
   ],
   "quest.476755275B948A5F.quest_subtitle": "¡¡Para Hacer Vapor!!",
   "quest.2598273041353196.title": "Importando Residuos",
@@ -92,7 +92,7 @@
   "quest.55DCA040C84DCEF3.quest_desc": [
     "Si quieres obtener el producto que fabrica el &aFluidificador&r, necesitarás un &aPuerto de Salida&r en una de las caras.",
     "",
-    "El &aFluidificador&r necesitará energía para funcionar, por lo que se requiere un &cPuerto de Energía&r para completar la estructura.",
+    "El &aFluidificador&r necesitará energía para funcionar, por lo que se requiere un &cPuerto de Energía&r para completar la estructura."
   ],
   "quest.69642A3618E86DED.title": "Construyendo El Marco",
   "quest.75AD0CEBC1335915.quest_subtitle": "El Corazón del Reactor",
@@ -107,12 +107,12 @@
     "",
     "Por cada Varilla de Control, necesitarás suficientes Varillas de Combustible para extenderse hasta la base del reactor. Por ejemplo, si tu reactor mide 5 bloques de alto, necesitarás 3 Varillas de Combustible extendiéndose desde cada Varilla de Control.",
     "",
-    "Si haces clic derecho en una Varilla de Control, puedes controlar cuánto combustible se quema en el reactor insertando o retrayendo las varillas de combustible. Cuanto más extiendas las varillas, menos combustible se quemará.",
+    "Si haces clic derecho en una Varilla de Control, puedes controlar cuánto combustible se quema en el reactor insertando o retrayendo las varillas de combustible. Cuanto más extiendas las varillas, menos combustible se quemará."
   ],
   "quest.0B1DF8A040826D87.quest_desc": [
     "Ahora que tienes &cRossinita&r, puedes mezclarla con &aBenitoita&r para crear lingotes de &dInsanita&r.",
     "",
-    "El &aMineral de Benitoita&r se puede encontrar en el Nether.",
+    "El &aMineral de Benitoita&r se puede encontrar en el Nether."
   ],
   "task.4851C74261B5FA25.title": "TodosLosDerechosReservados",
   "quest.4AD8363D7359A072.title": "&dNuestro Primer Reactor",
@@ -122,14 +122,14 @@
     "",
     "¡Las Turbinas son estructuras multibloque, al igual que los Reactores! ¡Ingresan vapores como &7Vapor&r producido por Reactores &dRefrigerados Activamente&r para crear TONELADAS de energía! Necesitaremos algunas otras piezas para poder construir nuestra primera.",
     "",
-    "Nota: Las piezas básicas de la Turbina solo se pueden usar para construir una Turbina de tamaño máximo de 5x5x10. Para construir una Turbina más grande, debes usar &aPiezas de Turbina Reforzadas&r.",
+    "Nota: Las piezas básicas de la Turbina solo se pueden usar para construir una Turbina de tamaño máximo de 5x5x10. Para construir una Turbina más grande, debes usar &aPiezas de Turbina Reforzadas&r."
   ],
   "quest.19DE6EBEA8219E8E.quest_desc": [
     "Esta Misión ha sido creada por el &6Personal de AllTheMods&r, o un &2contribuidor de la Comunidad&r para su uso en los Modpacks de AllTheMods. ",
     "",
     "Como todos los packs de &6AllTheMods&r están licenciados bajo &eTodos los Derechos Reservados&r, esta Misión no puede ser utilizada en ningún pack público no lanzado por el &6Equipo de AllTheMods&r sin permiso explícito. ",
     "",
-    "Esta misión está intencionalmente oculta, si estás viendo esto, estás en modo edición.",
+    "Esta misión está intencionalmente oculta, si estás viendo esto, estás en modo edición."
   ],
   "quest.4B9E9497E44D0096.title": "Componentes de Construcción del Reactor",
   "quest.69642A3618E86DED.quest_desc": [
@@ -147,30 +147,30 @@
     "{@pagebreak}",
     "Un Reprocesador completamente construido:",
     "",
-    "{image:atm:textures/questpics/extremereactors/reprocessorfull.png width:100 height:150 align:1}",
+    "{image:atm:textures/questpics/extremereactors/reprocessorfull.png width:100 height:150 align:1}"
   ],
   "quest.7E07C5A6FA6B6B1F.quest_desc": [
     "Una vez que hayas construido un &aReprocesador&r completamente funcional, puedes bombear energía, agua y &9Cianita&r para crear &dBlutonio&r.",
     "",
-    "Esto puede usarse como combustible para tu reactor, y crea su propio desecho llamado &9Magentita&r. ",
+    "Esto puede usarse como combustible para tu reactor, y crea su propio desecho llamado &9Magentita&r. "
   ],
   "quest.6ADDFD55AD0DF7D4.quest_desc": [
     "Combinar &9Lingotes de Ridiculita&r con &cRossinita&r en un &aReprocesador&r creará &dLingotes de Inanita&r.",
     "",
-    "Ahora podemos usarlos para hacer un bloque de &dInanita&r.",
+    "Ahora podemos usarlos para hacer un bloque de &dInanita&r."
   ],
   "quest.4415C9F8DA2D7E68.title": "Haciendo Turbinas",
   "quest.4FA6BEA4E646B742.quest_desc": [
     "Antes de que podamos empezar a construir nuestro reactor, necesitaremos fundir algo de Carbón o Carbón Vegetal para crear &9Lingotes de Grafito&r.",
     "",
-    "El Grafito, junto con el Hierro, es uno de los principales materiales al hacer un Reactor.",
+    "El Grafito, junto con el Hierro, es uno de los principales materiales al hacer un Reactor."
   ],
   "quest.75AD0CEBC1335915.quest_desc": [
     "El &dControlador del Reactor&r es el corazón del reactor. Cuando se forma un reactor, puedes hacer clic derecho en la terminal para abrir la interfaz del reactor.",
     "",
     "Dependiendo de si es un reactor &9Enfriado Pasivamente&r o un reactor &eEnfriado Activamente&r, la interfaz cambiará. Los reactores Enfriados Pasivamente se usan para producir energía directamente quemando combustible. Los Reactores Enfriados Activamente usan el calor creado para vaporizar el refrigerante, que luego se envía a una Turbina para crear energía.",
     "",
-    "En la interfaz de un reactor pasivo, puedes ver y alternar el estado y la eyección de desechos. También verás las temperaturas, cuánta FE/t está produciendo el reactor y cuánto combustible está quemando el reactor por tick.",
+    "En la interfaz de un reactor pasivo, puedes ver y alternar el estado y la eyección de desechos. También verás las temperaturas, cuánta FE/t está produciendo el reactor y cuánto combustible está quemando el reactor por tick."
   ],
   "quest.5914D015D8543875.quest_desc": [
     "El &aFluidificador&r puede operar en uno de 3 modos: Sólido a Fluido, Combinando 2 Sólidos en un Fluido, o combinando 2 Fluidos en un nuevo Fluido. Todo esto depende del tipo de &aInyectores&r que uses para el multibloque.",
@@ -181,26 +181,26 @@
     "",
     "Si quieres combinar dos fluidos, usarás 2 &9Inyectores de Fluidos&r.",
     "",
-    "Esto puede parecer confuso, pero es importante para la progresión. Por ejemplo, primero querrás convertir Magnetita en un fluido en el Fluidificador, luego enviarlo a un &aReprocesador&r con Ludicrita para crear Ridiculita.",
+    "Esto puede parecer confuso, pero es importante para la progresión. Por ejemplo, primero querrás convertir Magnetita en un fluido en el Fluidificador, luego enviarlo a un &aReprocesador&r con Ludicrita para crear Ridiculita."
   ],
   "quest.2AF31F1769085641.quest_desc": [
     "El &aReprocesador&r es una estructura multiblock de 3x3x7 que tiene reglas específicas para completar la construcción del multiblock.",
     "",
-    "El corazón de este multiblock es el &aControlador&r, y puede colocarse en cualquier cara vertical siempre que no esté en el marco.",
+    "El corazón de este multiblock es el &aControlador&r, y puede colocarse en cualquier cara vertical siempre que no esté en el marco."
   ],
   "quest.2A20000FAEC2E16A.quest_desc": [
     "Para extraer energía u objetos de tu reactor, o incluso introducir combustible, necesitarás estos bloques &crequeridos&r.",
     "",
     "La &cToma de Corriente&r proporciona una forma de \"aprovechar\" la energía que produce un reactor &9pasivo&r. Puedes conectar tuberías y cables para extraer la energía de él.",
     "",
-    "Los &aPuertos de Acceso&r son necesarios para cada reactor, y te permiten tanto introducir combustible del reactor, como extraer residuos. Normalmente es buena idea tener 2 por reactor, uno para cada tarea.",
+    "Los &aPuertos de Acceso&r son necesarios para cada reactor, y te permiten tanto introducir combustible del reactor, como extraer residuos. Normalmente es buena idea tener 2 por reactor, uno para cada tarea."
   ],
   "quest.354086C858E10154.quest_desc": [
     "Ahora que tenemos algo de Cianita de nuestro reactor bebé, querremos una forma de reprocesar esos residuos en algo útil.",
     "",
     "Para hacer esto, necesitaremos construir otro multiblock: el &aReprocesador&r.",
     "",
-    "Esto requiere mucha Cianita, ¡así que empieza a acumular! Puede que también quieras mejorar a un reactor más grande. ",
+    "Esto requiere mucha Cianita, ¡así que empieza a acumular! Puede que también quieras mejorar a un reactor más grande. "
   ],
   "quest.25D4406CB86C8CBB.title": "El Fluidizador",
   "quest.3F9D553C9FA64F2A.quest_desc": [
@@ -214,14 +214,14 @@
     "",
     "Cuanto más alto sea el reactor, más combustible puede contener y quemar porque hay más barras de combustible, lo que significa más potencia general. Esto también significa una &ctasa de combustión&r más alta.",
     "",
-    "Cuanto más ancho sea el reactor, más eficiente será, siempre y cuando no añadas más barras de combustible al diseño. Esto significa menos consumo en general.",
+    "Cuanto más ancho sea el reactor, más eficiente será, siempre y cuando no añadas más barras de combustible al diseño. Esto significa menos consumo en general."
   ],
   "quest.4ED36AA3766E842B.quest_desc": [
     "En lugar de construir la Turbina más pequeña en este punto, es mejor construir una Turbina basada en el diseño de tu &9Reactor&r.",
     "",
     "Para empezar, quieres construir una Turbina que pueda manejar la &9Tasa de Producción de Vapor&r de tu reactor. Para obtener la máxima potencia de ella, también necesitará mantener 900RPM o 1800RPM. ¡Esto requiere mucha experimentación con diferentes bobinas, número de palas y tamaño general de la Turbina!",
     "",
-    "Nota: Para completar esta misión, necesitarás crear una &dPantalla de Tareas&r de cualquier tamaño. Una vez colocada, puedes hacer clic derecho en la pantalla y seleccionar esta misión como requisito, luego introduce energía en el bloque de la pantalla de tareas para llenarlo y completar la misión.",
+    "Nota: Para completar esta misión, necesitarás crear una &dPantalla de Tareas&r de cualquier tamaño. Una vez colocada, puedes hacer clic derecho en la pantalla y seleccionar esta misión como requisito, luego introduce energía en el bloque de la pantalla de tareas para llenarlo y completar la misión."
   ],
   "quest.476755275B948A5F.title": "Construyendo un Reactor Refrigerado Activamente",
   "quest.4AD8363D7359A072.quest_subtitle": "Aprendiendo lo Básico",
@@ -234,7 +234,7 @@
     "",
     "Para usar &2Verderio&r como combustible, necesitarás hacer &cPuertos de Inyección de Combustible&r para tu reactor.",
     "",
-    "Nota: Es posible que necesites vaciar el combustible actualmente en tu reactor, o hacer un nuevo reactor para este propósito. ",
+    "Nota: Es posible que necesites vaciar el combustible actualmente en tu reactor, o hacer un nuevo reactor para este propósito. "
   ],
   "quest.4745152F6FF242B3.title": "Manejando los Residuos",
   "quest.3F9D553C9FA64F2A.title": "Expandiendo Nuestros Reactores",
@@ -245,13 +245,13 @@
     "",
     "El &9Puerto de Fluidos&r se usa para insertar vapores como &bVapor&r, o extraer escape, como &9agua&r. Debido a esto, necesitarás dos para tu Turbina.",
     "",
-    "El &cToma de Corriente&r extrae energía, y es requerido para completar el multiblock.",
+    "El &cToma de Corriente&r extrae energía, y es requerido para completar el multiblock."
   ],
   "quest.501C6B7580453410.quest_desc": [
-    "El &aFluidificador&r es un multibloque personalizable que tiene un tamaño mínimo de 3x3x3.\\nAl igual que los otros multibloques, el marco deberá estar hecho de Carcasas, mientras que las caras pueden estar hechas de Vidrio.",
+    "El &aFluidificador&r es un multibloque personalizable que tiene un tamaño mínimo de 3x3x3.\\nAl igual que los otros multibloques, el marco deberá estar hecho de Carcasas, mientras que las caras pueden estar hechas de Vidrio."
   ],
   "quest.4745152F6FF242B3.quest_desc": [
-    "Cuando el reactor quema combustible, crea &9residuos&r o un &dReactivo&r que también querrás extraer. ¡Para eso está el otro Puerto de Acceso Sólido! Asegúrate de configurarlo para salida, luego conéctalo a algún tipo de almacenamiento.",
+    "Cuando el reactor quema combustible, crea &9residuos&r o un &dReactivo&r que también querrás extraer. ¡Para eso está el otro Puerto de Acceso Sólido! Asegúrate de configurarlo para salida, luego conéctalo a algún tipo de almacenamiento."
   ],
   "quest.501C6B7580453410.title": "Construcción del Fluidificador",
   "quest.14E5349DD740D026.title": "Alimentando nuestro Reactor Pasivo",
@@ -267,7 +267,7 @@
     "",
     "Aquí hay un ejemplo de una configuración de Eje Vertical para una Turbina, con la Bobina de Turbina de Plomo en la parte superior.",
     "",
-    "{image:atm:textures/questpics/extremereactors/maxbasicturbine.png width:100 height:150 align:1}",
+    "{image:atm:textures/questpics/extremereactors/maxbasicturbine.png width:100 height:150 align:1}"
   ],
   "quest.7B4AAC741F0A6073.title": "Varillas de Control del Reactor",
   "quest.354086C858E10154.title": "Reprocesando nuestros Residuos",
@@ -279,7 +279,7 @@
     "",
     "El &eColector del Reprocesador&r debe colocarse en el centro de la cara inferior de la estructura.",
     "",
-    "El &9Inyector de Residuos&r debe ir en el centro de la cara superior, que es donde bombearás o insertarás residuos como &9Lingotes de Cianita&r.",
+    "El &9Inyector de Residuos&r debe ir en el centro de la cara superior, que es donde bombearás o insertarás residuos como &9Lingotes de Cianita&r."
   ],
-  "quest.7C4E4793DA887DE4.quest_subtitle": "No es comestible... créeme",
+  "quest.7C4E4793DA887DE4.quest_subtitle": "No es comestible... créeme"
 }

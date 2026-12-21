@@ -1,0 +1,13 @@
+name = "Item Collectors 1.1.13"
+filename = "itemcollectors-1.1.13-neoforge-mc26.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/y9vDr4Th/versions/2JSrN7ym/itemcollectors-1.1.13-neoforge-mc26.1.jar"
+hash-format = "sha512"
+hash = "3264cedb71dd530fe2fad118429fd84e3803c907169ec474b2f5265d09d0dc305585e6c7afa4445b0bed0835461b350944c733879706a090d80efd6f224109c0"
+
+[update]
+[update.modrinth]
+mod-id = "y9vDr4Th"
+version = "2JSrN7ym"

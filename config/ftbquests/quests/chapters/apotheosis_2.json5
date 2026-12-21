@@ -480,12 +480,8 @@
           id: "20864F3CFAEE9AC2",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "reliquary:mob_charm_belt",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "reliquary:mob_charm_belt",
-              "ftbquests:missing_item_count": 1,
-            },
           },
         },
       ],

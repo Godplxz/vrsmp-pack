@@ -14,12 +14,17 @@ Every time you press Play, the pack checks for updates and installs them for you
    ```
 
 4. Select the new **VR SMP** instance and press **Launch**. The first launch downloads about
-   250 MB of mods, which takes a few minutes. Later launches only download what changed.
+   1.1 GB of mods (388 mods), which takes a few minutes. Later launches only download what changed.
+
+## Already installed before 0.0.5?
+
+Nothing to do: 0.0.5 downloads by itself the next time you press Launch (116 mods, about 250 MB).
 
 ## Good to know
 
-- The pack is set to 6 GB of RAM. If your computer has 8 GB or less, lower it under **Edit → Settings → Java**.
-  Don't go below 5 GB.
+- The pack is set to 6 GB of RAM, so your computer needs about 12 GB. Don't lower it. If the game
+  stutters a lot or crashes with an out-of-memory error, raise it under **Edit → Settings → Java**
+  (tick **Memory**, then **Maximum memory allocation**).
 - While the updater window is open, don't click **Optional mods…**. This pack has none, and the
   updater waits until you click OK on the message.
 - Your own settings (controls, video, server list) and any mods or shaders you add yourself are

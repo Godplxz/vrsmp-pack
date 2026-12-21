@@ -38,14 +38,10 @@
           id: "4610119044965C5E",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "patchouli:guide_book",
             count: 1,
             components: {
-              "ftbquests:missing_item": "patchouli:guide_book",
-              "ftbquests:missing_item_count": 1,
-              "ftbquests:missing_item_data": {
-                "patchouli:book": "productivebees:guide",
-              },
+              "patchouli:book": "productivebees:guide",
             },
           },
         },
@@ -7862,12 +7858,8 @@
     },
     {
       icon: {
-        id: "ftbquests:missing_item",
+        id: "rftoolsbase:dimensionalshard",
         count: 1,
-        components: {
-          "ftbquests:missing_item": "rftoolsbase:dimensionalshard",
-          "ftbquests:missing_item_count": 1,
-        },
       },
       x: -5.0,
       y: 19.0,

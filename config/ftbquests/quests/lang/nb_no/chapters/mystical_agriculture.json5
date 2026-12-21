@@ -11,7 +11,7 @@
   "quest.2A7E3F2CD335EAD0.quest_desc": [
     "To start your journey making &aEssence Gear&r, you'll need to make the Inferium Armor first. ",
     "",
-    "This gear can be upgraded to higher tiers, just like the Essences. You can also &9Augment&r them with the &bTinkering Table&r!",
+    "This gear can be upgraded to higher tiers, just like the Essences. You can also &9Augment&r them with the &bTinkering Table&r!"
   ],
   "quest.1E414D285E7A5FE2.title": "&cTertium Tools and Weapons&r",
   "quest.594F6ED00D1619EE.title": "Honey Seeds",
@@ -47,7 +47,7 @@
     "",
     "&eInferium Essence&r is the base tier of all essences. You can get this from mining, killing mobs, or by making seeds to grow them! ",
     "",
-    "To make the bigger and better essences, you'll need to make an &9Infusion Crystal&r. ",
+    "To make the bigger and better essences, you'll need to make an &9Infusion Crystal&r. "
   ],
   "quest.573885D6EF32B7BC.title": "Coal Seeds",
   "quest.15D764CAF047EA7A.title": "&cTertium Armor&r",
@@ -59,7 +59,7 @@
   "quest.1F88C697817A7680.quest_desc": [
     "Better than a golden apple, and a tasty snack! ",
     "",
-    "Higher tiers give more hunger and saturation, as well as more buffs.",
+    "Higher tiers give more hunger and saturation, as well as more buffs."
   ],
   "quest.7ADE214373DE135F.title": "Creeper Seeds",
   "quest.685C4A646E092A82.title": "&cAwakened Armor&r",
@@ -80,7 +80,7 @@
   "quest.33D23C65E7274A8F.quest_desc": [
     "To awaken your Supremium Essence, you'll need to create a new Altar and 4 new Pedestals, as well as a new type of pedestal called the &cEssence Vessel&r. ",
     "",
-    "The Essence Vessels will require the starter Element Essences to fill: Fire, Water, Earth, and Air.",
+    "The Essence Vessels will require the starter Element Essences to fill: Fire, Water, Earth, and Air."
   ],
   "quest.1609BF52108238B0.title": "Stone Seeds",
   "quest.73350AD668200E99.quest_subtitle": "&bTier 2&r",
@@ -90,7 +90,7 @@
   "quest.4821419D44F8083F.quest_desc": [
     "&9Growth Accelerators&r very slightly increase the growth speed of a seed when placed directly underneath the farmland. Each tier has a range of how many blocks 'up' it can accelerate, with Inferium being the lowest at 12. ",
     "",
-    "Note: Growth Accelerators of all tiers provide the same rate of growth ticks. Higher tiers however have a larger range, so you can stack more of them below a single plant. It doesn't matter which tier you use as long as the Growth Accelerator is placed within its max range.",
+    "Note: Growth Accelerators of all tiers provide the same rate of growth ticks. Higher tiers however have a larger range, so you can stack more of them below a single plant. It doesn't matter which tier you use as long as the Growth Accelerator is placed within its max range."
   ],
   "quest.3BB3AA6C29285837.title": "&2Prudentium Apple&r",
   "quest.40B13424FA523E11.title": "Nature Seeds",
@@ -104,7 +104,7 @@
   "quest.7DFF18CFEB0B8DBE.quest_desc": [
     "You'll want to start growing &aInferium&r as soon as you can! ",
     "",
-    "While not required for growing Inferium seeds, you can also create &eEssence Farmland&r that will increase the growth speed of the seeds. However, certain seeds will require certain farmlands to be planted on.",
+    "While not required for growing Inferium seeds, you can also create &eEssence Farmland&r that will increase the growth speed of the seeds. However, certain seeds will require certain farmlands to be planted on."
   ],
   "quest.3E555B364FD88B43.title": "&4Supremium Growth Accelerator&r",
   "quest.75560045ED084900.quest_desc": [
@@ -112,23 +112,23 @@
     "",
     "With the stone and ore that you find, you'll need to use these to make the &3Soulium Dagger&r and &3Soul Jars&r. Using the dagger to kill mobs, you'll be able to gather their &bsouls&r, which are used in the Infusion Altar to create the respective mob seeds. ",
     "",
-    "Alternatively, you can fill Soul Jars inside of the &3Soul Extractor&r by inserting a jar and using mob items to fill them. For example, adding Rotten Flesh will give a portion of a Zombie Soul.",
+    "Alternatively, you can fill Soul Jars inside of the &3Soul Extractor&r by inserting a jar and using mob items to fill them. For example, adding Rotten Flesh will give a portion of a Zombie Soul."
   ],
   "quest.1CC4F8570A7A99EB.title": "&aInferium Essence&r",
   "quest.0A8F44B9B3C8FC0F.title": "Zinc Seeds",
   "quest.5A58D4B25C9CB757.title": "&cAwakened Tools and Weapons&r",
   "quest.1CF8263756EE8F2A.quest_desc": [
-    "This special &eDust&r is dropped from the Wither and the Ender Dragon when killed by an &dEssence Weapon&r enchanted with &dMystical Enlightenment&r.",
+    "This special &eDust&r is dropped from the Wither and the Ender Dragon when killed by an &dEssence Weapon&r enchanted with &dMystical Enlightenment&r."
   ],
   "quest.7655E1C6C5E5469F.title": "&2Prudentium Growth Accelerator&r",
   "quest.6950FC974624C6AA.title": "Silver Seeds",
   "quest.4EF5DE3FBA2A7AE3.quest_desc": [
     "Starting with Inferium Essence, you can create ingots to make both Essence &9Tools&r and &9Armor&r. ",
     "",
-    "Essence tools can be upgraded to higher tiers, and just like the Armor, they can be &5Augmented&r in the &3Tinkering Table&r.",
+    "Essence tools can be upgraded to higher tiers, and just like the Armor, they can be &5Augmented&r in the &3Tinkering Table&r."
   ],
   "quest.73350AD668200E99.quest_desc": [
-    "This is the Tier 2 Essence, made by combining 4 Inferium together with an Inferium Infusion Crystal.",
+    "This is the Tier 2 Essence, made by combining 4 Inferium together with an Inferium Infusion Crystal."
   ],
   "quest.1F7591DB6D8EC1E7.title": "&5Insanium Apple&r",
   "quest.47045A0E8E3457C2.title": "Certus Quartz Seeds",
@@ -151,5 +151,5 @@
   "quest.7CFA92CC48D1E7E3.title": "Wither Skeleton Seeds",
   "quest.33D23C65E7274A8F.title": "&dThe Awakening&r",
   "quest.7A103577EAE7B3F1.quest_subtitle": "&bTier: Awakened&r",
-  "quest.6A2AD67569F91F1F.title": "Diamond Seeds",
+  "quest.6A2AD67569F91F1F.title": "Diamond Seeds"
 }

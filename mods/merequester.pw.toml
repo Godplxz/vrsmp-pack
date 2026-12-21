@@ -1,0 +1,13 @@
+name = "MERequester-NeoForge-26.1.2-1.5.2"
+filename = "merequester-neoforge-26.1.2-1.5.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/E6BFl96N/versions/JOuKE4W4/merequester-neoforge-26.1.2-1.5.2.jar"
+hash-format = "sha512"
+hash = "25ad63bd3cad9c950b74997ad6a958d0bd4828df4fb479d1b8035cb46160be431628e9ce5e1138aea074a0a781da5abc7d3704cb8caceaf3510bd3b6881ffa95"
+
+[update]
+[update.modrinth]
+mod-id = "E6BFl96N"
+version = "JOuKE4W4"

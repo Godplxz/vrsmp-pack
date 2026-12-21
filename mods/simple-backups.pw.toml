@@ -1,0 +1,13 @@
+name = "SimpleBackups-26.1.7.jar"
+filename = "SimpleBackups-26.1.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fzSKSXVK/versions/NulKTPLn/SimpleBackups-26.1.7.jar"
+hash-format = "sha512"
+hash = "d6152a8a65e4c09561a2f34bfc280e6735d0a93adff6fc229b78f1dbe9f23305219dae464f1f8f8f8b4e6c7a0bf45bc88092a5c2ec6e80aa7b6c63ebaca7043e"
+
+[update]
+[update.modrinth]
+mod-id = "fzSKSXVK"
+version = "NulKTPLn"

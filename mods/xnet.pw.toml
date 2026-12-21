@@ -1,0 +1,13 @@
+name = "XNet"
+filename = "xnet-26.1.2-8.0.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a7213951be24cb0bbf15533b03888fbd9ea7814f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10108468
+project-id = 260912

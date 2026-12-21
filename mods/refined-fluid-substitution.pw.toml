@@ -1,0 +1,13 @@
+name = "Refined-Fluid-Substitution 26.1.2-1.0.2"
+filename = "refinedfluidsubstitution-neoforge-26.1.2-1.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/d0GLcSU4/versions/Hwok5H1A/refinedfluidsubstitution-neoforge-26.1.2-1.0.2.jar"
+hash-format = "sha512"
+hash = "031265cf7d7e4f2e0333517853c06ac36e3f455b2d5e961f9ef1ddd845380f3861f854c70e6bb4d5cc306fc5e8b2aa42e3f8d99dd202c8742a2f98655998e594"
+
+[update]
+[update.modrinth]
+mod-id = "d0GLcSU4"
+version = "Hwok5H1A"

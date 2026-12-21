@@ -9,7 +9,7 @@
   "quest.2EB96FF06627FD9A.title": "Recuperador",
   "quest.69383DA579901E7E.quest_subtitle": "Déjame preguntarte esto con el hacha",
   "quest.0D26E5EF6CFCFDBF.quest_desc": [
-    "Mayor Durabilidad que una Daga, pero menor daño y velocidad.",
+    "Mayor Durabilidad que una Daga, pero menor daño y velocidad."
   ],
   "quest.0947B4ED95B0267E.quest_subtitle": "Totalmente no solo para Netherita",
   "quest.769D5DE66D13B256.quest_desc": [
@@ -17,14 +17,14 @@
     "",
     "Como todos los packs de &6AllTheMods&r están licenciados bajo &eTodos los Derechos Reservados&r, esta Misión no puede ser utilizada en ningún pack público no lanzado por el &6Equipo de AllTheMods&r sin permiso explícito.",
     "",
-    "Esta misión está oculta intencionalmente, si estás viendo esto, estás en modo de edición.",
+    "Esta misión está oculta intencionalmente, si estás viendo esto, estás en modo de edición."
   ],
   "quest.002D65E4D7E8F62B.title": "Catalizador de Grado Tier 2",
   "quest.3B560B2ECE331CAF.quest_desc": [
-    "Esta es una Tapa de Pilar de Tier 3 para el Cargador Starlight.",
+    "Esta es una Tapa de Pilar de Tier 3 para el Cargador Starlight."
   ],
   "quest.7E13007340A818C5.quest_desc": [
-    "Esta es una Tapa de Pilar de Nivel 1 para el Cargador de Luz Estelar.",
+    "Esta es una Tapa de Pilar de Nivel 1 para el Cargador de Luz Estelar."
   ],
   "quest.7C3D763CF22D167A.title": "&dCargador de Luz Estelar",
   "quest.11B0B93D725ABE43.quest_desc": [
@@ -32,12 +32,12 @@
     "",
     "Para reparar un objeto, coloca el Kit de Reparación en una cuadrícula de fabricación, luego coloca los materiales necesarios para reparar la herramienta junto con él. Esto \"llenará\" el Kit de Reparación.",
     "",
-    "Para reparar la herramienta, combina el Kit de Reparación lleno con la herramienta que te gustaría reparar en una cuadrícula de fabricación.",
+    "Para reparar la herramienta, combina el Kit de Reparación lleno con la herramienta que te gustaría reparar en una cuadrícula de fabricación."
   ],
   "quest.2EB96FF06627FD9A.quest_desc": [
     "El Recuperador te permite descomponer equipo en los objetos de los que provienen.",
     "",
-    "Por ejemplo: Si pones unas Botas de Diamante obtendrás 4 Diamantes de vuelta.",
+    "Por ejemplo: Si pones unas Botas de Diamante obtendrás 4 Diamantes de vuelta."
   ],
   "quest.3B560B2ECE331CAF.title": "Tapa de Pilar de Cargador Starlight Tier 3",
   "quest.48D358470A019E7A.title": "Catalizador Cargador de Starlight de Nivel 1",
@@ -51,27 +51,27 @@
     "",
     "El Cargador debe colocarse en el medio de una estructura de 7x7, con un Pilar en cada esquina. Cada pilar debe tener una \"Tapa de Cargador de Luz Estelar\".",
     "",
-    "También requiere un catalizador de cargador por material.",
+    "También requiere un catalizador de cargador por material."
   ],
   "quest.3722B43822F80470.quest_desc": [
-    "Más daño que una Espada, pero más lenta.",
+    "Más daño que una Espada, pero más lenta."
   ],
   "quest.39B85DB54B1037FE.quest_desc": [
-    "Ligeramente más rápida que una Espada, pero menor daño.",
+    "Ligeramente más rápida que una Espada, pero menor daño."
   ],
   "quest.0947B4ED95B0267E.quest_desc": [
     "Recubre objetos y herramientas.",
     "",
-    "La Netherita es un excelente material de recubrimiento.",
+    "La Netherita es un excelente material de recubrimiento."
   ],
   "quest.405DCD3E36232EEA.quest_desc": [
-    "Menos daño que una Espada, pero mayor alcance.",
+    "Menos daño que una Espada, pero mayor alcance."
   ],
   "quest.0D26E5EF6CFCFDBF.quest_subtitle": "Apuñalador",
   "quest.3930404D5C8B44EB.quest_desc": [
     "Esto se usa para crear aleaciones personalizadas.",
     "",
-    "¡También es la única forma de conseguir Acero Tirio!",
+    "¡También es la única forma de conseguir Acero Tirio!"
   ],
   "quest.6B78378BC8036227.title": "Catalizador de Clasificación de Nivel 1",
   "quest.67216EC5274F08B9.quest_subtitle": "Usado por Pastores Esquiladores",
@@ -80,15 +80,15 @@
   "quest.158B24939A269D83.quest_desc": [
     "La Mejora de Punta se usa para aumentar el nivel de minería de una herramienta.",
     "",
-    "Por ejemplo: Si tienes un Pico de Hierro, con 1 Diamante, puedes hacer una Mejora de Punta de Diamante, y colocarla en tu pico. Esto le permitirá minar Obsidiana, además de darle un impulso de estadísticas.",
+    "Por ejemplo: Si tienes un Pico de Hierro, con 1 Diamante, puedes hacer una Mejora de Punta de Diamante, y colocarla en tu pico. Esto le permitirá minar Obsidiana, además de darle un impulso de estadísticas."
   ],
   "quest.11B0B93D725ABE43.quest_subtitle": "No se requieren Yunques",
   "quest.2EB96FF06627FD9A.quest_subtitle": "¡Descomponiendo (algunos) objetos!",
   "quest.3AC03D1FA5C341A7.quest_desc": [
-    "El Recristalizador te permite combinar diferentes cristales para hacer nuevos cristales para usar para hacer armas, herramientas y armaduras.",
+    "El Recristalizador te permite combinar diferentes cristales para hacer nuevos cristales para usar para hacer armas, herramientas y armaduras."
   ],
   "quest.0DF4B01CC5B49E4E.quest_desc": [
-    "¡Con este Plano, puedes hacer la espada básica! Daño fiable y velocidad fiable.",
+    "¡Con este Plano, puedes hacer la espada básica! Daño fiable y velocidad fiable."
   ],
   "quest.7E13007340A818C5.title": "Tapa de Pilar de Cargador de Luz Estelar de Nivel 1",
   "quest.63CAD77A4488F2CE.quest_subtitle": "Pico + Hacha + Pala",
@@ -104,10 +104,10 @@
   "quest.7D690A7D0FF6E328.title": "Catalizador Clasificador de Nivel 3",
   "quest.29131C3532610ADF.title": "Tapa de Pilar de Cargador Starlight Tier 2",
   "quest.3D2C6FF462B17205.quest_desc": [
-    "Bajo daño, velocidad de ataque muy alta. Reduce el tiempo de invencibilidad del objetivo.",
+    "Bajo daño, velocidad de ataque muy alta. Reduce el tiempo de invencibilidad del objetivo."
   ],
   "quest.29131C3532610ADF.quest_desc": [
-    "Esta es una Tapa de Pilar de Tier 2 para el Cargador Starlight.",
+    "Esta es una Tapa de Pilar de Tier 2 para el Cargador Starlight."
   ],
   "quest.766C80E5D7B7A916.quest_subtitle": "¡Elige uno!",
   "quest.427516AA3E8C9442.quest_subtitle": "Azada Versátil",
@@ -116,7 +116,7 @@
     "",
     "Cuanto mejor sea la clasificación, mejores serán las estadísticas del material.",
     "",
-    "La mejor clasificación es \"MÁX\".",
+    "La mejor clasificación es \"MÁX\"."
   ],
-  "quest.262036FE8E87F50A.quest_subtitle": "Minería 3x3",
+  "quest.262036FE8E87F50A.quest_subtitle": "Minería 3x3"
 }

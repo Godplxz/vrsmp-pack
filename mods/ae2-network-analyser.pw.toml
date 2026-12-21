@@ -1,0 +1,13 @@
+name = "AE2 Network Analyser"
+filename = "AE2NetworkAnalyzer-26.1-1.0.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fcaaf943b9fd8dce825683d485bdc6111d2a57f0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9790822
+project-id = 961856

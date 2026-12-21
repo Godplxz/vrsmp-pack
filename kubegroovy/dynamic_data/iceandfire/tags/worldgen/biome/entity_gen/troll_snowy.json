@@ -1,4 +1,6 @@
 {
-  "replace": true,
-  "values": ["allthemodium:warped_forest"]
+  "replace": false,
+  "values": [
+    "allthemodium:warped_forest"
+  ]
 }

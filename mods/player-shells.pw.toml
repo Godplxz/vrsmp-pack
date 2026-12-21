@@ -1,0 +1,13 @@
+name = "Player-Shells 26.1.2-1.0.2"
+filename = "playershells-26.1.2-1.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qPuV8lER/versions/HtpZzLkQ/playershells-26.1.2-1.0.2.jar"
+hash-format = "sha512"
+hash = "aa7903c06c3aca12de028a031910f62431c8cd69683d75c0433a728ce52cd214a36fb6df9e0dd3bf33b5e1d0d6d0189447cc0de52bb4ad1d704463d86a816437"
+
+[update]
+[update.modrinth]
+mod-id = "qPuV8lER"
+version = "HtpZzLkQ"

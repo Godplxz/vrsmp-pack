@@ -2,11 +2,11 @@
   "quest.6B78378BC8036227.title": "Tier 1 Grader Catalyst",
   "quest.39B85DB54B1037FE.title": "Machete Blueprint",
   "quest.3B560B2ECE331CAF.quest_desc": [
-    "This is a Tier 3 Pillar Cap for the Starlight Charger structure.",
+    "This is a Tier 3 Pillar Cap for the Starlight Charger structure."
   ],
   "quest.0DF4B01CC5B49E4E.title": "Sword Blueprint",
   "quest.7E13007340A818C5.quest_desc": [
-    "This is a Tier 1 Pillar Cap for the Starlight Charger structure.",
+    "This is a Tier 1 Pillar Cap for the Starlight Charger structure."
   ],
   "quest.427516AA3E8C9442.title": "Mattock Blueprint",
   "quest.7C3D763CF22D167A.quest_subtitle": "'Enchanting' Materials",
@@ -16,7 +16,7 @@
     "",
     "To repair an item, place the Repair Kit into a crafting table, then place the materials needed to repair the tool inside the table with it. This will 'fill' the Repair Kit. ",
     "",
-    "To repair the tool, combine the filled Repair Kit with the tool you'd like to repair in a crafting grid.",
+    "To repair the tool, combine the filled Repair Kit with the tool you'd like to repair in a crafting grid."
   ],
   "quest.39B85DB54B1037FE.quest_subtitle": "Thicc Sword",
   "quest.405DCD3E36232EEA.quest_subtitle": "Release Your Inner Spartan",
@@ -30,7 +30,7 @@
   "quest.158B24939A269D83.quest_desc": [
     "The tip upgrade is used to increase the mining level of the tool. ",
     "",
-    "For example: If you have an iron pickaxe with 1 diamond, you can make a Diamond Tip Upgrade, and place it on your pickaxe. This will allow it to mine obsidian, as well as give it a stat boost.",
+    "For example: If you have an iron pickaxe with 1 diamond, you can make a Diamond Tip Upgrade, and place it on your pickaxe. This will allow it to mine obsidian, as well as give it a stat boost."
   ],
   "quest.11B0B93D725ABE43.quest_subtitle": "Your First Repair Kit",
   "quest.11B0B93D725ABE43.title": "Repairing Items",
@@ -44,7 +44,7 @@
   "quest.0DF4B01CC5B49E4E.quest_desc": [
     "Everyone loves the sword. ",
     "",
-    "With this blueprint, you can make the basic sword! Reliable damage, reliable speed.",
+    "With this blueprint, you can make the basic sword! Reliable damage, reliable speed."
   ],
   "quest.158B24939A269D83.title": "Tip Upgrade Blueprint",
   "quest.3D2C6FF462B17205.quest_subtitle": "Stabby Stabby",
@@ -66,7 +66,7 @@
   "quest.22A0A9C81A5C85A1.quest_subtitle": "It holds everything together.",
   "quest.262036FE8E87F50A.title": "Hammer Blueprint",
   "quest.3D2C6FF462B17205.quest_desc": [
-    " Low damage, very high attack speed. Reduces the invincibility time of the target.",
+    " Low damage, very high attack speed. Reduces the invincibility time of the target."
   ],
   "quest.63CAD77A4488F2CE.title": "Paxel Blueprint",
   "quest.7C3D763CF22D167A.quest_desc": [
@@ -76,20 +76,20 @@
     "",
     "The Charger must be placed in the middle of a 7x7 structure, with a Pillar in each corner. Each pillar must have a 'Starlight Charger Cap'. ",
     "",
-    "It also requires a charger catalyst per material.",
+    "It also requires a charger catalyst per material."
   ],
   "quest.67216EC5274F08B9.title": "Shears Blueprint",
   "quest.3722B43822F80470.quest_desc": [
-    "Slightly faster than a sword, but lower damage.",
+    "Slightly faster than a sword, but lower damage."
   ],
   "quest.39B85DB54B1037FE.quest_desc": [
-    "More damage than a sword, but slower.",
+    "More damage than a sword, but slower."
   ],
   "quest.0947B4ED95B0267E.title": "Coating Blueprint",
   "quest.0947B4ED95B0267E.quest_desc": [
     "Coats an item or tool. ",
     "",
-    "Netherite makes a great coating material.",
+    "Netherite makes a great coating material."
   ],
   "quest.1E2F1E036716C031.title": "Slingshot Blueprint",
   "quest.657B3116A6419420.quest_subtitle": "Create your own Handle!",
@@ -98,17 +98,17 @@
   "quest.3F39BEB788175CEF.quest_subtitle": "3x3 Digging!",
   "quest.083ABBA1C45FF960.quest_subtitle": "It's a Lawn Mower.",
   "quest.405DCD3E36232EEA.quest_desc": [
-    "Less damage than a sword, but longer reach.",
+    "Less damage than a sword, but longer reach."
   ],
   "quest.6BFD7854F078BF16.quest_subtitle": "Get a Grip.",
   "quest.083ABBA1C45FF960.title": "Sickle Blueprint",
   "quest.29131C3532610ADF.quest_desc": [
-    "This is a Tier 2 Pillar Cap for the Starlight Charger structure.",
+    "This is a Tier 2 Pillar Cap for the Starlight Charger structure."
   ],
   "quest.2EB96FF06627FD9A.title": "Salvager",
   "quest.0D26E5EF6CFCFDBF.quest_subtitle": "Stabby.",
   "quest.0D26E5EF6CFCFDBF.quest_desc": [
-    "Higher Durability than a dagger, but lower damage and speed.",
+    "Higher Durability than a dagger, but lower damage and speed."
   ],
   "quest.0947B4ED95B0267E.quest_subtitle": "Totally not just for Netherite.",
   "quest.6BFD7854F078BF16.title": "Grip Blueprint",
@@ -117,14 +117,14 @@
   "quest.3930404D5C8B44EB.quest_desc": [
     "This is used to create custom alloys. ",
     "",
-    "It is also the only way to get Tyrian Steel!",
+    "It is also the only way to get Tyrian Steel!"
   ],
   "quest.6A393C7A24899E3E.quest_desc": [
     "Placing an ingot in this with a Grader Catalyst will give the material a grade. ",
     "",
     "The better the grade, the better the stats are on the material. ",
     "",
-    "The best grade is MAX. ",
+    "The best grade is MAX. "
   ],
   "quest.657B3116A6419420.title": "Tool Rod Blueprint",
   "quest.78C112170E17FBF4.title": "Shield Blueprint",
@@ -135,5 +135,5 @@
   "quest.002D65E4D7E8F62B.title": "Tier 2 Grader Catalyst",
   "quest.3930404D5C8B44EB.quest_subtitle": "Combines Materials",
   "quest.6E2806D8DC61C46F.title": "Helmet Blueprint",
-  "quest.262036FE8E87F50A.quest_subtitle": "3x3 Mining",
+  "quest.262036FE8E87F50A.quest_subtitle": "3x3 Mining"
 }

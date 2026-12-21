@@ -8,7 +8,7 @@
   "quest.579DA82672BF632C.quest_subtitle": "&f6 &cDaño de Ataque",
   "quest.70ED849A2EB44DEE.quest_subtitle": "Nivel: &b3",
   "quest.17FE0C7748DD65CA.quest_desc": [
-    "El &5Tier 4&r es nivel de herramienta de Diamante, usado para obtener Obsidiana y Netherita. También algunos minerales modeados como Uranio y Platino.",
+    "El &5Tier 4&r es nivel de herramienta de Diamante, usado para obtener Obsidiana y Netherita. También algunos minerales modeados como Uranio y Platino."
   ],
   "quest.09733948CBCB3FB9.title": "&dTier de Recolección 6",
   "quest.3CD307DDD6A5F5A3.quest_subtitle": "&f4 &cDaño de Ataque",
@@ -17,7 +17,7 @@
   "task.236DA60F43220525.title": "Espadas de Hierro de Mod de Magia",
   "quest.2664388EBA1E8F90.quest_subtitle": "&f8 &cDaño de Ataque",
   "quest.5CD65553EF60029B.quest_desc": [
-    "El Pico Buscador del Cielo teletransporta los bloques minados directamente al inventario del jugador.",
+    "El Pico Buscador del Cielo teletransporta los bloques minados directamente al inventario del jugador."
   ],
   "quest.03E05018D64DDEE1.title": "&eTier de Recolección 5",
   "quest.36A3ECD4F6CA2732.quest_subtitle": "&f8 &cDaño de Ataque",
@@ -28,14 +28,14 @@
   "quest.70DB76D3E7704E2C.quest_subtitle": "&f12 &cDaño de Ataque",
   "task.735F8BA70FBE24BF.title": "Picos de Hierro del Mod de Exploración",
   "quest.2DB53A77C3CD90F1.quest_desc": [
-    "El Pico del Botanista convierte los bloques con los que interactúa en sus variantes musgosas, asumiendo que tengan una.",
+    "El Pico del Botanista convierte los bloques con los que interactúa en sus variantes musgosas, asumiendo que tengan una."
   ],
   "quest.09733948CBCB3FB9.quest_desc": [
-    "El &dTier 6&r es el tier más alto, cualquier cosa que sea rompible puede ser minada con él, incluyendo Vibranium y Unobtainium.",
+    "El &dTier 6&r es el tier más alto, cualquier cosa que sea rompible puede ser minada con él, incluyendo Vibranium y Unobtainium."
   ],
   "quest.17FE0C7748DD65CA.title": "&5Tier de Recolección 4",
   "quest.2A6753C806D2AF8D.quest_desc": [
-    "¡Hace más daño del que necesitarías! Sin embargo, tiene algunas desventajas.",
+    "¡Hace más daño del que necesitarías! Sin embargo, tiene algunas desventajas."
   ],
   "quest.784D6D11C4F41215.quest_subtitle": "&f6.5 &cDaño de Ataque",
   "quest.36B9D5A99E1AA85C.quest_subtitle": "&f8 &cDaño de Ataque",
@@ -45,14 +45,14 @@
     "",
     "Como todos los packs de &6AllTheMods&r están licenciados bajo &eTodos los Derechos Reservados&r, esta Misión no puede ser utilizada en ningún pack público no lanzado por el &6Equipo de AllTheMods&r sin permiso explícito.",
     "",
-    "Esta misión está intencionalmente oculta, si estás viendo esto, estás en modo edición.",
+    "Esta misión está intencionalmente oculta, si estás viendo esto, estás en modo edición."
   ],
   "quest.7EDF2CC08FC774F9.quest_subtitle": "&f10 &cDaño de Ataque",
   "task.68667F586AF5D058.title": "Picos de Diamante de Just Dire Things",
   "quest.122282C288EAD366.quest_subtitle": "&f6 &cDaño de Ataque",
   "task.7EA0E7DF4C5C4858.title": "Picos de AE2",
   "quest.7B1818D2C5C2BB18.quest_desc": [
-    "El Pico del Zancudo de Almas puede usarse para \"minar en vena\" trozos de mineral.",
+    "El Pico del Zancudo de Almas puede usarse para \"minar en vena\" trozos de mineral."
   ],
   "quest.79EF24E396779B9F.quest_subtitle": "Nivel: &f2",
   "quest.4DCEC4B97E24B6F1.quest_subtitle": "&f17 &cDaño de Ataque",
@@ -61,7 +61,7 @@
   "quest.4C8C56F960D92E9D.quest_subtitle": "&f51 &cDaño de Ataque",
   "quest.3B88D58B11B5DC78.quest_subtitle": "Tier: &54",
   "quest.3917DECAEF56A06A.quest_desc": [
-    "El &fTier 2&r es el nivel de pico de piedra. Se usa casi exclusivamente para minar objetos de Hierro.",
+    "El &fTier 2&r es el nivel de pico de piedra. Se usa casi exclusivamente para minar objetos de Hierro."
   ],
   "quest.01046CFBD7411AA6.quest_subtitle": "Tier: &54",
   "quest.7F076FC4F2187692.quest_subtitle": "&f8 &cDaño de Ataque",
@@ -81,22 +81,22 @@
     "",
     "(Las espadas están ordenadas por daño base, las espadas que se pueden mejorar o usar para obtener más daño no están incluidas).",
     "",
-    "¡Las misiones para todos los picos y espadas son OPCIONALES!",
+    "¡Las misiones para todos los picos y espadas son OPCIONALES!"
   ],
   "quest.791A981914CE345F.quest_subtitle": "&f10 &cDaño de Ataque",
   "quest.6601450C63FEEE61.quest_desc": [
-    "&bNivel 3&r es nivel de Pico de Hierro, mina la mayoría de los minerales como Diamante, Esmeralda y Oro.",
+    "&bNivel 3&r es nivel de Pico de Hierro, mina la mayoría de los minerales como Diamante, Esmeralda y Oro."
   ],
   "quest.6EFA73A4D01F0052.quest_subtitle": "&f7 &cDaño de Ataque",
   "quest.57F47BA495B27F83.quest_desc": [
-    "El Nivel de Recolección &9Tier 1&r es el nivel de pico más bajo, necesitando un pico. Cualquier pico puede minar estos. Los objetos que son de Nivel 1 serían como Piedra, Horno y Mineral de Carbón.",
+    "El Nivel de Recolección &9Tier 1&r es el nivel de pico más bajo, necesitando un pico. Cualquier pico puede minar estos. Los objetos que son de Nivel 1 serían como Piedra, Horno y Mineral de Carbón."
   ],
   "task.53C6E9EAC8AC15EB.title": "Picos de Allthemodium",
   "quest.3917DECAEF56A06A.title": "&fTier de Recolección 2",
   "quest.79E30114ED8870EE.quest_subtitle": "&f7 &cDaño de Ataque",
   "task.2363F64BEC430933.title": "Espadas de Cuarzo",
   "quest.03E05018D64DDEE1.quest_desc": [
-    "El &eTier 5&r es básicamente solo para Mineral de Allthemodium, no mucho más.",
+    "El &eTier 5&r es básicamente solo para Mineral de Allthemodium, no mucho más."
   ],
   "quest.5151CDD8FCDE7A07.quest_subtitle": "Todas las Herramientas",
   "quest.5A2908437EC43AC6.quest_subtitle": "Nivel: &54",
@@ -141,5 +141,5 @@
   "quest.077A214422FEFF02.quest_subtitle": "&f6.5 &cDaño de Ataque",
   "quest.2DB53A77C3CD90F1.quest_subtitle": "Tier: &b3",
   "task.224A2A7012749DFC.title": "Picos de Hierro de Mod de Magia",
-  "quest.7B1818D2C5C2BB18.quest_subtitle": "Nivel: &e5",
+  "quest.7B1818D2C5C2BB18.quest_subtitle": "Nivel: &e5"
 }

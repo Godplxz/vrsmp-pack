@@ -1,0 +1,13 @@
+name = "NoMoreCraters"
+filename = "nomorecraters-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2c321a46fe5daabed231fe81cf8be044795e7fa3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8048925
+project-id = 1535626

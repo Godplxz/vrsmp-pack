@@ -1,0 +1,13 @@
+name = "Occulted Jars"
+filename = "occultedjars-26.1.2-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c5e3e786d9dd7a2faf1c41477297d3299f6e19b3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9792111
+project-id = 1791977

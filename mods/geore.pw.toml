@@ -1,13 +1,13 @@
 name = "GeOre"
-filename = "GeOre-26.1.2-8.1.0.jar"
+filename = "GeOre-26.1.2-8.1.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "a5d72db1ef181ae5670fbeb705474c014c842290"
+hash = "0b465d53e64d55c014078f70c0ff3da24443cb7c"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9101850
+file-id = 10423017
 project-id = 530544

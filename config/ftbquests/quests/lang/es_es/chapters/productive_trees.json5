@@ -12,7 +12,7 @@
     "El Aserradero corta Troncos en Serrín y más Tablones de los que obtendrías al fabricar. El Serrín se puede usar para hacer Papel.",
     "",
     " - Los Troncos de Fustete también te darán Fustete.",
-    " - Los Troncos de Palo de Brasil y los Troncos de Palo de Campeche también te darán Hematoxilina.",
+    " - Los Troncos de Palo de Brasil y los Troncos de Palo de Campeche también te darán Hematoxilina."
   ],
   "quest.0480DF316ACF12DA.quest_subtitle": "Cicuta Occidental + Jungla",
   "quest.6255E2FE6DD4084A.quest_subtitle": "Acebo + Aliso",
@@ -71,7 +71,7 @@
     "",
     "Como todos los packs de &6AllTheMods&r están licenciados bajo &eTodos los Derechos Reservados&r, esta Misión no puede ser utilizada en ningún pack público no lanzado por el &6Equipo de AllTheMods&r sin permiso explícito. ",
     "",
-    "Esta misión está intencionalmente oculta, si estás viendo esto, estás en modo edición.",
+    "Esta misión está intencionalmente oculta, si estás viendo esto, estás en modo edición."
   ],
   "quest.29FA0E9664935566.quest_subtitle": "Balsa + Cacao",
   "quest.7D7DC3C695CD7236.quest_subtitle": "Tilo Plateado + Pícea",
@@ -93,13 +93,13 @@
     "",
     "Para obtener los diferentes Árboles necesitarás Hojas Polinizadas. Para obtener Hojas Polinizadas necesitas Polen. Para el Polen necesitas Abejas.",
     "",
-    "Las Abejas que florecen cerca de los Árboles polinizarán automáticamente las Hojas, ¡o puedes usar una Mejora de Tamiz de Polen en la Colmena para obtener y usar el Polen tú mismo! ¡Toma una por cuenta de la casa!",
+    "Las Abejas que florecen cerca de los Árboles polinizarán automáticamente las Hojas, ¡o puedes usar una Mejora de Tamiz de Polen en la Colmena para obtener y usar el Polen tú mismo! ¡Toma una por cuenta de la casa!"
   ],
   "quest.4C3B7BAEA653587B.quest_desc": [
-    "Estos se pueden encontrar en cofres dentro de Pirámides del Desierto.",
+    "Estos se pueden encontrar en cofres dentro de Pirámides del Desierto."
   ],
   "quest.768C07D1B5EB1FEB.quest_desc": [
-    "Estos se pueden encontrar en Arena Sospechosa y Grava dentro de las Ruinas del Océano Frío.",
+    "Estos se pueden encontrar en Arena Sospechosa y Grava dentro de las Ruinas del Océano Frío."
   ],
   "quest.5A84A64CB3D3E6F5.quest_subtitle": "Sauce Blanco + Roble/Abedul/Tilo Plateado",
   "quest.3A79E24283523E58.quest_subtitle": "Pícea + Abedul",
@@ -109,7 +109,7 @@
   "quest.3707C3EDA1C5A0B2.quest_subtitle": "Petardo + Sol Parpadeante",
   "quest.768C07D1B5EB1FEB.quest_subtitle": "Bloques Sospechosos de Ruinas del Océano Frío",
   "quest.543F00603790AD3E.quest_desc": [
-    "El Pelador (de Troncos) pela Troncos automáticamente usando Hachas puestas en la máquina.",
+    "El Pelador (de Troncos) pela Troncos automáticamente usando Hachas puestas en la máquina."
   ],
   "quest.3458F19FB41C7F0E.quest_subtitle": "Mirto Crespón Rojo + Suerte",
   "quest.257D8912FC58DB59.quest_subtitle": "Pau-brasil + Caoba",
@@ -117,7 +117,7 @@
   "quest.5FD88ED4937971D7.title": "Plantón de Mirto Crespón Magia de Luz de Luna",
   "quest.2993EAB4850B7172.quest_subtitle": "Sauce Blanco + Cerezo",
   "quest.289B30DAC960BFF2.quest_desc": [
-    "Estos pueden encontrarse en cofres dentro de Ciudades del End.",
+    "Estos pueden encontrarse en cofres dentro de Ciudades del End."
   ],
   "quest.4AEB4BF7624ABA0F.quest_subtitle": "Petardo + Árbol de Alma",
   "task.79889CC26DCD7F19.title": "Autopolinización",
@@ -142,7 +142,7 @@
   "quest.0D888A4C5EF0073E.quest_subtitle": "Caoba + Kapok",
   "quest.53BA0C64804ADD24.quest_subtitle": "Pomelo + Cereza Silvestre",
   "quest.22151D56616559CB.quest_desc": [
-    "Estos pueden encontrarse en cofres dentro de Naufragios.",
+    "Estos pueden encontrarse en cofres dentro de Naufragios."
   ],
   "task.6609E5E7EDE6F92B.title": "Retoños",
   "quest.53BDD0459F7B1D60.quest_subtitle": "Café + Teca",
@@ -185,7 +185,7 @@
   "quest.74297A72584F5D7B.quest_subtitle": "Aliso + Cerezo Silvestre",
   "quest.4281BCDCE233F65B.quest_subtitle": "Cofres de Ciudad Antigua",
   "quest.4281BCDCE233F65B.quest_desc": [
-    "Estos se pueden encontrar en cofres dentro de Ciudades Antiguas.",
+    "Estos se pueden encontrar en cofres dentro de Ciudades Antiguas."
   ],
   "quest.37B805E875D82A8B.quest_subtitle": "Balsa + Teca",
   "quest.6DAECA44E28DA9BA.quest_subtitle": "Haya + Abedul",
@@ -199,13 +199,13 @@
   "quest.0661E9669E639621.quest_desc": [
     "Algunos árboles jóvenes no pueden ser polinizados. Estos árboles jóvenes tienen una probabilidad aleatoria de convertirse en otro árbol.",
     "",
-    "Por ejemplo, si quieres obtener un &4Plantón de Mirto Crespón Rojo&r, primero cultiva un Plantón de Mirto Crespón Morado. Tendrás la oportunidad de obtener un &4Árbol de Mirto Crespón Rojo&r de eso.",
+    "Por ejemplo, si quieres obtener un &4Plantón de Mirto Crespón Rojo&r, primero cultiva un Plantón de Mirto Crespón Morado. Tendrás la oportunidad de obtener un &4Árbol de Mirto Crespón Rojo&r de eso."
   ],
   "quest.20DDAC076A2479A8.quest_subtitle": "Espiral Morada + Cereza Chispeante",
   "quest.70F7B018CD61E946.quest_subtitle": "Roble Oscuro + Jungla",
   "quest.0661E9669E639621.quest_subtitle": "¿Autocrianza?",
   "quest.18A2F6BA778D96B1.quest_desc": [
-    "Estos pueden encontrarse en cofres dentro de Bastiones.",
+    "Estos pueden encontrarse en cofres dentro de Bastiones."
   ],
   "quest.3BD304D851F49EC0.quest_subtitle": "Serbal Común + Abeto Plateado",
   "quest.543F00603790AD3E.quest_subtitle": "Por favor no",
@@ -217,5 +217,5 @@
   "task.0E7EAD7D7DF5E7C3.title": "TodosLosDerechosReservados",
   "quest.76A0592F4C294545.title": "Aserrado",
   "quest.5C26EBA2F58F28F1.quest_subtitle": "Manzana Red Delicious + Cereza",
-  "quest.6497A255E427A5EB.quest_subtitle": "Abeto Balsámico + Pino Toro",
+  "quest.6497A255E427A5EB.quest_subtitle": "Abeto Balsámico + Pino Toro"
 }

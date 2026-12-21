@@ -1,5 +1,5 @@
 {
-  "replace": true,
+  "replace": false,
   "values": [
     "allthemodium:crimson_forest",
     "allthemodium:warped_forest",

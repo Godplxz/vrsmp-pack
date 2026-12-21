@@ -1,0 +1,13 @@
+name = "[NEOFORGE][26.1.2] Easy Piglins 1.1.9+26.1.2"
+filename = "easy-piglins-neoforge-1.1.9-26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/l6n94pax/versions/9GV0rBB6/easy-piglins-neoforge-1.1.9%2B26.1.2.jar"
+hash-format = "sha512"
+hash = "2b4fd1f4e9d8564e2623f8d95ff760c6586cabd0994fca1cd77615a49cfd0598eb4098ae46eca99ff72911edda6ef3c953ec53780dacc06ca62208a5b8f10178"
+
+[update]
+[update.modrinth]
+mod-id = "l6n94pax"
+version = "9GV0rBB6"

@@ -1,0 +1,13 @@
+name = "AE Omni Cells 1.1.7 for 26.1.2 neoforge"
+filename = "ae2omnicells-26.1.2-neoforge-1.1.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/RYE1pYyr/versions/wv0rLPsF/ae2omnicells-26.1.2-neoforge-1.1.7.jar"
+hash-format = "sha512"
+hash = "e9672c6fa285e57c0fcb3ba326f930a7eb30ddf11be91494a231490766eab4318b1e61412a7e2bcad8613628b55a8cdf1b709b4629a506b0ff6436feaa24a0a2"
+
+[update]
+[update.modrinth]
+mod-id = "RYE1pYyr"
+version = "wv0rLPsF"

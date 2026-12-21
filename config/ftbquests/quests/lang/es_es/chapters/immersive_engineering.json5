@@ -3,7 +3,7 @@
   "quest.50326B1D6EE8FA0B.quest_desc": [
     "Los &cAcumuladores&r son la versión de baterías de &8&lIE&r.\\n",
     "¡Almacenan &cEnergía&r con &6LV&r almacenando 100kFE, &eMV&r almacena 1MFE y &5HV&r almacena 4MFE!\\n",
-    "Por defecto tienen una ranura superior que solo permite &9Entrada&r, ¡pero cualquier lado se puede cambiar con el &6Martillo de Ingeniero&r a &9Entrada&r, &6Salida&r o Ninguno!",
+    "Por defecto tienen una ranura superior que solo permite &9Entrada&r, ¡pero cualquier lado se puede cambiar con el &6Martillo de Ingeniero&r a &9Entrada&r, &6Salida&r o Ninguno!"
   ],
   "quest.7AE85F4FF4DDF4F2.quest_desc": [
     "¡El Molino de Viento es otra opción que podemos usar con el Dinamo Cinético! ",
@@ -12,7 +12,7 @@
     "",
     "¿Cómo obtenemos velocidad? Bueno, para empezar, necesita espacio delante para funcionar. ¡Cuantos menos bloques delante, más rápido va! ",
     "",
-    "Otro factor en la velocidad son las Aspas del Molino de Viento. Puedes agregar 8 Aspas de Molino de Viento en total haciendo Clic Derecho en el Bloque del Molino de Viento central con las Aspas en la mano.",
+    "Otro factor en la velocidad son las Aspas del Molino de Viento. Puedes agregar 8 Aspas de Molino de Viento en total haciendo Clic Derecho en el Bloque del Molino de Viento central con las Aspas en la mano."
   ],
   "quest.1F7DA060792D716A.quest_desc": [
     "¡El &d&lMezclador&r es como los que tu Madre/Abuela usa para mezclar huevos con harina y azúcar para hornear cualquier delicia que estén haciendo! ",
@@ -30,36 +30,36 @@
     "Encima del tercer &eBloque de Ingeniería Ligera&r colocaremos una única &8Valla de Acero&r, y a su derecha habrá un cuarto &eBloque de Ingeniería Ligera&r.",
     "{image:atm:textures/questpics/immersive/immersive_mixer3.png width:100 height:100 align:center}",
     "¡Para crear el &d&lMezclador&r Haz Click Derecho en la &7Chapa de Hierro&r entre nuestro &eBloque de Ingeniería Ligera&r y &4Bloque de Ingeniería de Redstone&r con un &6Martillo de Ingeniero&r!",
-    "{image:atm:textures/questpics/immersive/immersive_mixer.png width:100 height:100 align:center}",
+    "{image:atm:textures/questpics/immersive/immersive_mixer.png width:100 height:100 align:center}"
   ],
   "quest.767E4FC03B6F6534.quest_desc": [
     "Los Lingotes de Invar se hacen con &7Hierro&r y &7Níquel&r. ",
     "",
-    "Como muchas de estas Aleaciones, no son útiles en &8&lIE&r.",
+    "Como muchas de estas Aleaciones, no son útiles en &8&lIE&r."
   ],
   "quest.2224AA108FC006F3.quest_desc": [
     "El Cargador Rápido de Revólver no es realmente una Mejora, sino un Objeto separado que se usa para ayudar. ",
     "",
-    "Llénalo con Cartuchos como el &d&lRevólver&r, ¡pero ahora cada vez que necesites Recargar el &d&lRevólver&r puedes simplemente Hacer Click Derecho con él para recargar instantáneamente!",
+    "Llénalo con Cartuchos como el &d&lRevólver&r, ¡pero ahora cada vez que necesites Recargar el &d&lRevólver&r puedes simplemente Hacer Click Derecho con él para recargar instantáneamente!"
   ],
   "quest.553ADA7040B652CD.quest_desc": [
     "El &4&lTaladro Minero&r, la &2&lSierra Circular&r y el &b&lLanzador Químico&r normalmente contienen 1,000mB o 1 Cubo de &bFluido&r. ",
     "",
     "¡Normalmente no significa siempre! Con el Tanque Grande ahora pueden contener 2,000mB o 2 Cubos. ",
     "",
-    "No parece mucho pero créeme que lo es.",
+    "No parece mucho pero créeme que lo es."
   ],
   "quest.4C4C9ADAC6107F89.title": "&eBloque de Ingeniería Ligera",
   "quest.5A2A718C569F3C19.title": "&8Coque&r",
   "quest.4B42D962FE910CB3.quest_desc": [
-    "Con esto añadido a tu &d&lRevólver&r, tus Balas darán a los Mobs que golpees el Efecto Aturdido.",
+    "Con esto añadido a tu &d&lRevólver&r, tus Balas darán a los Mobs que golpees el Efecto Aturdido."
   ],
   "quest.56E30438AE512475.quest_desc": [
     "¡Vamos a encender estas llamas! ",
     "",
     "El Precalentador es una adición muy simple al &l&4Alto Horno Mejorado&r. ",
     "",
-    "Simplemente colócalos a la Izquierda y Derecha del &l&4Alto Horno Mejorado&r. Luego, conecta la energía a la parte superior y comenzará a acelerar el &l&4Alto Horno Mejorado&r.",
+    "Simplemente colócalos a la Izquierda y Derecha del &l&4Alto Horno Mejorado&r. Luego, conecta la energía a la parte superior y comenzará a acelerar el &l&4Alto Horno Mejorado&r."
   ],
   "quest.251464B43353D4C6.quest_desc": [
     "¡Nuestra amada Campana de Jardín! Es una Granja automática, ¡y con esta Misión es simple de usar! ",
@@ -74,7 +74,7 @@
     "",
     "Una vez que tenga todo eso, crecerá rápidamente y cosechará tus Cultivos y los &6Expulsará&r por el Frente de la Cúpula. ",
     "",
-    "Últimas notas: mantendrá la Semilla y Tierra de Cultivo originales y no las usará, la Tierra se convertirá en Tierra de Cultivo, y los Fertilizantes son Azufre, Escoria, Nitrato y Fertilizante Industrial.",
+    "Últimas notas: mantendrá la Semilla y Tierra de Cultivo originales y no las usará, la Tierra se convertirá en Tierra de Cultivo, y los Fertilizantes son Azufre, Escoria, Nitrato y Fertilizante Industrial."
   ],
   "task.4025792887CB9BE2.title": "Bobinas de Alambre",
   "quest.28847A536C38EEA0.title": "&cTransformadores",
@@ -86,14 +86,14 @@
     "",
     "Las Postas de Perdigones en lugar de disparar 1 Proyectil, dispararán múltiples Proyectiles. ¡Úsalas a corta distancia para mejores efectos! ",
     "",
-    "¡Los Cartuchos de Plata actuarán como Cartuchos Casull pero con mayor Daño a los Mobs No Muertos: Zombis y Esqueletos!",
+    "¡Los Cartuchos de Plata actuarán como Cartuchos Casull pero con mayor Daño a los Mobs No Muertos: Zombis y Esqueletos!"
   ],
   "quest.6F3C82072672FD17.quest_desc": [
     "Esta Misión ha sido creada por el &6Personal de AllTheMods&r, o un &2contribuidor de la Comunidad&r para su uso en los Modpacks de AllTheMods. ",
     "",
     "Como todos los packs de &6AllTheMods&r están licenciados bajo &eTodos los Derechos Reservados&r, esta Misión no puede ser utilizada en ningún pack público no lanzado por el &6Equipo de AllTheMods&r sin permiso explícito. ",
     "",
-    "Esta misión está intencionalmente oculta, si estás viendo esto, estás en modo edición.",
+    "Esta misión está intencionalmente oculta, si estás viendo esto, estás en modo edición."
   ],
   "quest.066B8A75B299AED8.quest_desc": [
     "El &9&lExprimidor&r es una Máquina simple que exprime &eObjetos&r para hacer otros &eObjetos&r o &bFluidos&r. ",
@@ -113,7 +113,7 @@
     "Encima del Barril entre el &eBloque de Ingeniería Ligera&r y el &4Bloque de Ingeniería de Redstone&r coloca un Pistón. ¡Encima de los otros 3 Barriles coloca &8Vallas de Acero&r!",
     "{image:atm:textures/questpics/immersive/immersive_squeezer3.png width:100 height:100 align:center}",
     "Click Derecho muy fácil con el &6Martillo&r en el Barril debajo del Pistón.",
-    "{image:atm:textures/questpics/immersive/immersive_squeezer.png width:100 height:100 align:center}",
+    "{image:atm:textures/questpics/immersive/immersive_squeezer.png width:100 height:100 align:center}"
   ],
   "task.5CEB2D56A9EA74D0.title": "Objetos Fríos",
   "quest.63F5314A1072FA05.quest_desc": [
@@ -130,7 +130,7 @@
     "Coloca 3 &eBloques de Ingeniería Ligera&r más sobre sus compañeros inferiores. Añade 1 &7Chapa de Hierro&r en la &7Chapa de Hierro&r más a la Izquierda y junto a ella coloca un &4Bloque de Ingeniería de Redstone&r. Junto a la &7Chapa de Hierro&r superior necesitaremos otro &7Bloque de Ingeniería Pesada&r. ¡No olvides añadir las Cintas Transportadoras, estas son necesarias para Construirlo!",
     "{image:atm:textures/questpics/immersive/immersive_saw2.png width:100 height:100 align:center}",
     "¡Haz Clic Derecho en la &7Chapa de Hierro&r central con nuestro Martillo!",
-    "{image:atm:textures/questpics/immersive/immersive_saw.png width:100 height:100 align:center}",
+    "{image:atm:textures/questpics/immersive/immersive_saw.png width:100 height:100 align:center}"
   ],
   "quest.3ED40CC40458087E.title": "&c&lMochila Acumuladora",
   "quest.2A1BFB2E0F1F3312.quest_desc": [
@@ -140,7 +140,7 @@
     "",
     "El &3Tridente&r actúa como un lanzamiento normal de &3Tridente&r, haciendo 8 de Daño. ",
     "",
-    "¡Las &cVaras de Blaze&r hacen 10 de Daño y prenden fuego a los Mobs!",
+    "¡Las &cVaras de Blaze&r hacen 10 de Daño y prenden fuego a los Mobs!"
   ],
   "quest.13471E64CDE49D27.title": "&l&aRefinería",
   "quest.47656073894224AF.title": "&5&lRailgun",
@@ -150,7 +150,7 @@
     "",
     "¡Es broma, vamos directo a disparar! ¡Aquí no hay tonterías diplomáticas! ",
     "",
-    "Para empezar, dispara a un Saqueador con un &d&lRevólver&r. ¡Esto iniciará la aparición de Saqueadores nuevos y más difíciles!",
+    "Para empezar, dispara a un Saqueador con un &d&lRevólver&r. ¡Esto iniciará la aparición de Saqueadores nuevos y más difíciles!"
   ],
   "quest.2F8D117F802FEAF0.quest_desc": [
     "Los Comandos son las tropas ligeras. ",
@@ -159,7 +159,7 @@
     "",
     "Su arma es un &d&lRevólver&r y un Escudo que sostienen en su Mano Secundaria. ",
     "",
-    "¡Al morir soltarán partes de Revólver con diferentes estadísticas, similar a las estadísticas de Apotheosis!",
+    "¡Al morir soltarán partes de Revólver con diferentes estadísticas, similar a las estadísticas de Apotheosis!"
   ],
   "task.59DC19A11848EFE1.title": "Conectores",
   "quest.67FB03BE6685AFE1.title": "Ofensa y Defensa",
@@ -170,7 +170,7 @@
     "",
     "¡O podemos lanzar nuestras Herramientas en él, para añadirles Mejoras, como el Revólver o el Taladro Minero! ",
     "",
-    "¡Además cuando añades &eObjetos&r y &9Planos&r puedes verlos en el propio &6Bloque&r, bastante genial!",
+    "¡Además cuando añades &eObjetos&r y &9Planos&r puedes verlos en el propio &6Bloque&r, bastante genial!"
   ],
   "quest.7FE273141D3DFFFD.title": "Fusilero",
   "quest.39DAC0592300992A.quest_desc": [
@@ -180,14 +180,14 @@
     "",
     "Para prensar los &7Metales&r necesitaremos Moldes. ",
     "",
-    "¡Para hacer los Moldes necesitaremos estos &9Planos&r!",
+    "¡Para hacer los Moldes necesitaremos estos &9Planos&r!"
   ],
   "quest.7A1E3E7E2DF17AD2.quest_desc": [
     "Primero, está la &8Hoja de Sierra&r. Se usa para talar &2Árboles&r. Cortará cada Tronco y Hoja en el &2Árbol&r sobre el Tronco que se corte. ",
     "",
     "Segundo, está la &8Hoja Cortarrocas&r. Esta no puede romper &2Árboles&r, sino que se usa como un Pico con Toque de Seda. Romperá Piedra y te dará Piedra en lugar de Guijarro. ",
     "",
-    "Tercero está el &8Disco de Esmerilado&r. ¡No romperá &2Árboles&r ni Piedra, sino que romperá &7Bloques de Metal&r! ¡Bueno para &8Andamios de Acero&r y para raspar la Oxidación del &6Cobre&r!",
+    "Tercero está el &8Disco de Esmerilado&r. ¡No romperá &2Árboles&r ni Piedra, sino que romperá &7Bloques de Metal&r! ¡Bueno para &8Andamios de Acero&r y para raspar la Oxidación del &6Cobre&r!"
   ],
   "quest.431C62A6F8ECB4EC.title": "Munición de &5&lRailgun&r de &8&lIE&r",
   "quest.1759A4E2AF0D2C88.quest_desc": [
@@ -197,7 +197,7 @@
     "",
     "Segundo necesitamos 4 &8Chapas de Acero&r, que como la &7Chapa de Hierro&r, necesita 4 &8Placas&r combinadas juntas. ",
     "",
-    "Tercero son nuestros &8Componentes Mecánicos de Acero&r que son o un &6Lingote de Cobre&r y 4 &8Placas de Acero&r en una Mesa de Fabricación. o hechos más baratos en el &6Banco de Trabajo del Ingeniero&r.",
+    "Tercero son nuestros &8Componentes Mecánicos de Acero&r que son o un &6Lingote de Cobre&r y 4 &8Placas de Acero&r en una Mesa de Fabricación. o hechos más baratos en el &6Banco de Trabajo del Ingeniero&r."
   ],
   "quest.442B1A1900BADAFC.title": "Máquinas Pequeñas",
   "task.79F67E07C28F8E97.title": "Munición de Cañón de Riel de Minecraft",
@@ -211,7 +211,7 @@
     "",
     "¡La &2&lSierra Circular&r también hace 10 de Daño! Vaya, ¿por qué usar una Espada? Oh sí, las &8Sierras&r tienen Durabilidad y necesitan &2Biodiésel&r. ",
     "",
-    "La &2&lSierra Circular&r puede contener 1 &8Hoja&r o &8Disco&r y 2 Mejoras.",
+    "La &2&lSierra Circular&r puede contener 1 &8Hoja&r o &8Disco&r y 2 Mejoras."
   ],
   "quest.0AE6AD813928DE4F.quest_desc": [
     "El Calentador Externo puede usarse con Hornos, como los de &2&lVainilla&r, ¡no el &c&lAlto Horno Primitivo&r! ",
@@ -220,13 +220,13 @@
     "",
     "El Calor sale por los otros lados, a los Bloques adyacentes. ",
     "",
-    "¡Técnicamente se usa para el &4&lAlto Horno Mejorado&r, fabricando los Precalentadores pero yo no cuento eso!",
+    "¡Técnicamente se usa para el &4&lAlto Horno Mejorado&r, fabricando los Precalentadores pero yo no cuento eso!"
   ],
   "quest.288406DE6DA31BA6.title": "¡Energía de &8&lImmersive Engineering&r!",
   "quest.0F14270F0A718C01.quest_desc": [
     "&cMagma&r- 1300 K ",
     "&cLava&r- 1300 K ",
-    "&aUranio&r- 2000 K",
+    "&aUranio&r- 2000 K"
   ],
   "quest.458265FCD6B3068E.title": "&6Mesa de Crafteo de Ingeniero",
   "quest.763AE58CF620695E.title": "&9Planos de Patrones de Estandarte ",
@@ -237,7 +237,7 @@
     "",
     "Herramientas, Partes Mecánicas y Bloques de Construcción principalmente. Muchos están hechos con &8Placas de Acero&r o &8Andamios&r. ",
     "",
-    "Necesitarás mucho pero el &l&cAlto Horno Primitivo&r y el &l&6Horno de Aleación&r no pueden automatizarse así que podríamos necesitar un... ",
+    "Necesitarás mucho pero el &l&cAlto Horno Primitivo&r y el &l&6Horno de Aleación&r no pueden automatizarse así que podríamos necesitar un... "
   ],
   "quest.373668AE257A7A94.quest_desc": [
     "¡Los Cartuchos Altamente Explosivos dispararán explosivos a tus Enemigos, haciendo explotar todo lo cercano como lo haría el TNT! ",
@@ -250,13 +250,13 @@
     "",
     "Los Cartuchos Rastreadores apuntarán al Mob más cercano a ti... esperemos que sea un Mob peligroso. ",
     "",
-    "¡Las Postas Manada de Lobos son como Perdigones pero ahora los Proyectiles son Cartuchos Rastreadores!",
+    "¡Las Postas Manada de Lobos son como Perdigones pero ahora los Proyectiles son Cartuchos Rastreadores!"
   ],
   "quest.373668AE257A7A94.title": "Proyectiles Especializados",
   "quest.231E0C0A9B0C0509.quest_desc": [
     "Este puede adjuntarse a tu &c&lMochila Acumuladora&r. ",
     "",
-    "¡Cuando se lleva puesta la &c&lMochila&r, los &eObjetos&r cercanos serán succionados a tu Inventario!",
+    "¡Cuando se lleva puesta la &c&lMochila&r, los &eObjetos&r cercanos serán succionados a tu Inventario!"
   ],
   "quest.3E89034E0CB8D687.quest_desc": [
     "Las Cajas de Madera actúan como Barriles... ¡pero las de &2&lMinecraft&r, así que Cofres que pueden abrirse desde cualquier lado! ",
@@ -265,13 +265,13 @@
     "",
     "También puedes editar el Texto de la Caja para cambiar su nombre como si estuviera en un Yunque. ",
     "",
-    "La Caja Reforzada funciona exactamente igual que la normal, ¡solo que no puede explotar!",
+    "La Caja Reforzada funciona exactamente igual que la normal, ¡solo que no puede explotar!"
   ],
   "quest.1BF02D43986ABB03.title": "Tipos de &eCintas",
   "quest.2F19529214CA9559.quest_desc": [
     "Es como Espinas pero no Daña, solo desorienta a los Atacantes. ",
     "",
-    "Simplemente detendrá a los Mobs por un rato, ¡es mucho más efectivo (y exasperante) para los Jugadores!",
+    "Simplemente detendrá a los Mobs por un rato, ¡es mucho más efectivo (y exasperante) para los Jugadores!"
   ],
   "quest.28E99A6E17E86709.quest_desc": [
     "Mover &bFluidos&r es una parte esencial de &8&lIE&r, ¡solo piensa en el Aceite de Creosota y el Aceite Vegetal! ",
@@ -280,18 +280,18 @@
     "",
     "Las &bTuberías de Fluido&r, como los Conectores de Energía, se determinan dónde &9Introducir&r y &6Expulsar&r desde lo que están conectados. ¡Algunas Máquinas necesitan &4Señales de Redstone&r para &6Expulsar&r a las &bTuberías de Fluido&r, como el &b&lTanque&r! ",
     "",
-    "¡Podemos usar un &6Martillo de Ingeniero&r para cambiar a qué se conectan las &bTuberías&r, además podemos usar &8Andamios de Acero&r en ellas para cubrirlas, o Tinte para teñirlas!",
+    "¡Podemos usar un &6Martillo de Ingeniero&r para cambiar a qué se conectan las &bTuberías&r, además podemos usar &8Andamios de Acero&r en ellas para cubrirlas, o Tinte para teñirlas!"
   ],
   "quest.32384DE59539557D.title": "&l&4Trituradora",
   "quest.5C5546A5103BCF55.quest_desc": [
     "Se supone que este dispara Químicos como &bFluidos&r o Gases... pero no lo hace por mí. ",
     "",
-    "¡Al menos puede llevar 2 Mejoras! ¡Esas funcionan!",
+    "¡Al menos puede llevar 2 Mejoras! ¡Esas funcionan!"
   ],
   "quest.18A9392BBCF5A871.quest_desc": [
     "Como todo Mod de Máquinas, ¡&8&lImmersive Engineering&r necesita una forma de mover &eObjetos&r, &bFluidos&r, y más! ",
     "",
-    "La mayoría de las Máquinas tendrán &6Salidas&r y &9Entradas&r predeterminadas pero estas pueden configurarse, ¡como con el &6Destornillador de Ingeniero&r! También podrías necesitar usar un &6Martillo de Ingeniero&r pero eso es diferente.",
+    "La mayoría de las Máquinas tendrán &6Salidas&r y &9Entradas&r predeterminadas pero estas pueden configurarse, ¡como con el &6Destornillador de Ingeniero&r! También podrías necesitar usar un &6Martillo de Ingeniero&r pero eso es diferente."
   ],
   "quest.1A3F053E0F693002.quest_subtitle": "¡Deja de reírte de su nombre!",
   "quest.31324A6F96CAC112.title": "&bBomba de Fluido",
@@ -313,7 +313,7 @@
     "¡Ahora solo unas cuantas &7Chapas de Hierro&r más!",
     "{image:atm:textures/questpics/immersive/immersive_refinery3.png width:150 height:100 align:center}",
     "Para este necesitaremos Hacer Click Derecho en el &7Bloque de Ingeniería Pesada&r superior con nuestro &6Martillo&r.",
-    "{image:atm:textures/questpics/immersive/immersive_refinery.png width:100 height:100 align:center}",
+    "{image:atm:textures/questpics/immersive/immersive_refinery.png width:100 height:100 align:center}"
   ],
   "quest.47E32A084CAA1512.title": "&9Plano de Proyectiles Comunes",
   "quest.007A11C49E06F15F.title": "&9Planos de Componentes de Fabricación ",
@@ -326,7 +326,7 @@
     "",
     "Podemos desarmarlo de forma segura con nuestros &6Cortadores de Alambre de Ingeniero&r. ",
     "",
-    "¡O podemos usar &6Cables LV &rc&r para que haga más Daño y un Efecto de Aturdimiento!",
+    "¡O podemos usar &6Cables LV &rc&r para que haga más Daño y un Efecto de Aturdimiento!"
   ],
   "quest.7060290E107D92AB.quest_desc": [
     "¡Muchas cosas necesitarán &cEnergía&r, incluyendo algunos &eObjetos&r que no se pueden colocar, como el &5&lCañón de Riel&r! ¿Así que cómo los cargamos? ",
@@ -335,29 +335,29 @@
     "",
     "Simplemente &6Ingresa &cEnergía&r desde la parte Trasera o Inferior, ¡y estará lista para cargar cualquier &eObjeto&r puesto dentro de ella! ",
     "",
-    "¡Esto incluye &5&lCañones de Riel&r, &cAcumuladores&r, y cosas de otros Mods! Sin embargo, no puede cargar Bloques cercanos...",
+    "¡Esto incluye &5&lCañones de Riel&r, &cAcumuladores&r, y cosas de otros Mods! Sin embargo, no puede cargar Bloques cercanos..."
   ],
   "quest.1A13039D6302ADA5.quest_desc": [
     "Puedes revisar Misiones anteriores para aprender cómo construir algunos de estos: &7Componentes Mecánicos de Hierro&r en los &eBloques de Ingeniería Ligera&r y &8Chapa de Acero&r en &7Bloques de Ingeniería Pesada&r. Sin embargo, las &eBobinas de Electrum&r serán un poco diferentes... ",
     "",
-    "Las &eBobinas de Electrum&r necesitan un Lingote de Hierro y 8 Bobinas de Cable MV. Para obtener Bobinas de Cable MV necesitaremos cortar algo de &eElectrum&r con Cortadoras de Alambre de Ingeniero.",
+    "Las &eBobinas de Electrum&r necesitan un Lingote de Hierro y 8 Bobinas de Cable MV. Para obtener Bobinas de Cable MV necesitaremos cortar algo de &eElectrum&r con Cortadoras de Alambre de Ingeniero."
   ],
   "quest.431C62A6F8ECB4EC.quest_desc": [
     "&7Vara de Aluminio&r - 10 ",
     "&7Vara de Hierro&r - 16 ",
     "&8Vara de Acero&r - 24 ",
     "&8Hoja de Sierra&r - 12 ",
-    "&0Electrodo de Grafito&r - 30",
+    "&0Electrodo de Grafito&r - 30"
   ],
   "quest.56CE6CF9C99FB522.quest_desc": [
     "Para los &8Radiadores&r necesitaremos la habitual &8Chapa de Acero&r, un &9Cubo de Agua&r ¡que es nuevo! Y &6Placas de Constantán&r. ",
     "",
-    "El &6Constantán&r es una Aleación hecha combinando &6Cobre&r y &7Níquel&r en un &l&6Horno de Aleación&r.",
+    "El &6Constantán&r es una Aleación hecha combinando &6Cobre&r y &7Níquel&r en un &l&6Horno de Aleación&r."
   ],
   "quest.679E80EBB9A2AE7E.quest_desc": [
     "Los &bEnrutadores de Fluidos&r clasifican y filtran los &bFluidos&r que pasan a través. ",
     "",
-    "Necesitarás establecer configuraciones dentro de su IU para establecer los Filtros y qué Lado. Una vez que hagas eso, ¡tomará todos los &bFluidos&r que entren y los enviará a donde estén configurados para ir!",
+    "Necesitarás establecer configuraciones dentro de su IU para establecer los Filtros y qué Lado. Una vez que hagas eso, ¡tomará todos los &bFluidos&r que entren y los enviará a donde estén configurados para ir!"
   ],
   "quest.1D4E7F548431263A.title": "&4Bloque de Ingeniería de Redstone",
   "quest.5C5546A5103BCF55.title": "&b&lLanzador Químico",
@@ -368,7 +368,7 @@
     "",
     "¡Su arma preferida es un &5&lCañón de Riel&r que se carga con la Mochila Acumuladora que llevan puesta! ",
     "",
-    "Al morir soltarán &aEsmeraldas&r y &7Varillas de Hierro&r.",
+    "Al morir soltarán &aEsmeraldas&r y &7Varillas de Hierro&r."
   ],
   "quest.0A7B0D0B81E138DE.title": "&e&lCaja de Herramientas del Ingeniero",
   "quest.0F14270F0A718C01.title": "&cObjetos Cálidos",
@@ -381,7 +381,7 @@
     "",
     "¡Los Proyectiles Especializados son los que hacen cosas únicas! ",
     "",
-    "Homing, Explosivos y Bengalas necesitan Fabricarse con estos &9Planos&r.",
+    "Homing, Explosivos y Bengalas necesitan Fabricarse con estos &9Planos&r."
   ],
   "quest.2A1BFB2E0F1F3312.title": "Munición del &5&lRailgun&r de &2&lMinecraft",
   "quest.591E6964ABCC638C.title": "Moviendo &eObjetos&r",
@@ -391,7 +391,7 @@
     "",
     "¡La Montaña Rusa no saldrá hasta que todos los asientos estén llenos! De la misma manera el &eAgrupador&r no &6Expulsará&r &eObjetos&r hasta que el Filtro y Cantidad establecidos hayan sido igualados. ",
     "",
-    "Perfecto para cosas como el Procesamiento de Minerales de &5&lMekanism&r que necesita ciertas cantidades de &eObjetos&r &9Introducidos&r o de lo contrario se atascará.",
+    "Perfecto para cosas como el Procesamiento de Minerales de &5&lMekanism&r que necesita ciertas cantidades de &eObjetos&r &9Introducidos&r o de lo contrario se atascará."
   ],
   "quest.41B99DBD03EB74FF.title": "&l&4Alto Horno Mejorado",
   "quest.0ACC0092A8F722C6.quest_desc": [
@@ -401,12 +401,12 @@
     "",
     "¡Para recoger &cCables&r podemos romper a lo que están conectados, o usar nuestras confiables &6Cortadoras de Alambre&r! ",
     "",
-    "Los diferentes Tiers de &cCables&r afectan cuánto transfieren, siendo &5AT&r los que más mueven.",
+    "Los diferentes Tiers de &cCables&r afectan cuánto transfieren, siendo &5AT&r los que más mueven."
   ],
   "quest.27FA2DB7839172BB.quest_desc": [
     "La &c&lMochila&r por defecto solo cargará &eObjetos&r en tu Mano y Armadura que lleves puesta. ¡Pero qué pasa si quisiéramos cargar más que eso! ",
     "",
-    "¡Entonces necesitaremos el Cargador de Inducción! Con esto conectado, ¡cada &eObjeto&r en tu Inventario que pueda cargarse, se cargará.",
+    "¡Entonces necesitaremos el Cargador de Inducción! Con esto conectado, ¡cada &eObjeto&r en tu Inventario que pueda cargarse, se cargará."
   ],
   "quest.04DD3F761C210822.title": "&l&cAlto Horno Primitivo",
   "quest.063241B72BB3403E.quest_desc": [
@@ -414,7 +414,7 @@
     "El &0&lEscudo Pesado Chapado&r tiene mucha más Durabilidad y protege de más Daño. ",
     "¡Oh sí, también tiene Mejoras! Estas mejoras pueden añadirse con el &6Banco de Trabajo del Ingeniero&r. ",
     "",
-    "El Escudo puede contener 2 Mejoras.",
+    "El Escudo puede contener 2 Mejoras."
   ],
   "task.529FFD7D692AEFA5.title": "Proyectiles Especializados",
   "quest.4BBF987FEF639801.quest_desc": [
@@ -430,18 +430,18 @@
     "{image:atm:textures/questpics/immersive/immersive_alloy1.png width:100 height:100 align:center}",
     "{image:atm:textures/questpics/immersive/immersive_alloy2.png width:100 height:100 align:center}",
     "¡Luego Haz Clic Derecho en el Bloque Superior Derecho con un &6Martillo de Ingeniero&r para hacerlo!",
-    "{image:atm:textures/questpics/immersive/immersive_alloy.png width:100 height:100 align:center}",
+    "{image:atm:textures/questpics/immersive/immersive_alloy.png width:100 height:100 align:center}"
   ],
   "quest.763AE58CF620695E.quest_desc": [
     "Este &9Plano&r, como muchos otros, puede ser Fabricado. ",
     "",
-    "¡&8&lImmersive Engineering&r viene con sus propios Patrones de Estandarte! Necesitarás &9Planos&r para fabricarlos.",
+    "¡&8&lImmersive Engineering&r viene con sus propios Patrones de Estandarte! Necesitarás &9Planos&r para fabricarlos."
   ],
   "quest.2E9D1131DC21CC5B.title": "&8&lImmersive Engineering",
   "quest.452EF09F6CB4AD99.title": "&cRelés",
   "quest.520904C106D7D93D.quest_desc": [
     "¡Estos hacen que el &6&lGancho Aéreo&r actúe de manera similar a una Maza, harás Daño extra hiriendo a los Mobs si estás cayendo mientras los golpeas!\\n",
-    "¡En Bioshock Infinite se llama Golpe Aéreo!",
+    "¡En Bioshock Infinite se llama Golpe Aéreo!"
   ],
   "quest.0D212038C0A45E0B.title": "Proyectiles Comunes",
   "quest.591E6964ABCC638C.quest_subtitle": "¡y algunas Entidades!",
@@ -452,7 +452,7 @@
     "",
     "¡La forma en que coloques tu &eCinta&r determinará hacia dónde se mueve, esto también se puede cambiar con el &6Martillo de Ingeniero&r! ",
     "",
-    "¡Necesitan ser colocadas sobre Bloques pero, curiosamente, no necesitan Bloques debajo para seguir en pie y funcionando!",
+    "¡Necesitan ser colocadas sobre Bloques pero, curiosamente, no necesitan Bloques debajo para seguir en pie y funcionando!"
   ],
   "task.56D7513E9D02F900.title": "Cabezales de Taladro",
   "quest.135A16EDEEE27FA9.title": "Voltaje por Tiers",
@@ -473,7 +473,7 @@
     "Este podría ser confuso solo a simple vista; coloca &7Losas de Chapa de Hierro&r sobre nuestra &7Chapa de Hierro&r previamente colocada. Luego, entre ellas coloca &7Chapa de Hierro&r completa.",
     "{image:atm:textures/questpics/immersive/immersive_assembler3.png width:100 height:100 align:center}",
     "¡Para construir nuestro &5&lEnsamblador&r Haz Click Derecho en la primera &eCinta Transportadora&r con nuestro encantador &6Martillo&r!",
-    "{image:atm:textures/questpics/immersive/immersive_assembler.png width:100 height:100 align:center}",
+    "{image:atm:textures/questpics/immersive/immersive_assembler.png width:100 height:100 align:center}"
   ],
   "quest.5F4F7637044BD4F1.quest_desc": [
     "El &2&lFermentador&r almacenará tus &eObjetos&r de Comida y después de un tiempo los convertirá en Etanol. ",
@@ -491,7 +491,7 @@
     "¡Otro paso simple, solo coloca &7Chapa de Hierro&r encima de todos los Calderos!",
     "{image:atm:textures/questpics/immersive/immersive_fermenter3.png width:100 height:100 align:center}",
     "Haz Clic Derecho en el Caldero entre el &eBloque de Ingeniería Ligera&r y el &4Bloque de Ingeniería de Redstone&r con un &6Martillo&r.",
-    "{image:atm:textures/questpics/immersive/immersive_fermenter.png width:100 height:100 align:center}",
+    "{image:atm:textures/questpics/immersive/immersive_fermenter.png width:100 height:100 align:center}"
   ],
   "quest.2262AB9F934165D0.title": "&8Lingote de Acero",
   "quest.7B447E986493AD6B.quest_desc": [
@@ -499,7 +499,7 @@
     "",
     "Su uso principal será para hacer Madera Tratada, un Bloque de Construcción esencial de &8&lIE&r. ",
     "",
-    "También lo necesitarás para un Fluido diferente más adelante, nos preocuparemos por eso cuando lleguemos allí.",
+    "También lo necesitarás para un Fluido diferente más adelante, nos preocuparemos por eso cuando lleguemos allí."
   ],
   "quest.6B2BD6F939136F50.quest_desc": [
     "El Plato Giratorio es bastante simple. La cara Superior con el cuadrado &7Gris&r será la parte móvil. ",
@@ -508,19 +508,19 @@
     "",
     "Cuando se activa, rotará cualquier Bloque que esté conectado a la Parte Superior. ",
     "",
-    "¡Quizás necesites usar tu &6Martillo de Ingeniero&r en él para cambiar cómo rota!",
+    "¡Quizás necesites usar tu &6Martillo de Ingeniero&r en él para cambiar cómo rota!"
   ],
   "quest.73110103EF23BFDF.quest_desc": [
     "Una mezcla de &6Cobre&r y &7Zinc&r. ",
     "",
-    "No se usa mucho en &8&lIE&r... Supongo que puedes hacer Señales con él...",
+    "No se usa mucho en &8&lIE&r... Supongo que puedes hacer Señales con él..."
   ],
   "quest.252A24CED69C1882.quest_desc": [
     "El Generador Termoeléctrico, que voy a llamar simplemente Termo, es un Generador único. ",
     "",
     "Por sí solo no hará nada, lo que necesitaremos hacer es colocar Bloques o Fluidos de diferentes Temperaturas en diferentes lados del Termo. ",
     "",
-    "¡Cuanto mayor sea la diferencia de Temperatura, más Energía crea!",
+    "¡Cuanto mayor sea la diferencia de Temperatura, más Energía crea!"
   ],
   "quest.4104C5D003D4705A.quest_desc": [
     "Otro Multibloque que usa &eCintas Transportadoras&r, estoy viendo un patrón. Primero, necesitamos establecer un &9Plano&r. Haz Clic Derecho en el &6&lBanco de Trabajo Automatizado&r para abrir su GUI y coloca un &9Plano&r en la ranura más a la derecha. ",
@@ -536,19 +536,19 @@
     "A continuación, colocaremos más &eBloques de Ingeniería Ligera&r y &7Bloques de Ingeniería Pesada&r encima de sus predecesores. Encima del &4Bloque de Ingeniería de Redstone&r y el &8Andamio de Acero&r a su izquierda colocaremos Losas de Madera Tratada. Dentro del resto del espacio colocaremos &eCintas Transportadoras&r en el orden mostrado.",
     "{image:atm:textures/questpics/immersive/immersive_automated2.png width:100 height:100 align:center}",
     "¡Para obtener nuestro &6&lBanco de Trabajo Automatizado&r, golpea la Losa de Madera Tratada izquierda con el &6Martillo de Ingeniero&r!",
-    "{image:atm:textures/questpics/immersive/immersive_automated.png width:100 height:100 align:center}",
+    "{image:atm:textures/questpics/immersive/immersive_automated.png width:100 height:100 align:center}"
   ],
   "quest.3EDDF96EA5056D28.quest_desc": [
     "¡El &6Cobre&r y el &7Níquel&r harán &6Constantán&r! ",
     "",
-    "Finalmente este se usa bastante en &8&lIE&r, especialmente en Máquinas u Objetos que usan Calor y Metal, como Generadores.",
+    "Finalmente este se usa bastante en &8&lIE&r, especialmente en Máquinas u Objetos que usan Calor y Metal, como Generadores."
   ],
   "quest.50F1C4521D282C60.quest_desc": [
     "Los Baluartes son las unidades pesadas de estos militantes.\\n",
     "¡Tienen 12 Corazones con 18 Puntos de Armadura! ",
     "",
     "Su arma es el &b&lLanzador Químico&r con un &8&lEscudo Chapado Pesado&r en la Mano Secundaria.\\n",
-    "¡Si de alguna manera matas a uno, obtendrás &aEsmeraldas&r y Bolsas de Sombreado de Obra Maestra!",
+    "¡Si de alguna manera matas a uno, obtendrás &aEsmeraldas&r y Bolsas de Sombreado de Obra Maestra!"
   ],
   "quest.32384DE59539557D.quest_desc": [
     "La &4&lTrituradora&r es una Máquina muy peligrosa y ruidosa. ",
@@ -566,7 +566,7 @@
     "¡Finalmente, simplemente lanzamos 9 Tolvas encima de las &8Vallas de Acero&r y en el medio!",
     "{image:atm:textures/questpics/immersive/immersive_crusher3.png width:100 height:100 align:center}",
     "Necesitarás golpear la &8Valla&r del medio para hacer el Multiblock.",
-    "{image:atm:textures/questpics/immersive/immersive_crusher.png width:100 height:100 align:center}",
+    "{image:atm:textures/questpics/immersive/immersive_crusher.png width:100 height:100 align:center}"
   ],
   "quest.78DA970F97002975.title": "Almacenando &bFluidos",
   "quest.1759A4E2AF0D2C88.title": "&7Bloque de Ingeniería Pesada",
@@ -575,7 +575,7 @@
     "",
     "Hay Barriles de Madera y Barriles de Metal. Los de madera solo pueden contener &bFluidos&r fríos y a temperatura ambiente, no &bFluidos&r calientes o Gases. Mientras que los Barriles de Metal pueden contener todo tipo de &bFluidos&r y Gases. ",
     "",
-    "Ambos Barriles pueden contener 12 Cubos de &bFluido&r. Automáticamente &9Entran&r por el lado Superior y &6Salen&r por el Inferior, pero esto se puede cambiar.",
+    "Ambos Barriles pueden contener 12 Cubos de &bFluido&r. Automáticamente &9Entran&r por el lado Superior y &6Salen&r por el Inferior, pero esto se puede cambiar."
   ],
   "quest.007A11C49E06F15F.quest_desc": [
     "Estos se pueden Fabricar. ",
@@ -584,42 +584,42 @@
     "",
     "Se usa para ayudar al &6Banco de Trabajo del Ingeniero&r a hacer pequeños Componentes Mecánicos más baratos que en las Mesas de Fabricación. ",
     "",
-    "¡También se puede usar para Fabricar Objetos únicos como Bombillas y Circuitos!",
+    "¡También se puede usar para Fabricar Objetos únicos como Bombillas y Circuitos!"
   ],
   "quest.23FDFA44A162023A.title": "&6Banco de Trabajo del Ingeniero",
   "quest.0D2D1F99945BA209.quest_desc": [
     "Se supone que Equipa tu &8&lEscudo Pesado Chapado&r cuando Haces Doble Toque en S... énfasis en se supone. ",
     "",
-    "¡Recordatorio de que &8&lIE&r todavía está en Beta! ¡El Desarrollo de Mods lleva mucho tiempo y esfuerzo, sé respetuoso con eso!",
+    "¡Recordatorio de que &8&lIE&r todavía está en Beta! ¡El Desarrollo de Mods lleva mucho tiempo y esfuerzo, sé respetuoso con eso!"
   ],
   "quest.520904C106D7D93D.quest_subtitle": "Pulsa LMB para Golpe Aéreo",
   "quest.5585130028BB8298.quest_subtitle": "¿Te sientes con suerte, Pringao?",
   "quest.506F20AF8E857559.quest_desc": [
     "¡El Dinamo Cinético es un Generador que usa impulso para generar Energía!\\n",
     "¡Para empezar a generar Energía necesitarás una Rueda Hidráulica o un Molino de Viento unido al lado con el agujero gigante!\\n",
-    "El Dinamo Cinético no tiene almacenamiento interno de Energía, sino que proporciona Energía a Bloques conectados como Conectores o Acumuladores.",
+    "El Dinamo Cinético no tiene almacenamiento interno de Energía, sino que proporciona Energía a Bloques conectados como Conectores o Acumuladores."
   ],
   "quest.1A8F2408970BFCCF.title": "&eLingote de Electrum&r",
   "quest.72CE46D28C9E7452.quest_desc": [
     "La Mira de Precisión se puede usar tanto en el &5&lCañón de Riel&r como en el &d&lRevólver&r. ",
     "",
-    "Con el &d&lRevólver&r y el &5&lCañón de Riel&r puedes presionar el Clic Central para usar la Mira, luego puedes Desplazarte para ajustar el aumento.",
+    "Con el &d&lRevólver&r y el &5&lCañón de Riel&r puedes presionar el Clic Central para usar la Mira, luego puedes Desplazarte para ajustar el aumento."
   ],
   "quest.1D4E7F548431263A.quest_desc": [
     "Fácilmente el más simple de estos Bloques de hacer. ",
     "",
-    "El Hierro y la &4Redstone&r los obtendrás simplemente del juego &2&lVainilla&r, el único Objeto \"difícil\" es la &7Chapa de Hierro&r.",
+    "El Hierro y la &4Redstone&r los obtendrás simplemente del juego &2&lVainilla&r, el único Objeto \"difícil\" es la &7Chapa de Hierro&r."
   ],
   "quest.1A8F2408970BFCCF.quest_desc": [
     "El &eElectrum&r es una Aleación hecha de &eOro&r y &7Plata&r. ",
     "",
-    "¡Puedes adivinar por su nombre que se usa un montón en todo lo relacionado con la electricidad. ¡Cables, Conectores, Transformadores, ETC!",
+    "¡Puedes adivinar por su nombre que se usa un montón en todo lo relacionado con la electricidad. ¡Cables, Conectores, Transformadores, ETC!"
   ],
   "quest.3EDDF96EA5056D28.title": "&6Lingote de Constantán",
   "quest.30EA16BB8C169F86.quest_desc": [
     "¡Este es una combinación de &6Cobre&r y &7Estaño&r! ",
     "",
-    "¡Se usa un montón en &7&lModern Industrialization&r! Pero en &8&lIE&r... no tanto...",
+    "¡Se usa un montón en &7&lModern Industrialization&r! Pero en &8&lIE&r... no tanto..."
   ],
   "quest.5EE1DF1C8F0C1FF9.title": "&5&lBobina de Rayos",
   "quest.28847A536C38EEA0.quest_desc": [
@@ -627,12 +627,12 @@
     "",
     "Si quieres pasar de &eMV&r a &5AV&r necesitaremos un &5Transformador AV&r. ¡Estos funcionan igual que el otro &cTransformador&r, solo que el &cConector&r más pequeño es &eMV&r y el más grande es &5AV&r! ",
     "",
-    "¡No, no puedes pasar de &6BV&r a &5AV&r sin &eMV&r!",
+    "¡No, no puedes pasar de &6BV&r a &5AV&r sin &eMV&r!"
   ],
   "quest.35E399D88D2EDCB6.quest_desc": [
     "Con esta Mejora todos los que te ataquen 1. quedarán Aturdidos lo que los detendrá por un segundo 2. les dolerá y 3. destruirá cualquier Proyectil. ",
     "",
-    "¡Creo que vale la pena la Mejora!",
+    "¡Creo que vale la pena la Mejora!"
   ],
   "quest.586F6FD38CF85DCA.quest_desc": [
     "¡La &4&lPerforadora Minera&r hace lo que su nombre sugiere, Mina! ",
@@ -645,7 +645,7 @@
     "",
     "También puedes Golpear Monstruos con ella para hacer la misma cantidad de Daño que una Espada de Netherita, esto consume Combustible además de Durabilidad. ",
     "",
-    "La &4&lPerforadora Minera&r puede llevar 1 Cabezal de Perforación y 3 Mejoras.",
+    "La &4&lPerforadora Minera&r puede llevar 1 Cabezal de Perforación y 3 Mejoras."
   ],
   "quest.573C2242EAB85B49.quest_desc": [
     "El &0&lHorno de Coque&r es cómo hacemos nuestro &0Coque de Carbón&r, ¡adivina de qué está hecho! ",
@@ -659,12 +659,12 @@
     "{image:atm:textures/questpics/immersive/immersive_coke2.png width:100 height:100 align:center}",
     "{image:atm:textures/questpics/immersive/immersive_coke3.png width:100 height:100 align:center}",
     "Simplemente haz Clic Derecho en el Bloque Central del Lado Frontal con un &6Martillo de Ingeniero&r para crearlo.",
-    "{image:atm:textures/questpics/immersive/immersive_coke.png width:100 height:100 align:center}",
+    "{image:atm:textures/questpics/immersive/immersive_coke.png width:100 height:100 align:center}"
   ],
   "quest.066B8A75B299AED8.title": "&9&lExprimidor",
   "quest.6BD348735C27BB44.title": "&b&lMáquina Embotelladora",
   "quest.407C2D00F22BD89D.quest_desc": [
-    "¡Esta Mejora da espacio para 6 Balas más! Haciendo un total de 14.",
+    "¡Esta Mejora da espacio para 6 Balas más! Haciendo un total de 14."
   ],
   "quest.5EE1DF1C8F0C1FF9.quest_desc": [
     "Después de construir la &l&5Bobina de Rayos&r podemos hacer que un Rayo golpee las &8Vallas de Acero&r, que luego se convertirán en &cEnergía&r en su propio reservorio de &cEnergía&r. ",
@@ -681,7 +681,7 @@
     "{image:atm:textures/questpics/immersive/immersive_lightning3.png width:100 height:100 align:center}",
     "Luego, ¡Haz Clic Derecho en el &eBloque de Ingeniería Ligera&r en el Lado Frontal con un &6Martillo&r para convertirlo en la &5&lBobina de Rayos&r!",
     "{image:atm:textures/questpics/immersive/immersive_lightning.png width:100 height:100 align:center}",
-    "¡No hice una imagen para este paso, pero necesitarás &8Vallas de Acero&r encima de la &5&lBobina de Rayos&r para que un Rayo la golpee!",
+    "¡No hice una imagen para este paso, pero necesitarás &8Vallas de Acero&r encima de la &5&lBobina de Rayos&r para que un Rayo la golpee!"
   ],
   "quest.0ACC0092A8F722C6.title": "&cBobinas de Cable",
   "quest.47656073894224AF.quest_desc": [
@@ -699,7 +699,7 @@
     "",
     "Las Mejoras del &5&lRailgun&r son: Mira de Precisión y Disipadores de Calor. ",
     "",
-    "¡Puede llevar 2 Mejoras, bueno, eso tiene sentido, no puede usar más que eso!",
+    "¡Puede llevar 2 Mejoras, bueno, eso tiene sentido, no puede usar más que eso!"
   ],
   "quest.4D193D60A3CAF435.quest_desc": [
     "¡Este es el Generador que probablemente más usarás, el &2&lGenerador Diésel&r! ",
@@ -715,7 +715,7 @@
     "Para terminar necesitaremos 3 &8Bloques Radiador&r más encima de los otros, y al lado haremos una cruz de &7Bloques de Ingeniería Pesada&r.",
     "{image:atm:textures/questpics/immersive/immersive_diesel3.png width:100 height:100 align:center}",
     "¡El último paso es Hacer Clic Derecho en el &6Bloque Generador&r central y superior con nuestro &6Martillo de Ingeniero&r!",
-    "{image:atm:textures/questpics/immersive/immersive_diesel.png width:100 height:100 align:center}",
+    "{image:atm:textures/questpics/immersive/immersive_diesel.png width:100 height:100 align:center}"
   ],
   "quest.767E4FC03B6F6534.title": "&7Lingote de Invar",
   "quest.1BF02D43986ABB03.quest_desc": [
@@ -729,7 +729,7 @@
     "",
     "Las &eCintas de Caída&r dejarán caer los &eObjetos&r ya sea en un Inventario debajo de ella, o si hay espacio abierto simplemente soltará los &eObjetos&r. Estas pueden configurarse con &4Redstone&r para no soltar &eObjetos&r. ",
     "",
-    "La última es la &eCinta Extractora&r, esta tomará automáticamente &eObjetos&r de los Inventarios y los desplegará en su &eCinta&r. ¡Estas también pueden usarse con algunas Máquinas!",
+    "La última es la &eCinta Extractora&r, esta tomará automáticamente &eObjetos&r de los Inventarios y los desplegará en su &eCinta&r. ¡Estas también pueden usarse con algunas Máquinas!"
   ],
   "task.02B26D0D73E5E361.title": "Cintas Transportadoras",
   "task.440F173D6B5EE74E.title": "Relés",
@@ -738,7 +738,7 @@
   "quest.1A3F053E0F693002.quest_desc": [
     "El Sistema de Lubricación Avanzado actuará como Irrompibilidad para nuestras &8Cabezas de Taladro&r y &8Hojas de Sierra Circular&r. ",
     "",
-    "Perderán menos Durabilidad con el uso.",
+    "Perderán menos Durabilidad con el uso."
   ],
   "quest.5DE3F2A96715BA2E.title": "&l&eSilo",
   "quest.4D193D60A3CAF435.title": "&2&lGenerador Diésel",
@@ -750,14 +750,14 @@
   "quest.662DD269B027B6C8.quest_desc": [
     "No puedes cargar inalámbricamente tu &c&lMochila Acumuladora&r... ¡pero puedes cargarla &cconectada&r! ",
     "",
-    "Simplemente conecta tu Antena de Carga a tu &c&lMochila Acumuladora&r y acércate a cualquier &cCable&r que transporte &cEnergía&r y parte de ella irá a tu &c&lMochila&r.",
+    "Simplemente conecta tu Antena de Carga a tu &c&lMochila Acumuladora&r y acércate a cualquier &cCable&r que transporte &cEnergía&r y parte de ella irá a tu &c&lMochila&r."
   ],
   "quest.135A16EDEEE27FA9.quest_desc": [
     "Todo lo relacionado con &cCables&r y &cenergía&r en &8&lIE&r puede tener Tiers. &6Bajo Voltaje&r (&6BV&r), &eMedio Voltaje&r (&eMV&r), y &5Alto Voltaje&r (&5AV&r). ",
     "",
     "Cuanto mayor sea el Voltaje, más &cEnergía&r se puede mover y usar. Algunas Máquinas necesitarán mayor Voltaje para ser usadas. ",
     "",
-    "¡Para transferir diferentes Voltajes necesitarás &cTransformadores&r, revisa su Misión!",
+    "¡Para transferir diferentes Voltajes necesitarás &cTransformadores&r, revisa su Misión!"
   ],
   "quest.0A7B0D0B81E138DE.quest_desc": [
     "La &e&lCaja de Herramientas del Ingeniero&r funciona como un Shulker segregado. ",
@@ -766,12 +766,12 @@
     "",
     "Sin embargo, algunos Objetos no pueden guardarse dentro, como &bCubos llenos de Fluidos&r o Mochilas Acumuladoras. ",
     "",
-    "Puedes Hacer Shift Click Derecho para colocar la &e&lCaja de Herramientas&r para que actúe como un Cofre, luego puedes hacer lo mismo para recogerla.",
+    "Puedes Hacer Shift Click Derecho para colocar la &e&lCaja de Herramientas&r para que actúe como un Cofre, luego puedes hacer lo mismo para recogerla."
   ],
   "task.5580FF146C9E7EA0.title": "Barriles",
   "quest.63F5314A1072FA05.title": "&e&lAserradero",
   "quest.33732EE8110A0911.quest_desc": [
-    "El Desarrollador de &8&lIE&r olvidó que el &4&lTaladro Minero&r también puede usarse para Minar así que de último minuto puso Fortuna III. Siendo ese el Ácido Ablandador de Rocas.",
+    "El Desarrollador de &8&lIE&r olvidó que el &4&lTaladro Minero&r también puede usarse para Minar así que de último minuto puso Fortuna III. Siendo ese el Ácido Ablandador de Rocas."
   ],
   "quest.30EA16BB8C169F86.title": "&6Lingote de Bronce",
   "quest.4BA2F4AC2A08C294.quest_desc": [
@@ -798,28 +798,28 @@
     "¡La cereza final del pastel, &8Bloque de Acero&r!",
     "{image:atm:textures/questpics/immersive/immersive_excavator7.png width:150 height:100 align:center}",
     "¡Luego, simplemente Hacemos Clic Derecho en el &7Bloque de Ingeniería Pesada&r en la parte trasera con nuestro &6Martillo&r y se convertirá en la poderosa &c&lExcavadora&r!",
-    "{image:atm:textures/questpics/immersive/immersive_excavator.png width:125 height:100 align:center}",
+    "{image:atm:textures/questpics/immersive/immersive_excavator.png width:125 height:100 align:center}"
   ],
   "quest.4D8190E94851C546.quest_desc": [
     "Los &cCables&r con corriente (&cCables&r que transportan &cEnergía&r son &cCables&r con corriente) te harán daño al usar un &6&lGancho Celeste&r en ellos. ",
     "",
-    "¡A menos que Aísles tu Agarre!",
+    "¡A menos que Aísles tu Agarre!"
   ],
   "quest.47E32A084CAA1512.quest_desc": [
     "Se puede Comerciar con un Armero o Craftear. ",
     "",
-    "Las Armas no son muy divertidas sin Balas, ¡así que Crafteemos algunas! Sin embargo, para Craftearlas necesitaremos este &9Plano&r.",
+    "Las Armas no son muy divertidas sin Balas, ¡así que Crafteemos algunas! Sin embargo, para Craftearlas necesitaremos este &9Plano&r."
   ],
   "quest.1A13039D6302ADA5.title": "&6Bloque Generador",
   "quest.5218DAE147AC9F44.quest_desc": [
     "El Carcaj de Cuchillas te permite llevar más &8Cuchillas&r u &8Objetos similares a Cuchillas&r en la &2&lSierra Circular&r.\\n",
     "Para cambiar entre las &8Cuchillas&r (u &8Objetos similares a Cuchillas&r) Mantén Shift y Desplázate.\\n",
-    "¡Esto es útil para reemplazar &8Cuchillas&r rotas o incluso cambiar a &8Discos de Amolar&r!",
+    "¡Esto es útil para reemplazar &8Cuchillas&r rotas o incluso cambiar a &8Discos de Amolar&r!"
   ],
   "quest.3DE14F16F3109229.quest_desc": [
     "Combinando 8 Tablones de cualquier Madera, con un &7Cubo de Aceite de Creosota&r, ¡obtendremos Madera Tratada! ",
     "",
-    "La Madera Tratada se usa en casi cada Objeto que nos da &8&lIE&r, además de la mayoría de las Máquinas simples. ¡Lo más importante son los &6Bancos de Trabajo de Ingeniero&r! Estos nos darán un montón de nuevas Recetas.",
+    "La Madera Tratada se usa en casi cada Objeto que nos da &8&lIE&r, además de la mayoría de las Máquinas simples. ¡Lo más importante son los &6Bancos de Trabajo de Ingeniero&r! Estos nos darán un montón de nuevas Recetas."
   ],
   "quest.607D9B53C632DEDE.title": "&bVálvula de Tubería",
   "task.0D7C60D7BFBD8CF0.title": "TodosLosDerechosReservados",
@@ -828,17 +828,17 @@
   "quest.7B9672C4FCFFB887.quest_desc": [
     "¡Estos &9Planos&r pueden ser Fabricados y vaya que son baratos! ",
     "",
-    "Las Señales de Advertencia son decoraciones muy simples que podemos hacer con &7Placas de Metal&r, Tintes, y este &9Plano&r.",
+    "Las Señales de Advertencia son decoraciones muy simples que podemos hacer con &7Placas de Metal&r, Tintes, y este &9Plano&r."
   ],
   "quest.452EF09F6CB4AD99.quest_desc": [
     "Los &cRelés&r no conectan &cCables&r a Máquinas, ¡sino que conectan &cCables&r a más &cCables&r! ",
     "",
     "Los &cRelés&r funcionan combinando un montón de &cCables&r en un solo punto, por lo que tomarán toda la &9Energía de Entrada&r y la enviarán a &cConectores&r a todas las &6Salidas&r conectadas. ",
     "",
-    "¡Esto es útil cuando tienes un Generador de Energía que quieres que cargue múltiples Máquinas!",
+    "¡Esto es útil cuando tienes un Generador de Energía que quieres que cargue múltiples Máquinas!"
   ],
   "quest.13AF35A3108B02AF.quest_desc": [
-    "¡Hay que ir rápido!",
+    "¡Hay que ir rápido!"
   ],
   "task.0837FA64B9C50048.title": "Munición para Sierra Circular",
   "quest.3DE14F16F3109229.title": "Madera Tratada",
@@ -847,7 +847,7 @@
   "quest.7744BEC5CD328262.quest_desc": [
     "Para minar Bloques &bbajo el agua&r necesitarás esta Mejora. ",
     "",
-    "¡También te da Afinidad Acuática! (Eso significa que estar en &bAgua&r no ralentiza tu Minería.)",
+    "¡También te da Afinidad Acuática! (Eso significa que estar en &bAgua&r no ralentiza tu Minería.)"
   ],
   "quest.6140EAA6E042EF7C.title": "&6&lGancho Celestial del Ingeniero",
   "quest.35E399D88D2EDCB6.quest_subtitle": "¿Choque?",
@@ -855,12 +855,12 @@
   "quest.67940C0774E73217.quest_desc": [
     "¡El &eEnrutador de Objetos&r &9Ingresará &eObjetos&r y los &6Expulsará&r a ciertas ubicaciones según el Filtrado establecido en su IU! ",
     "",
-    "Estos se pueden configurar para &eCintas Transportadoras&r, Cajas u otros Inventarios.",
+    "Estos se pueden configurar para &eCintas Transportadoras&r, Cajas u otros Inventarios."
   ],
   "quest.1FA44E8FEE004AB4.quest_desc": [
     "La Cuerda de Cáñamo y los &8Cables de Acero&r se colocan como &cCables&r normales en &cConectores &fy &cRelés&r pero no transferirán &cEnergía&r. ",
     "",
-    "¡En cambio son para Decoración o para usar el &6&lGancho del Ingeniero&r!",
+    "¡En cambio son para Decoración o para usar el &6&lGancho del Ingeniero&r!"
   ],
   "quest.6140EAA6E042EF7C.quest_desc": [
     "El &6&lGancho Celestial&r funciona tanto como Herramienta como Arma. ",
@@ -871,7 +871,7 @@
     "",
     "¡Si quieres usarlo en &cCables&r activos, necesitarás algunas Mejoras! Mejoras como: Motor de Alto Torque, Agarre Aislado y Ganchos de Alto Impacto. ",
     "",
-    "Puede llevar 2 Mejoras.",
+    "Puede llevar 2 Mejoras."
   ],
   "quest.586F6FD38CF85DCA.quest_subtitle": "¿Serías tan amable?",
   "quest.7A41038180C06B00.quest_desc": [
@@ -879,13 +879,13 @@
     "",
     "¡Si un &cConector &9Entra &fo &6Sale&r está determinado por la configuración de a qué está conectado! ",
     "",
-    "También tienen su propio almacenamiento interno de &cEnergía&r, el Nivel de Voltaje determina cuánto.",
+    "También tienen su propio almacenamiento interno de &cEnergía&r, el Nivel de Voltaje determina cuánto."
   ],
   "quest.7A1E3E7E2DF17AD2.title": "Munición para &2&lSierra Circular&r",
   "quest.4E8860056D068610.quest_desc": [
     "Estos no se pueden Fabricar, en su lugar son los últimos Intercambios de un Aldeano Maquinista.\\n",
     "Los &0Electrodos de Grafito&r se usan como Combustible para el &8&lHorno de Arco&r (también para Luces Fluorescentes).\\n",
-    "Para obtenerlos necesitaremos este &9Plano&r especial.",
+    "Para obtenerlos necesitaremos este &9Plano&r especial."
   ],
   "quest.4AAB3899F530CC19.quest_subtitle": "¿Sin Escaleras?",
   "quest.29C9F8719DA63D8D.title": "&2&lSierra Circular",
@@ -897,7 +897,7 @@
     "",
     "Usando un &6Martillo de Ingeniero&r podemos establecer Lados de la &bBomba de Fluido&r como &9Entradas&r y &6Salidas&r. ",
     "",
-    "Luego, podemos Energizarla con &4Redstone&r o &cEnergía&r, ¡con &cEnergía&r moviendo &bFluidos&r mucho más rápido que &4Redstone&r!",
+    "Luego, podemos Energizarla con &4Redstone&r o &cEnergía&r, ¡con &cEnergía&r moviendo &bFluidos&r mucho más rápido que &4Redstone&r!"
   ],
   "quest.341BB1353A1E45EA.quest_desc": [
     "¡Las Torretas de Pistola actuarán como un &d&lRevólver&r con cerebro de Computadora! ",
@@ -908,7 +908,7 @@
     "",
     "Antes de que empiece a disparar, necesitaremos establecer su objetivo. Primero, no atacará a la persona que la colocó. También tenemos una Barra de Tipo donde podemos añadir cualquier nombre de Jugador o Mob para Añadir. ¡Esto hará que los perdone! ",
     "",
-    "Está automáticamente configurada en Lista Negra, si está en Lista Negra significa que Disparará a lo que esté listado. Luego tenemos Animales que significa Mobs Pasivos. Jugadores significa solo Jugadores. Neutral representa cualquier Mob Neutral y Aldeanos. ¡No te preocupes, siempre apuntará a Mobs Hostiles!",
+    "Está automáticamente configurada en Lista Negra, si está en Lista Negra significa que Disparará a lo que esté listado. Luego tenemos Animales que significa Mobs Pasivos. Jugadores significa solo Jugadores. Neutral representa cualquier Mob Neutral y Aldeanos. ¡No te preocupes, siempre apuntará a Mobs Hostiles!"
   ],
   "quest.5DE3F2A96715BA2E.quest_desc": [
     "El &e&lSilo&r es un Multibloque hecho para almacenar toneladas de solo un tipo de &eObjeto&r, como un Cajón. ",
@@ -928,20 +928,20 @@
     "Luego, la capa final que es un cuadrado entero de &7Chapa de Hierro&r, incluyendo el llenado del Bloque central.",
     "{image:atm:textures/questpics/immersive/immersive_silo7.png width:100 height:100 align:center}",
     "¡Después de eso, Haz Clic Derecho en la &7Chapa de Hierro&r Central en la segunda capa con nuestro &6Martillo&r para crear nuestro &e&lSilo&r!",
-    "{image:atm:textures/questpics/immersive/immersive_silo.png width:100 height:125 align:center}",
+    "{image:atm:textures/questpics/immersive/immersive_silo.png width:100 height:125 align:center}"
   ],
   "quest.5E228ACA1B13AD04.quest_desc": [
-    "¡Ahora dispara y golpea!",
+    "¡Ahora dispara y golpea!"
   ],
   "quest.38C98FCB6A2D4226.quest_desc": [
     "La Bobina Tesla Miniatura actuará como el Encantamiento Espinas. ",
     "",
-    "¡Cualquiera que te golpee, mientras llevas puesta la &c&lMochila&r, será Electrocutado. ¡Infligiendo Daño y dando un Efecto!",
+    "¡Cualquiera que te golpee, mientras llevas puesta la &c&lMochila&r, será Electrocutado. ¡Infligiendo Daño y dando un Efecto!"
   ],
   "quest.442B1A1900BADAFC.quest_desc": [
     "¡Algunas Máquinas en &8&lIE&r no son Multibloques, sino que son de un solo bloque! ",
     "",
-    "¡No pienses que, solo porque están hechas con 1 Bloque, no son importantes!",
+    "¡No pienses que, solo porque están hechas con 1 Bloque, no son importantes!"
   ],
   "quest.50F1C4521D282C60.title": "Baluarte",
   "quest.28E99A6E17E86709.title": "Moviendo &bFluidos",
@@ -951,7 +951,7 @@
     "",
     "Ahora puedes llevar 3 &bFluidos&r diferentes en tu &b&lLanzador Químico&r. Mantén presionado Shift y Desplázate para cambiar entre ellos. ",
     "",
-    "Sin embargo, esto no se puede usar con el Tanque Grande...",
+    "Sin embargo, esto no se puede usar con el Tanque Grande..."
   ],
   "quest.36EB83BB41A9E621.title": "&b&lTanque",
   "quest.063241B72BB3403E.title": "&8&lEscudo Pesado Chapado",
@@ -962,14 +962,14 @@
     "",
     "¡Esto puede usarse para ponerlos en &eCintas&r o tolvas! ",
     "",
-    "Sin embargo, requerirá &cEnergía&r para ser usado.",
+    "Sin embargo, requerirá &cEnergía&r para ser usado."
   ],
   "quest.1A6A383B4EF26B20.quest_desc": [
     "El &4&lTaladro Minero&r no tiene muchas opciones, tenemos una &7Cabeza de Taladro de Hierro&r o una &8Cabeza de Taladro de Acero&r. ",
     "",
     "Las &7Cabezas de Taladro de Hierro&r Minan en un Área de 2x2 al Tier de un &7Pico de Hierro&r. También hace 6 de Daño y tiene menos Durabilidad que las... ",
     "",
-    "Las &8Cabezas de Taladro de Acero&r Minan en un Área de 3x3 al mismo Tier que un &bPico de Diamante&r. ¡Estas hacen 7 de Daño y tienen más Durabilidad!",
+    "Las &8Cabezas de Taladro de Acero&r Minan en un Área de 3x3 al mismo Tier que un &bPico de Diamante&r. ¡Estas hacen 7 de Daño y tienen más Durabilidad!"
   ],
   "quest.4F56BFE6E4716F6D.quest_desc": [
     "El &8&lHorno de Arco&r es una Máquina masiva y útil.\\n¡Hace que la mayoría de las otras Máquinas sean inútiles! ",
@@ -990,7 +990,7 @@
     "La 5ª y última capa son solo 2 &8Andamios de Acero&r más encima de los otros.\\nLuego, &eBloques de Ingeniería Ligera&r sobre el anterior y en línea frente a él.",
     "{image:atm:textures/questpics/immersive/immersive_arc5.png width:100 height:100 align:center}",
     "¡Finalmente Haz Clic Derecho en el Caldero con el &6Martillo&r para terminarlo!",
-    "{image:atm:textures/questpics/immersive/immersive_arc.png width:100 height:100 align:center}",
+    "{image:atm:textures/questpics/immersive/immersive_arc.png width:100 height:100 align:center}"
   ],
   "quest.3ED40CC40458087E.quest_desc": [
     "La &c&lMochila Acumuladora&r no hace mucho por sí sola, ¡necesitaremos darle un &cAcumulador&r para sacarle algo de trabajo! ¡Cualquier &cAcumulador&r no es exigente! ",
@@ -999,13 +999,13 @@
     "",
     "Puedes llevarla en tu Ranura Trasera en Curios, tu Ranura de Peto, o combinarla con un Peto en una Mesa de Fabricación. ",
     "",
-    "La Mochila puede contener 1 &cAcumulador&r y 3 Mejoras.",
+    "La Mochila puede contener 1 &cAcumulador&r y 3 Mejoras."
   ],
   "quest.7B9672C4FCFFB887.title": "&9Planos de Señales de Advertencia ",
   "quest.320EE52EB022FAD3.quest_desc": [
     "¿&bAgua&r? ",
     "",
-    "¡Con el &3Amuleto de Hundimiento&r te mueves a través del &9Agua&r como si fuera Aire! Aunque todavía no puedes respirar bajo el agua...",
+    "¡Con el &3Amuleto de Hundimiento&r te mueves a través del &9Agua&r como si fuera Aire! Aunque todavía no puedes respirar bajo el agua..."
   ],
   "quest.67940C0774E73217.title": "&eEnrutador de Objetos",
   "quest.34D09336FA3E272A.quest_desc": [
@@ -1013,7 +1013,7 @@
     "",
     "Al igual que la Torreta de Pistola, la Torreta Lanzallamas necesita &cEnergía&r desde sus puertos. Pero también necesitará &bFluidos&r Transportados para contener y disparar. &9Introduce &bFluidos&r con Tuberías ya que no puedes usar &bCubos&r para llenarla, solo &bTuberías&r. ",
     "",
-    "La Torreta Lanzallamas tiene un almacenamiento de 4,000mB o 4 &bCubos&r. También puedes presionar un Botón para Encender &bFluidos&r que se lanzan. ¡Esto prenderá fuego a los &bFluidos&r Inflamables!",
+    "La Torreta Lanzallamas tiene un almacenamiento de 4,000mB o 4 &bCubos&r. También puedes presionar un Botón para Encender &bFluidos&r que se lanzan. ¡Esto prenderá fuego a los &bFluidos&r Inflamables!"
   ],
   "quest.41B99DBD03EB74FF.quest_desc": [
     "¡Confía en mí, el Multibloque no miente cuando dice que está mejorado! ",
@@ -1031,24 +1031,24 @@
     "Luego, coloca una Tolva en la Parte Superior del Bloque Central.",
     "{image:atm:textures/questpics/immersive/immersive_blast4.png width:100 height:125 align:center}",
     "Ahora Haz Clic Derecho en el Bloque Central de la segunda capa con el &6Martillo de Ingeniero&r.",
-    "{image:atm:textures/questpics/immersive/immersive_blast.png width:100 height:150 align:center}",
+    "{image:atm:textures/questpics/immersive/immersive_blast.png width:100 height:150 align:center}"
   ],
   "quest.4295C863C9A81F28.quest_desc": [
     "¡La Bobina de Tesla es una defensa doméstica muy divertida y hambrienta de &cEnergía&r! ",
     "",
     "Primero, aliméntala con &cEnergía&r desde cualquiera de sus Puertos. Luego, ¡dale una &4Señal de Redstone&r para encenderla, o usa un &6Destornillador de Ingeniero&r para que esté siempre encendida! ",
     "",
-    "Una vez encendida, estará usando &cEnergía&r activamente y cuando un Mob se acerque, ¡lo Aturdirá y lo herirá! Sin embargo, herir Mobs hace que consuma más &cEnergía&r. Puedes Hacer Clic Derecho Agachado con un &6Destornillador de Ingeniero&r para ponerla en modo de bajo consumo. ¡Consumirá menos &cEnergía&r pero también tendrá menos Alcance y causará menos Daño!",
+    "Una vez encendida, estará usando &cEnergía&r activamente y cuando un Mob se acerque, ¡lo Aturdirá y lo herirá! Sin embargo, herir Mobs hace que consuma más &cEnergía&r. Puedes Hacer Clic Derecho Agachado con un &6Destornillador de Ingeniero&r para ponerla en modo de bajo consumo. ¡Consumirá menos &cEnergía&r pero también tendrá menos Alcance y causará menos Daño!"
   ],
   "quest.340F93695FFF8D76.quest_desc": [
     "Con esto el &b&lLanzador Químico&r será más un Tirador Químico. ",
     "",
-    "El rango aumentará pero el ancho del rocío disminuirá. ¡Así que es más preciso!",
+    "El rango aumentará pero el ancho del rocío disminuirá. ¡Así que es más preciso!"
   ],
   "quest.4AAB3899F530CC19.quest_desc": [
     "¡Las Rampas pueden tomar &eObjetos&r (y algunas Entidades) y dejarlos caer sin preocuparse de que desaparezcan! ",
     "",
-    "También dejan caer &eObjetos&r bastante rápido. ¡Puedes usar el &6Martillo de Ingeniero&r para hacer que una Rampa se curve y lance los &eObjetos&r sobre una &eCinta Transportadora&r!",
+    "También dejan caer &eObjetos&r bastante rápido. ¡Puedes usar el &6Martillo de Ingeniero&r para hacer que una Rampa se curve y lance los &eObjetos&r sobre una &eCinta Transportadora&r!"
   ],
   "quest.04DD3F761C210822.quest_desc": [
     "El &c&lAlto Horno Primitivo&r es nuestra forma muy simple (y primitiva) de producir &8Acero&r. ",
@@ -1064,7 +1064,7 @@
     "{image:atm:textures/questpics/immersive/immersive_crude2.png width:100 height:100 align:center}",
     "{image:atm:textures/questpics/immersive/immersive_crude3.png width:100 height:100 align:center}",
     "¡Otra vez donde hacemos Click Derecho en el Bloque Frontal del Medio con nuestro confiable &6Martillo&r!",
-    "{image:atm:textures/questpics/immersive/immersive_crude.png width:100 height:100 align:center}",
+    "{image:atm:textures/questpics/immersive/immersive_crude.png width:100 height:100 align:center}"
   ],
   "quest.6BD348735C27BB44.quest_desc": [
     "La &b&lMáquina Embotelladora&r llenará cualquier &eObjeto&r que pase por la &eCinta Transportadora&r. ",
@@ -1080,26 +1080,26 @@
     "Ahora solo añadimos una &eCinta Transportadora&r por la parte delantera. ¡Luego, añade una segunda &7Chapa de Hierro&r en la otra, una &bBomba de Fluidos&r junto a ella y un &eBloque de Ingeniería Ligera&r en el anterior!",
     "{image:atm:textures/questpics/immersive/immersive_bottler2.png width:100 height:100 align:center}",
     "¡Simplemente &6Golpea&r la &eCinta Transportadora&r central y BOOM, listo!",
-    "{image:atm:textures/questpics/immersive/immersive_bottler.png width:100 height:100 align:center}",
+    "{image:atm:textures/questpics/immersive/immersive_bottler.png width:100 height:100 align:center}"
   ],
   "quest.481735FE3164C8D5.quest_desc": [
     "&bHielo Azul&r- 200 K ",
     "&bHielo Compacto&r- 240 K ",
     "&bHielo&r- 260 K ",
     "Nieve- 273 K ",
-    "&9Agua&r- 300",
+    "&9Agua&r- 300"
   ],
   "quest.1F7DA060792D716A.title": "&l&dMezclador",
   "quest.6D42D0102D1CBC19.quest_desc": [
     "Los Taladros Adicionales son Agudeza... ¡solo para la &4&lPerforadora&r! ",
     "",
-    "Ah, sí, y puedes tener 3 a la vez, para potencia acumulada.",
+    "Ah, sí, y puedes tener 3 a la vez, para potencia acumulada."
   ],
   "quest.481735FE3164C8D5.title": "&bObjetos Fríos",
   "quest.252A24CED69C1882.title": "Energía a partir de la Temperatura",
   "quest.4E297778DCEEC963.quest_desc": [
     "Los Disipadores de Calor Avanzados son nuestras únicas Mejoras exclusivas del &5&lCañón de Riel&r.\\n",
-    "¡Harán que el &5&lCañón de Riel&r se cargue mucho más rápido!",
+    "¡Harán que el &5&lCañón de Riel&r se cargue mucho más rápido!"
   ],
   "quest.28847A536C38EEA0.quest_subtitle": "Dirigido por Michael Bay",
   "quest.5585130028BB8298.quest_desc": [
@@ -1109,14 +1109,14 @@
     "",
     "Puedes aplicarle 2 Mejoras. Las Mejoras son: Bayoneta, Cargador Rápido, Cargador Extendido, Tubos de Electrones Amplificadores y Mira de Precisión. ",
     "",
-    "El &d&lRevólver&r solo puede tener 2 Mejoras pero el Cargador Rápido es técnicamente diferente.",
+    "El &d&lRevólver&r solo puede tener 2 Mejoras pero el Cargador Rápido es técnicamente diferente."
   ],
   "quest.607D9B53C632DEDE.quest_desc": [
     "¡Las &bVálvulas de Tubería&r ayudan a clasificar y detener el flujo de &bFluidos&r! ",
     "",
     "Cuando se usan con &bTuberías de Fluido&r, harán que el &bFluido&r solo vaya en la dirección de las flechas en la &bVálvula de Tubería&r. ",
     "",
-    "¡También puedes enviarle una &4Señal de Redstone&r para que detenga completamente el flujo de &bFluidos&r!",
+    "¡También puedes enviarle una &4Señal de Redstone&r para que detenga completamente el flujo de &bFluidos&r!"
   ],
   "quest.679E80EBB9A2AE7E.title": "&bEnrutador de Fluidos",
   "quest.4C4C9ADAC6107F89.quest_desc": [
@@ -1126,7 +1126,7 @@
     "",
     "4 &7Chapas de Hierro&r, ¡que son solo 4 &7Placas de Hierro&r combinadas entre sí! ",
     "",
-    "También necesitarás 4 &7Componentes Mecánicos de Hierro&r, que son 4 &7Placas de Hierro&r y un &6Lingote de Cobre&r en una Mesa de Crafteo, o 2 &7Placas de Hierro&r y un &6Lingote de Cobre&r en el &6Banco de Trabajo de Ingeniero&r.",
+    "También necesitarás 4 &7Componentes Mecánicos de Hierro&r, que son 4 &7Placas de Hierro&r y un &6Lingote de Cobre&r en una Mesa de Crafteo, o 2 &7Placas de Hierro&r y un &6Lingote de Cobre&r en el &6Banco de Trabajo de Ingeniero&r."
   ],
   "task.173B725A839DEEAA.title": "Proyectiles Comunes",
   "quest.3A4A8EAA3022C7BA.quest_desc": [
@@ -1136,14 +1136,14 @@
     "",
     "Para usarlas necesitarás &9Agua&r fluyendo sobre la Rueda Hidráulica. Cuanta más &9Agua&r alrededor, más rápido irá. ¡Solo asegúrate de que el &9Agua&r no esté fluyendo en 2 direcciones diferentes! ",
     "",
-    "Al ser más compactas significa que podemos colocar 3 Ruedas Hidráulicas en 1 Dinamo Cinética para obtener aún más Energía.",
+    "Al ser más compactas significa que podemos colocar 3 Ruedas Hidráulicas en 1 Dinamo Cinética para obtener aún más Energía."
   ],
   "quest.288406DE6DA31BA6.quest_desc": [
     "Muchas cosas necesitan &cEnergía&r, especialmente en &8&lIE&r. ¡Para empezar necesitaremos unas &6Cortadoras de Alambre de Ingeniero&r! ",
     "",
     "Puedes usarlas para cortar Placas en &cCables&r que luego pueden ponerse en &cBobinas&r, listas para usar. ",
     "",
-    "También se usan para quitar &cCables&r de los &cConectores&r.",
+    "También se usan para quitar &cCables&r de los &cConectores&r."
   ],
   "quest.56CE6CF9C99FB522.title": "&8Bloque Radiador",
   "quest.5A2A718C569F3C19.quest_desc": [
@@ -1151,14 +1151,14 @@
     "",
     "Prácticamente es solo &0Carbón&r pero tiene más usos en &8&lIE&r. ",
     "",
-    "Puedes combinarlo con Hierro para obtener &7Acero&r, Triturarlo para obtener &0Polvo de Coque&r que será necesario para &0Grafito&r, o usarlo como Combustible para un Alto Horno.",
+    "Puedes combinarlo con Hierro para obtener &7Acero&r, Triturarlo para obtener &0Polvo de Coque&r que será necesario para &0Grafito&r, o usarlo como Combustible para un Alto Horno."
   ],
   "quest.458265FCD6B3068E.quest_desc": [
     "¡Todo el mundo amaba las Estaciones de Crafteo de &lTinker's Construct&r y aparentemente también los Desarrolladores de &8&lIE&r! ",
     "",
     "La &6Mesa de Crafteo de Ingeniero&r actuará como una Mesa de Crafteo normal, con 18 Ranuras de Almacenamiento adicionales, ¡además mantiene tus &eObjetos&r en la Rejilla cuando dejas de verla! ",
     "",
-    "¡Qué más podrías querer!",
+    "¡Qué más podrías querer!"
   ],
   "quest.3EE95747CA6DFB1A.quest_desc": [
     "¡La &7&lPrensa Metálica&r es nuestra Mejor Amiga para todas las Recetas de Fabricación con &7Metal&r! ",
@@ -1175,7 +1175,7 @@
     "{image:atm:textures/questpics/immersive/immersive_press2.png width:125 height:100 align:center}",
     "¡Luego, colocamos un único &7Bloque de Ingeniería Pesada&r encima de nuestro Pistón!",
     "{image:atm:textures/questpics/immersive/immersive_press3.png width:100 height:100 align:center}",
-    "¡Por último, Hacemos Click Derecho en el Pistón con el Martillo de Ingeniero!",
+    "¡Por último, Hacemos Click Derecho en el Pistón con el Martillo de Ingeniero!"
   ],
   "quest.36EB83BB41A9E621.quest_desc": [
     "¡El &b&lTanque&r es como el &l&eSilo&r pero para &bFluidos&r! ",
@@ -1193,7 +1193,7 @@
     "¡Luego, cúbrelo con un cuadrado relleno de &7Chapa de Hierro&r!",
     "{image:atm:textures/questpics/immersive/immersive_tank5.png width:100 height:100 align:center}",
     "Haz Click Derecho en el mismo Bloque que en el &e&lSilo&r para crear nuestro &b&lTanque&r.",
-    "{image:atm:textures/questpics/immersive/immersive_tank.png width:100 height:120 align:center}",
+    "{image:atm:textures/questpics/immersive/immersive_tank.png width:100 height:120 align:center}"
   ],
   "quest.39DAC0592300992A.title": "&9Planos de Moldes de Prensa Metálica ",
   "quest.2E9D1131DC21CC5B.quest_desc": [
@@ -1203,11 +1203,11 @@
     "",
     "El Mod empieza con el &6Martillo de Ingeniero&r. ¡Estos pueden usarse para hacer Placas, Polvo, o simplemente construir nuestros Multibloques! ",
     "",
-    "Por cierto, ¿te dije que haremos muchos de esos en este Mod? ¡Espero que te gusten!",
+    "Por cierto, ¿te dije que haremos muchos de esos en este Mod? ¡Espero que te gusten!"
   ],
   "quest.2F19529214CA9559.quest_subtitle": "¿Blitz?",
   "quest.38F01BAEC74D5D68.quest_desc": [
-    "Es lo mismo que el otro Precalentador solo quería que fuera simétrico :D.",
+    "Es lo mismo que el otro Precalentador solo quería que fuera simétrico :D."
   ],
-  "quest.18A9392BBCF5A871.title": "Logística de &8&lImmersive Engineering&r",
+  "quest.18A9392BBCF5A871.title": "Logística de &8&lImmersive Engineering&r"
 }

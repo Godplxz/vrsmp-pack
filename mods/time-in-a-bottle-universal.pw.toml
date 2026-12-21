@@ -1,0 +1,13 @@
+name = "Time in a bottle 8.0.1"
+filename = "tiab-neoforge-8.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LQdpBqdS/versions/McqSb08P/tiab-neoforge-8.0.1.jar"
+hash-format = "sha512"
+hash = "974613633cdcd07c8ed838337d46cf3e89ba36b4b2a804ea63165ab043990ab6623d7d5becd58c8e1efc5d96f78213790b478886a3f9c27b9cd75c3d054d897b"
+
+[update]
+[update.modrinth]
+mod-id = "LQdpBqdS"
+version = "McqSb08P"

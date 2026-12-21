@@ -1,0 +1,13 @@
+name = "deimos-26.1.2-neoforge-2.9"
+filename = "deimos-26.1.2-neoforge-2.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WQaxNzFg/versions/AM6N55ay/deimos-26.1.2-neoforge-2.9.jar"
+hash-format = "sha512"
+hash = "d4730dde83cda830e2038f75446486d4537c164b5b46f66f5a891ac8ecbca9653a36ceaa757ea31772d12f2e2a9635848c21fb5525d7f9efeb072cab64f6692e"
+
+[update]
+[update.modrinth]
+mod-id = "WQaxNzFg"
+version = "AM6N55ay"

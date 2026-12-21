@@ -205,12 +205,8 @@
     },
     {
       icon: {
-        id: "ftbquests:missing_item",
+        id: "buildinggadgets2:gadget_building",
         count: 1,
-        components: {
-          "ftbquests:missing_item": "buildinggadgets2:gadget_building",
-          "ftbquests:missing_item_count": 1,
-        },
       },
       x: 1.0,
       y: -10.0,
@@ -3220,12 +3216,8 @@
           id: "01D63AEDEE43C288",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "refurbished_furniture:workbench",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "refurbished_furniture:workbench",
-              "ftbquests:missing_item_count": 1,
-            },
           },
         },
       ],
@@ -3310,12 +3302,8 @@
           id: "601B999FF5FEECCD",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "refurbished_furniture:light_lightswitch",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "refurbished_furniture:light_lightswitch",
-              "ftbquests:missing_item_count": 1,
-            },
           },
         },
         {
@@ -3392,24 +3380,16 @@
           id: "4C36F83F0C230AA9",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "refurbished_furniture:spatula",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "refurbished_furniture:spatula",
-              "ftbquests:missing_item_count": 1,
-            },
           },
         },
         {
           id: "568E0798E792226B",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "refurbished_furniture:door_mat",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "refurbished_furniture:door_mat",
-              "ftbquests:missing_item_count": 1,
-            },
           },
         },
       ],
@@ -3441,12 +3421,8 @@
           id: "1CB46265B36DADBD",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "refurbished_furniture:wrench",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "refurbished_furniture:wrench",
-              "ftbquests:missing_item_count": 1,
-            },
           },
         },
         {
@@ -3804,12 +3780,8 @@
     },
     {
       icon: {
-        id: "ftbquests:missing_item",
+        id: "constructionstick:copper_stick",
         count: 1,
-        components: {
-          "ftbquests:missing_item": "constructionstick:copper_stick",
-          "ftbquests:missing_item_count": 1,
-        },
       },
       x: 0.0,
       y: -10.0,
@@ -3837,12 +3809,8 @@
           id: "4F473795A580D7DC",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "constructionstick:template_angel",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "constructionstick:template_angel",
-              "ftbquests:missing_item_count": 1,
-            },
           },
         },
       ],
@@ -3895,12 +3863,8 @@
           id: "728D00827FC3DCC1",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "camol:camo_item",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "camol:camo_item",
-              "ftbquests:missing_item_count": 1,
-            },
           },
         },
       ],
@@ -3909,12 +3873,8 @@
           id: "632879890910B67D",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "camol:camo_item",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "camol:camo_item",
-              "ftbquests:missing_item_count": 1,
-            },
           },
           count: 8,
         },

@@ -7,7 +7,6 @@
     count: 1,
   },
   filename: "chapter_2_the_star",
-  always_invisible: true,
   default_quest_shape: "square",
   default_hide_dependency_lines: false,
   quests: [
@@ -16,22 +15,16 @@
       y: 0.0,
       shape: "pentagon",
       dependencies: [
-        "70CCE558E03227AB",
-        "1CE7B24E7E62C25B",
-        "6CAD67D21E1EA861",
         "17542D7633FBF098",
         "217DF3B66A07A8DE",
-        "39B4F361EF611927",
-        "36DF0D83EBC2B6A9",
-        "2188C52C1F384DE4",
-        "4E82E843737045D9",
         "0C7D96DB3573EF9C",
-        "54B1A876E9F6707A",
-        "23AE395433AED3C0",
-        "62DDE5B1287BEB36",
-        "0764139EF1D88274",
+        "66BAC2B478F9B119",
+        "7A066DD274F970C2",
+        "235273F7C9A9B0D0",
+        "38BFF6F845EA479E",
+        "149C260C10B34BB0",
       ],
-      size: 5.0,
+      size: 2.35,
       icon_scale: 1.25,
       id: "05850541675B2493",
       tasks: [
@@ -73,33 +66,24 @@
           id: "7E0D433C391EF1FC",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "allthemodium:unobtainium_allthemodium_block",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "allthemodium:unobtainium_allthemodium_alloy_block",
-            },
           },
         },
         {
           id: "385B8A9A24B1733A",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "allthemodium:unobtainium_vibranium_block",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "allthemodium:unobtainium_vibranium_alloy_block",
-            },
           },
         },
         {
           id: "26588E663C0B9075",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "allthemodium:vibranium_allthemodium_block",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "allthemodium:vibranium_allthemodium_alloy_block",
-            },
           },
         },
         {
@@ -110,8 +94,8 @@
       ],
     },
     {
-      x: 3.5,
-      y: 3.0,
+      x: -3.375,
+      y: 2.9375,
       shape: "octagon",
       dependencies: [
         "779CA0C49F93C4F9",
@@ -123,9 +107,8 @@
         "0F1CA44520BDEFEA",
         "6FC55CF56BE22866",
         "0AE28C998A3BF136",
-        "0764139EF1D88274",
       ],
-      size: 2.5,
+      size: 1.3,
       id: "217DF3B66A07A8DE",
       tasks: [
         {
@@ -170,9 +153,10 @@
       ],
     },
     {
-      x: -1.25,
-      y: -4.0,
+      x: 0.6875,
+      y: -3.625,
       shape: "octagon",
+      hide_dependent_lines: true,
       dependencies: [
         "2A72B262AF4F11C9",
         "3BE5CD0C7CC4BCC6",
@@ -183,9 +167,8 @@
         "14B7EEBE0F6C2776",
         "5A955C0F53AED3ED",
         "2A444F4CCC72545D",
-        "0764139EF1D88274",
       ],
-      size: 2.5,
+      size: 1.3,
       id: "4E82E843737045D9",
       tasks: [
         {
@@ -230,9 +213,10 @@
       ],
     },
     {
-      x: -4.0,
-      y: -2.0,
+      x: -3.75,
+      y: -2.125,
       shape: "octagon",
+      hide_dependent_lines: true,
       dependencies: [
         "5869E198DA416346",
         "39F9C825B03DA317",
@@ -240,9 +224,8 @@
         "0848056FDD3F9BDA",
         "6A12188E50EAEB78",
         "49FDD8666356A3E7",
-        "0764139EF1D88274",
       ],
-      size: 2.5,
+      size: 1.3,
       id: "36DF0D83EBC2B6A9",
       tasks: [
         {
@@ -287,9 +270,10 @@
       ],
     },
     {
-      x: -3.5,
-      y: 3.0,
+      x: -4.0,
+      y: -0.5625,
       shape: "octagon",
+      hide_dependent_lines: true,
       dependencies: [
         "535525EA4DF4AB59",
         "75EE965CBA598FEA",
@@ -297,9 +281,9 @@
         "77F2271C45DB49BA",
         "616F9B78B16B42A5",
         "7B140A034DF1291C",
-        "0764139EF1D88274",
+        "601C719C8FD513F0",
       ],
-      size: 2.5,
+      size: 1.3,
       id: "6CAD67D21E1EA861",
       tasks: [
         {
@@ -344,9 +328,10 @@
       ],
     },
     {
-      x: -4.0,
-      y: 0.5,
+      x: 3.75,
+      y: -2.5625,
       shape: "octagon",
+      hide_dependent_lines: true,
       dependencies: [
         "73BE1EB3E69814E9",
         "2CECCA9D05D3EF12",
@@ -355,9 +340,8 @@
         "55BF254B1831359B",
         "5B2FD54E425D5C9D",
         "4BD203AD481DDE8F",
-        "0764139EF1D88274",
       ],
-      size: 2.5,
+      size: 1.3,
       id: "54B1A876E9F6707A",
       tasks: [
         {
@@ -402,8 +386,8 @@
       ],
     },
     {
-      x: 1.5,
-      y: 4.0,
+      x: 2.0,
+      y: 2.875,
       shape: "octagon",
       dependencies: [
         "08CE14FFED813992",
@@ -413,9 +397,9 @@
         "73E2A53A088AD29A",
         "62B5A84753ADFC35",
         "36CF8D1DD1EF6307",
-        "0764139EF1D88274",
+        "365E48C44F4BA721",
       ],
-      size: 2.5,
+      size: 1.3,
       id: "17542D7633FBF098",
       tasks: [
         {
@@ -432,33 +416,24 @@
           id: "57154693C64ED404",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "minecraft:yellow_concrete",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "chipped:smooth_yellow_concrete",
-            },
           },
         },
         {
           id: "0EA9DD3E195C7188",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "minecraft:cyan_concrete",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "chipped:cyan_concrete_bricks",
-            },
           },
         },
         {
           id: "03CF07B77F451AB1",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "minecraft:purple_concrete",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "chipped:purple_concrete_panel",
-            },
           },
         },
         {
@@ -469,9 +444,10 @@
       ],
     },
     {
-      x: 4.0,
-      y: 0.5,
+      x: -2.375,
+      y: -3.5625,
       shape: "octagon",
+      hide_dependent_lines: true,
       dependencies: [
         "54BAF833344F0AAE",
         "263C9A0FC04472AB",
@@ -482,9 +458,8 @@
         "59EC02C1FBCF14EA",
         "7D972A3C4211EB26",
         "4E8C32CD6057A1AB",
-        "0764139EF1D88274",
       ],
-      size: 2.5,
+      size: 1.3,
       id: "2188C52C1F384DE4",
       tasks: [
         {
@@ -529,9 +504,10 @@
       ],
     },
     {
-      x: 1.25,
-      y: -4.0,
+      x: -0.875,
+      y: -3.75,
       shape: "octagon",
+      hide_dependent_lines: true,
       dependencies: [
         "3C7C9EE57AD00A76",
         "038812A14456236C",
@@ -542,9 +518,8 @@
         "4B12425E74C5E511",
         "00AC7CC291A3E590",
         "486B5A605D79EA10",
-        "0764139EF1D88274",
       ],
-      size: 2.5,
+      size: 1.3,
       id: "1CE7B24E7E62C25B",
       tasks: [
         {
@@ -589,9 +564,10 @@
       ],
     },
     {
-      x: 4.0,
-      y: -2.0,
+      x: 4.0625,
+      y: -0.875,
       shape: "octagon",
+      hide_dependent_lines: true,
       dependencies: [
         "1EB04FE105ACA4BE",
         "23254CE8487D2E68",
@@ -602,9 +578,8 @@
         "3F8AEBB994716318",
         "5791F3000D18E2C9",
         "71581992E8E4C43E",
-        "0764139EF1D88274",
       ],
-      size: 2.5,
+      size: 1.3,
       id: "39B4F361EF611927",
       tasks: [
         {
@@ -649,16 +624,15 @@
       ],
     },
     {
-      x: -1.5,
-      y: 4.0,
+      x: -2.5625,
+      y: 4.5,
       shape: "octagon",
       dependencies: [
         "6E3AD764A67829CB",
         "215AD616E6847E9A",
         "09D76E9B8CABC31E",
-        "0764139EF1D88274",
       ],
-      size: 2.5,
+      size: 1.3,
       id: "0C7D96DB3573EF9C",
       tasks: [
         {
@@ -703,34 +677,20 @@
       ],
     },
     {
-      x: 0.0,
-      y: 6.0,
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 1.25,
+      x: -0.8125,
+      y: 3.625,
+      hide_dependent_lines: true,
+      size: 0.95,
       id: "23AE395433AED3C0",
       tasks: [
         {
           id: "1C6FD3400BF1D256",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "allthemodium:unobtainium_allthemodium_block",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "allthemodium:unobtainium_allthemodium_alloy_block",
-            },
           },
           count: 28,
-        },
-        {
-          id: "0DAD392A4942D6A5",
-          type: "item",
-          item: {
-            id: "allthecompressed:nether_star_block_3x",
-            count: 1,
-          },
-          count: 15,
         },
       ],
       rewards: [
@@ -767,25 +727,21 @@
       ],
     },
     {
-      x: -10.0,
-      y: 0.0,
+      x: -8.625,
+      y: -4.0625,
       hide_dependent_lines: true,
       dependencies: [
-        "3AAB71E9BDFD4C1E",
-        "0764139EF1D88274",
+        "309B0B2898893B4E",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "3C7C9EE57AD00A76",
       tasks: [
         {
           id: "5CEAEBB4379E764F",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "oritech:enderic_railgun",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "pneumaticcraft:micromissiles",
-            },
           },
         },
       ],
@@ -794,11 +750,8 @@
           id: "774C3ADCACE6B30D",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "oritech:enderic_railgun",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "pneumaticcraft:micromissiles",
-            },
           },
         },
         {
@@ -809,14 +762,13 @@
       ],
     },
     {
-      x: 2.0,
-      y: -8.0,
+      x: -9.3125,
+      y: -1.8125,
       hide_dependent_lines: true,
       dependencies: [
         "4485C4ABD57874EB",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "038812A14456236C",
       tasks: [
         {
@@ -845,25 +797,21 @@
       ],
     },
     {
-      x: -2.0,
-      y: 8.0,
+      x: -1.125,
+      y: -6.4375,
       hide_dependent_lines: true,
       dependencies: [
         "28DB59B20109D0D4",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "486B5A605D79EA10",
       tasks: [
         {
           id: "22EFA1D6F9F98242",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "oritech:particle_accelerator",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "oritech:nuke",
-            },
           },
         },
       ],
@@ -872,11 +820,8 @@
           id: "4838E5D175E614DC",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "oritech:particle_accelerator",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "oritech:nuke",
-            },
           },
         },
         {
@@ -896,14 +841,13 @@
       ],
     },
     {
-      x: -6.0,
-      y: 2.0,
+      x: -2.3125,
+      y: -6.4375,
       hide_dependent_lines: true,
       dependencies: [
         "216DA9782EBDFF34",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "4195800B4D7631E2",
       tasks: [
         {
@@ -933,14 +877,13 @@
       ],
     },
     {
-      x: -6.0,
-      y: 12.0,
+      x: -2.3125,
+      y: -7.9375,
       hide_dependent_lines: true,
       dependencies: [
         "6A46A9F04D2A0748",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "6D1E8399AD39FFC8",
       tasks: [
         {
@@ -978,25 +921,21 @@
       ],
     },
     {
-      x: -12.0,
-      y: -2.0,
+      x: -12.9375,
+      y: -4.1875,
       hide_dependent_lines: true,
       dependencies: [
         "2B57C8D2F98A9279",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "6877F33323910716",
       tasks: [
         {
           id: "520BCB874A3E5942",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "sophisticatedbackpacks:netherite_backpack",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "pocketstorage:psu_4",
-            },
           },
         },
       ],
@@ -1017,26 +956,21 @@
       ],
     },
     {
-      x: -6.0,
-      y: -4.0,
+      x: -1.125,
+      y: -7.9375,
       hide_dependent_lines: true,
       dependencies: [
         "2171DC0B13C4BD43",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "2D474F8075E9DBD0",
       tasks: [
         {
           id: "4D67925AE82498ED",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "rootsclassic:crystal_staff",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "rootsclassic:crystal_staff",
-              "ftbquests:missing_item_count": 1,
-            },
           },
         },
       ],
@@ -1049,25 +983,21 @@
       ],
     },
     {
-      x: 6.0,
-      y: 12.0,
+      x: 8.25,
+      y: -0.25,
       hide_dependent_lines: true,
       dependencies: [
-        "11374A3B5BD644F5",
-        "0764139EF1D88274",
+        "28DB59B20109D0D4",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "4B12425E74C5E511",
       tasks: [
         {
           id: "70D98005AD05BF31",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "oritech:atomic_forge",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:mycelial_explosive",
-            },
           },
         },
       ],
@@ -1089,14 +1019,13 @@
       ],
     },
     {
-      x: 8.0,
-      y: -2.0,
+      x: 11.75,
+      y: -3.1875,
       hide_dependent_lines: true,
       dependencies: [
         "3F5B5D6B788E0A73",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "00AC7CC291A3E590",
       tasks: [
         {
@@ -1126,14 +1055,13 @@
       ],
     },
     {
-      x: -8.0,
-      y: 8.0,
+      x: -4.5625,
+      y: 8.25,
       hide_dependent_lines: true,
       dependencies: [
         "7377C657CED885AC",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "57F107892FFA1F52",
       tasks: [
         {
@@ -1163,25 +1091,22 @@
       ],
     },
     {
-      x: 4.0,
-      y: -6.0,
+      x: 6.125,
+      y: -2.0,
       hide_dependent_lines: true,
       dependencies: [
-        "29D28983E0200A3C",
-        "0764139EF1D88274",
+        "45D10F53CA18B8EE",
+        "70CCE558E03227AB",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "71581992E8E4C43E",
       tasks: [
         {
           id: "1AD496C3DC73D028",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "thaumaturge:focus_3",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "ars_nouveau:glyph_wither",
-            },
           },
         },
       ],
@@ -1203,14 +1128,13 @@
       ],
     },
     {
-      x: 0.0,
-      y: -10.0,
+      x: -4.3125,
+      y: -5.5,
       hide_dependent_lines: true,
       dependencies: [
         "3CFD27F273B97FDD",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "3F8AEBB994716318",
       tasks: [
         {
@@ -1225,6 +1149,7 @@
               },
             },
           },
+          match_components: "fuzzy",
         },
       ],
       rewards: [
@@ -1244,14 +1169,13 @@
       ],
     },
     {
-      x: 10.0,
-      y: 14.0,
+      x: 5.0,
+      y: 7.9375,
       hide_dependent_lines: true,
       dependencies: [
         "76C63670624C3C56",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "4CB488E5CF10F3A4",
       tasks: [
         {
@@ -1288,27 +1212,26 @@
       ],
     },
     {
-      x: -6.0,
-      y: 10.0,
+      x: 7.5,
+      y: -2.5,
       hide_dependent_lines: true,
       dependencies: [
         "340CDF4357E22A43",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "7BC616DDB5933479",
       tasks: [
         {
           id: "14D445E233DC9A67",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "arsmagicalegacy:affinity_essence",
             count: 1,
             components: {
-              "ftbquests:missing_item": "irons_spellbooks:scroll",
+              "arsmagicalegacy:affinity": "arsmagicalegacy:ender",
             },
           },
-          match_components: "strict",
+          match_components: "fuzzy",
         },
       ],
       rewards: [
@@ -1316,11 +1239,8 @@
           id: "0B63779F27F3A6D3",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "witchery:soul_of_the_world",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "irons_spellbooks:legendary_ink",
-            },
           },
           count: 3,
         },
@@ -1332,14 +1252,13 @@
       ],
     },
     {
-      x: -6.0,
-      y: 8.0,
+      x: -7.5,
+      y: 10.3125,
       hide_dependent_lines: true,
       dependencies: [
         "7377C657CED885AC",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "5791F3000D18E2C9",
       tasks: [
         {
@@ -1360,25 +1279,21 @@
       ],
     },
     {
-      x: 14.0,
-      y: -4.0,
+      x: 10.9375,
+      y: -1.625,
       hide_dependent_lines: true,
       dependencies: [
         "2E88CCBC7B97A1F0",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "1EB04FE105ACA4BE",
       tasks: [
         {
           id: "4579FF07BB5E1C3C",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "witchery:demon_heart",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "deeperdarker:heart_of_the_deep",
-            },
           },
         },
       ],
@@ -1399,25 +1314,21 @@
       ],
     },
     {
-      x: 4.0,
-      y: 10.0,
+      x: 7.9375,
+      y: -1.375,
       hide_dependent_lines: true,
       dependencies: [
         "11374A3B5BD644F5",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "23254CE8487D2E68",
       tasks: [
         {
           id: "1BE9081C3AFE716B",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "enderio:powered_spawner",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:wither_builder",
-            },
           },
         },
       ],
@@ -1439,14 +1350,13 @@
       ],
     },
     {
-      x: -10.0,
-      y: -4.0,
+      x: 0.0,
+      y: -7.9375,
       hide_dependent_lines: true,
       dependencies: [
         "0573B6F1BE5110FD",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "750B6316267CF574",
       tasks: [
         {
@@ -1479,14 +1389,13 @@
       ],
     },
     {
-      x: 10.0,
-      y: 10.0,
+      x: 4.875,
+      y: 4.5,
       hide_dependent_lines: true,
       dependencies: [
         "76C63670624C3C56",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "263C9A0FC04472AB",
       tasks: [
         {
@@ -1530,14 +1439,13 @@
       ],
     },
     {
-      x: -8.0,
-      y: 6.0,
+      x: 4.6875,
+      y: 6.4375,
       hide_dependent_lines: true,
       dependencies: [
         "7377C657CED885AC",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "7766E66A14643F4D",
       tasks: [
         {
@@ -1566,14 +1474,13 @@
       ],
     },
     {
-      x: 10.0,
-      y: 0.0,
+      x: 6.0,
+      y: 3.875,
       hide_dependent_lines: true,
       dependencies: [
         "3F5B5D6B788E0A73",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "54BAF833344F0AAE",
       tasks: [
         {
@@ -1583,13 +1490,13 @@
             id: "evilcraft:dark_tank",
             count: 1,
             components: {
-              "cyclopscore:capacity": 16000,
               "cyclopscore:fluid_content": {
                 id: "justdirethings:refined_t4_fluid_source",
                 amount: 16000,
               },
             },
           },
+          match_components: "fuzzy",
         },
       ],
       rewards: [
@@ -1612,14 +1519,13 @@
       ],
     },
     {
-      x: 8.0,
-      y: 6.0,
+      x: 3.8125,
+      y: 5.25,
       hide_dependent_lines: true,
       dependencies: [
         "022C38096F79EF07",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "1FCC474860587169",
       tasks: [
         {
@@ -1648,14 +1554,13 @@
       ],
     },
     {
-      x: -6.0,
-      y: 6.0,
+      x: 5.75,
+      y: 5.8125,
       hide_dependent_lines: true,
       dependencies: [
         "7377C657CED885AC",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "3145B847A15F97F2",
       tasks: [
         {
@@ -1684,45 +1589,13 @@
       ],
     },
     {
-      x: -8.0,
-      y: 12.0,
-      dependencies: [
-        "24F3E90C14BFD1B4",
-        "0764139EF1D88274",
-      ],
-      size: 1.25,
-      optional: true,
-      id: "2B0C3AAAA6D0B0D2",
-      tasks: [
-        {
-          id: "1BA740EE0607A00D",
-          type: "item",
-          item: {
-            id: "ftbquests:missing_item",
-            count: 1,
-            components: {
-              "ftbquests:missing_item": "modern_industrialization:uranium_fuel_rod_quad",
-            },
-          },
-        },
-      ],
-      rewards: [
-        {
-          id: "494BDD66AB9E84F6",
-          type: "xp_levels",
-          xp_levels: 1,
-        },
-      ],
-    },
-    {
-      x: 10.0,
-      y: 12.0,
+      x: 6.125,
+      y: 7.3125,
       hide_dependent_lines: true,
       dependencies: [
         "76C63670624C3C56",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "59EC02C1FBCF14EA",
       tasks: [
         {
@@ -1752,14 +1625,13 @@
       ],
     },
     {
-      x: 2.0,
-      y: 8.0,
+      x: 7.625,
+      y: 8.1875,
       hide_dependent_lines: true,
       dependencies: [
         "752DD0BF36B70D88",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "6A12188E50EAEB78",
       tasks: [
         {
@@ -1790,25 +1662,21 @@
       ],
     },
     {
-      x: 8.0,
-      y: 2.0,
+      x: 7.25,
+      y: 6.6875,
       hide_dependent_lines: true,
       dependencies: [
-        "3331EBE1BB4BF64D",
-        "0764139EF1D88274",
+        "3AAB71E9BDFD4C1E",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "561B5FB009744D2B",
       tasks: [
         {
           id: "45DCA38B3C6440DF",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "energizedpower:advanced_alloy_block",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "bigreactors:insanite_block",
-            },
           },
         },
       ],
@@ -1817,11 +1685,8 @@
           id: "22DE42681FB61E7B",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "energizedpower:advanced_alloy_block",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "bigreactors:insanite_block",
-            },
           },
         },
         {
@@ -1832,13 +1697,10 @@
       ],
     },
     {
-      x: -4.0,
-      y: -4.0,
+      x: -6.3125,
+      y: 5.5,
       hide_dependent_lines: true,
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 1.25,
+      size: 0.95,
       id: "0F1CA44520BDEFEA",
       tasks: [
         {
@@ -1867,13 +1729,10 @@
       ],
     },
     {
-      x: 8.0,
-      y: 10.0,
+      x: -5.25,
+      y: 6.125,
       hide_dependent_lines: true,
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 1.25,
+      size: 0.95,
       id: "764609E41957DA69",
       tasks: [
         {
@@ -1902,14 +1761,11 @@
       ],
     },
     {
-      x: -4.0,
-      y: -6.0,
+      x: -8.6875,
+      y: 12.0625,
       hide_dependency_lines: false,
       hide_dependent_lines: true,
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 1.25,
+      size: 0.95,
       id: "554F47A0AF7506EC",
       tasks: [
         {
@@ -1938,14 +1794,13 @@
       ],
     },
     {
-      x: 2.0,
-      y: -10.0,
+      x: -4.1875,
+      y: 4.6875,
       hide_dependent_lines: true,
       dependencies: [
         "3CFD27F273B97FDD",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "2D64EF8D803AF9DA",
       tasks: [
         {
@@ -1974,14 +1829,13 @@
       ],
     },
     {
-      x: 0.0,
-      y: -12.0,
+      x: -4.125,
+      y: 6.9375,
       hide_dependent_lines: true,
       dependencies: [
         "3CFD27F273B97FDD",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "4D7D4C718837BCA5",
       tasks: [
         {
@@ -2010,14 +1864,13 @@
       ],
     },
     {
-      x: 2.0,
-      y: -12.0,
+      x: -5.3125,
+      y: 4.1875,
       hide_dependent_lines: true,
       dependencies: [
         "3CFD27F273B97FDD",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "103834774B57D611",
       tasks: [
         {
@@ -2047,13 +1900,10 @@
       ],
     },
     {
-      x: 6.0,
-      y: 10.0,
+      x: -5.6875,
+      y: 7.625,
       hide_dependent_lines: true,
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 1.25,
+      size: 0.95,
       id: "779CA0C49F93C4F9",
       tasks: [
         {
@@ -2082,13 +1932,10 @@
       ],
     },
     {
-      x: -6.0,
-      y: 0.0,
+      x: -5.875,
+      y: 9.25,
       hide_dependent_lines: true,
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 1.25,
+      size: 0.95,
       id: "6FC55CF56BE22866",
       tasks: [
         {
@@ -2117,13 +1964,10 @@
       ],
     },
     {
-      x: -8.0,
-      y: -2.0,
+      x: -7.0,
+      y: 8.5,
       hide_dependent_lines: true,
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 1.25,
+      size: 0.95,
       id: "0AE28C998A3BF136",
       tasks: [
         {
@@ -2152,25 +1996,21 @@
       ],
     },
     {
-      x: 12.0,
-      y: -2.0,
+      x: -1.75,
+      y: -10.9375,
       hide_dependent_lines: true,
       dependencies: [
         "792990DC06DB98F9",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "5A955C0F53AED3ED",
       tasks: [
         {
           id: "72B1A51128C4AE99",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "witchery:soul_of_the_world",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "eternal_starlight:chain_of_souls",
-            },
           },
         },
       ],
@@ -2196,14 +2036,13 @@
       ],
     },
     {
-      x: -12.0,
-      y: -4.0,
+      x: 1.125,
+      y: -7.9375,
       hide_dependent_lines: true,
       dependencies: [
         "0573B6F1BE5110FD",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "3BE5CD0C7CC4BCC6",
       tasks: [
         {
@@ -2215,7 +2054,7 @@
             components: {
               "minecraft:entity_data": {
                 id: "productivebees:configurable_bee",
-                type: "productivebees:soul_lava",
+                type: "productivebees:atm/soul_lava",
               },
             },
           },
@@ -2246,14 +2085,13 @@
       ],
     },
     {
-      x: 0.0,
-      y: -16.0,
+      x: 1.1875,
+      y: -13.4375,
       hide_dependent_lines: true,
       dependencies: [
         "7154D73516548149",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "501A0AEEC73C0790",
       tasks: [
         {
@@ -2283,24 +2121,29 @@
       ],
     },
     {
-      x: 12.0,
-      y: 14.0,
+      icon: {
+        id: "hostilenetworks:data_model",
+        count: 1,
+      },
+      x: 0.0,
+      y: -13.4375,
       hide_dependent_lines: true,
       dependencies: [
         "7A579E233C69871F",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "2F76D074AEA84A4D",
       tasks: [
         {
           id: "05C05663B5598183",
           type: "item",
           item: {
-            id: "hostilenetworks:data_model",
+            id: "ftbfiltersystem:smart_filter",
             count: 1,
+            components: {
+              "ftbfiltersystem:filter": "or(and(item(hostilenetworks:data_model)component(fuzzy:{\"hostilenetworks:data_model\":\"hostilenetworks:ender_dragon\",\"hostilenetworks:data\":1255}))and(item(hostilenetworks:data_model)component(fuzzy:{\"hostilenetworks:data_model\":\"hostilenetworks:ender_dragon\",\"hostilenetworks:data\":1254})))",
+            },
           },
-          match_components: "fuzzy",
         },
       ],
       rewards: [
@@ -2321,14 +2164,13 @@
       ],
     },
     {
-      x: -8.0,
-      y: -4.0,
+      x: -0.5625,
+      y: -10.9375,
       hide_dependent_lines: true,
       dependencies: [
         "21AB14A8553896E9",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "2A72B262AF4F11C9",
       tasks: [
         {
@@ -2358,31 +2200,27 @@
       ],
     },
     {
-      x: -8.0,
-      y: 2.0,
+      icon: {
+        id: "occultism:spawn_egg/familiar_dragon",
+        count: 1,
+      },
+      x: 1.125,
+      y: -6.4375,
       hide_dependent_lines: true,
       dependencies: [
         "216DA9782EBDFF34",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "03564837ECB5CC79",
       tasks: [
         {
           id: "01B68403D63A86C5",
           type: "item",
-          icon: {
-            id: "justdirethings:creaturecatcher",
-            count: 1,
-            components: {
-              "justdirethings:entitytype": "occultism:dragon_familiar",
-            },
-          },
           item: {
             id: "ftbfiltersystem:smart_filter",
             count: 1,
             components: {
-              "ftbfiltersystem:filter": "or(item(occultism:spawn_egg/familiar_dragon)and(item(justdirethings:creaturecatcher)component(fuzzy:{\\\"justdirethings:entitytype\\\":\\\"occultism:dragon_familiar\\\"})))",
+              "ftbfiltersystem:filter": "or(and(item(justdirethings:creaturecatcher)component(fuzzy:{\"justdirethings:entitytype\":\"occultism:dragon_familiar\"}))item(occultism:spawn_egg/familiar_dragon))",
             },
           },
         },
@@ -2404,14 +2242,13 @@
       ],
     },
     {
-      x: -8.0,
-      y: 0.0,
+      x: 0.0,
+      y: -6.4375,
       hide_dependent_lines: true,
       dependencies: [
         "216DA9782EBDFF34",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "67C76EDD4BCCFF3F",
       tasks: [
         {
@@ -2441,14 +2278,13 @@
       ],
     },
     {
-      x: -2.0,
-      y: -10.0,
+      x: 2.3125,
+      y: -6.4375,
       hide_dependent_lines: true,
       dependencies: [
         "3CFD27F273B97FDD",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "14B7EEBE0F6C2776",
       tasks: [
         {
@@ -2477,14 +2313,13 @@
       ],
     },
     {
-      x: 4.0,
-      y: 8.0,
+      x: 6.875,
+      y: 5.0625,
       hide_dependent_lines: true,
       dependencies: [
         "752DD0BF36B70D88",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "7D972A3C4211EB26",
       tasks: [
         {
@@ -2514,25 +2349,21 @@
       ],
     },
     {
-      x: -10.0,
-      y: -2.0,
+      x: -5.5,
+      y: -4.25,
       hide_dependent_lines: true,
       dependencies: [
-        "3AAB71E9BDFD4C1E",
-        "0764139EF1D88274",
+        "616F9B78B16B42A5",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "39F9C825B03DA317",
       tasks: [
         {
           id: "4456CFC1AAB6CF7F",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "energizedpower:teleporter_processing_unit",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "pneumaticcraft:aerial_interface",
-            },
           },
         },
       ],
@@ -2541,11 +2372,8 @@
           id: "64ABBD97CDE813F5",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "energizedpower:steel_plate",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "pneumaticcraft:advanced_pressure_tube",
-            },
           },
           count: 10,
         },
@@ -2557,64 +2385,23 @@
       ],
     },
     {
-      icon: {
-        id: "ftbquests:missing_item",
-        count: 1,
-        components: {
-          "ftbquests:missing_item": "megacells:portable_item_cell_256m",
-        },
-      },
-      x: 0.0,
-      y: -8.0,
-      dependencies: [
-        "4485C4ABD57874EB",
-        "0764139EF1D88274",
-      ],
-      size: 1.25,
-      optional: true,
-      id: "0923C941A9696122",
-      tasks: [
-        {
-          id: "66B0E90537E8D8AC",
-          type: "item",
-          item: {
-            id: "ftbquests:missing_item",
-            count: 1,
-            components: {
-              "ftbquests:missing_item": "megacells:portable_item_cell_256m",
-            },
-          },
-        },
-      ],
-      rewards: [
-        {
-          id: "444C4EC6F089D917",
-          type: "xp_levels",
-          xp_levels: 1,
-        },
-      ],
-    },
-    {
-      x: -4.0,
-      y: 10.0,
+      x: 10.625,
+      y: -2.75,
       hide_dependent_lines: true,
       dependencies: [
-        "340CDF4357E22A43",
-        "0764139EF1D88274",
+        "29D28983E0200A3C",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "45D10F53CA18B8EE",
       tasks: [
         {
           id: "79141C8F25816860",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "thaumaturge:primordial_pearl",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "irons_spellbooks:lightning_upgrade_orb",
-            },
           },
+          count: 2,
         },
       ],
       rewards: [
@@ -2622,11 +2409,8 @@
           id: "5E5C4E952ED07415",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "thaumaturge:primordial_pearl",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "irons_spellbooks:lightning_rune",
-            },
           },
           count: 4,
         },
@@ -2638,14 +2422,13 @@
       ],
     },
     {
-      x: -2.0,
-      y: -8.0,
+      x: -9.0,
+      y: -2.9375,
       hide_dependent_lines: true,
       dependencies: [
         "4485C4ABD57874EB",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "0848056FDD3F9BDA",
       tasks: [
         {
@@ -2655,6 +2438,7 @@
             id: "ae2:singularity",
             count: 1,
           },
+          count: 6,
         },
       ],
       rewards: [
@@ -2674,65 +2458,24 @@
       ],
     },
     {
-      icon: {
-        id: "ftbquests:missing_item",
-        count: 1,
-        components: {
-          "ftbquests:missing_item": "modern_industrialization:blastproof_casing",
-        },
-      },
-      x: -8.0,
-      y: 10.0,
-      dependencies: [
-        "24F3E90C14BFD1B4",
-        "0764139EF1D88274",
-      ],
-      size: 1.25,
-      optional: true,
-      id: "42AF4EBDA5D6CC36",
-      tasks: [
-        {
-          id: "25775593C01703BF",
-          type: "item",
-          item: {
-            id: "ftbquests:missing_item",
-            count: 1,
-            components: {
-              "ftbquests:missing_item": "modern_industrialization:blastproof_casing",
-            },
-          },
-        },
-      ],
-      rewards: [
-        {
-          id: "0516865011B5CBFA",
-          type: "xp_levels",
-          xp_levels: 1,
-        },
-      ],
-    },
-    {
-      x: -12.0,
-      y: 14.0,
+      x: -7.1875,
+      y: -3.625,
       hide_dependent_lines: true,
       dependencies: [
+        "0848056FDD3F9BDA",
         "372B5BF416CA83A4",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "5869E198DA416346",
       tasks: [
         {
           id: "0198D38E04586DC3",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "advanced_ae:shattered_singularity",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "mekanism:pellet_antimatter",
-            },
           },
-          count: 2,
+          count: 10,
         },
       ],
       rewards: [
@@ -2740,11 +2483,8 @@
           id: "26F805492344C137",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "advanced_ae:shattered_singularity",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "mekanism:pellet_antimatter",
-            },
           },
           count: 2,
         },
@@ -2756,14 +2496,13 @@
       ],
     },
     {
-      x: 8.0,
-      y: 8.0,
+      x: 6.875,
+      y: -4.75,
       hide_dependent_lines: true,
       dependencies: [
         "022C38096F79EF07",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "2CECCA9D05D3EF12",
       tasks: [
         {
@@ -2792,14 +2531,13 @@
       ],
     },
     {
-      x: 8.0,
-      y: 0.0,
+      x: 5.5,
+      y: -4.25,
       hide_dependent_lines: true,
       dependencies: [
         "3F5B5D6B788E0A73",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "5A6831E0BD2F6AB5",
       tasks: [
         {
@@ -2830,14 +2568,13 @@
       ],
     },
     {
-      x: 10.0,
-      y: -2.0,
+      x: 5.8125,
+      y: -3.125,
       hide_dependent_lines: true,
       dependencies: [
         "3F5B5D6B788E0A73",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "73BE1EB3E69814E9",
       tasks: [
         {
@@ -2846,7 +2583,14 @@
           item: {
             id: "evilcraft:mace_of_destruction",
             count: 1,
+            components: {
+              "cyclopscore:fluid_content": {
+                id: "evilcraft:blood",
+                amount: 4000,
+              },
+            },
           },
+          match_components: "fuzzy",
         },
       ],
       rewards: [
@@ -2867,44 +2611,13 @@
       ],
     },
     {
-      x: -10.0,
-      y: 12.0,
-      dependencies: [
-        "24F3E90C14BFD1B4",
-        "0764139EF1D88274",
-      ],
-      size: 1.25,
-      optional: true,
-      id: "17598C171E610752",
-      tasks: [
-        {
-          id: "48163F513DC0C58D",
-          type: "item",
-          item: {
-            id: "ftbquests:missing_item",
-            count: 1,
-            components: {
-              "ftbquests:missing_item": "modern_industrialization:large_advanced_motor",
-            },
-          },
-        },
-      ],
-      rewards: [
-        {
-          id: "67B9AC951EA5F29A",
-          type: "xp_levels",
-          xp_levels: 1,
-        },
-      ],
-    },
-    {
-      x: 2.0,
-      y: -6.0,
+      x: -9.6875,
+      y: -0.6875,
+      hide_dependent_lines: true,
       dependencies: [
         "4485C4ABD57874EB",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "601C719C8FD513F0",
       tasks: [
         {
@@ -2934,14 +2647,13 @@
       ],
     },
     {
-      x: -2.0,
-      y: -6.0,
+      x: -6.125,
+      y: -2.0,
       hide_dependent_lines: true,
       dependencies: [
-        "4485C4ABD57874EB",
-        "0764139EF1D88274",
+        "5869E198DA416346",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "268EA2DEC8840D13",
       tasks: [
         {
@@ -2971,25 +2683,21 @@
       ],
     },
     {
-      x: -10.0,
-      y: 14.0,
+      x: -7.5,
+      y: -2.5,
       hide_dependent_lines: true,
       dependencies: [
         "372B5BF416CA83A4",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "77F2271C45DB49BA",
       tasks: [
         {
           id: "258A880972C38C57",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "advanced_ae:flight_card",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "mekanism:module_gravitational_modulating_unit",
-            },
           },
         },
       ],
@@ -2998,11 +2706,8 @@
           id: "4666A7CE4F3A8ED3",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "advanced_ae:flight_card",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "mekanism:module_gravitational_modulating_unit",
-            },
           },
         },
         {
@@ -3013,14 +2718,13 @@
       ],
     },
     {
-      x: 0.0,
-      y: -6.0,
+      x: -6.4375,
+      y: -0.875,
       hide_dependent_lines: true,
       dependencies: [
         "4485C4ABD57874EB",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "75EE965CBA598FEA",
       tasks: [
         {
@@ -3029,7 +2733,19 @@
           item: {
             id: "ae2wtlib:wireless_universal_terminal",
             count: 1,
+            components: {
+              "ae2wtlib:has_ex_pattern_access_terminal": {
+              },
+              "ae2wtlib:has_pattern_encoding_terminal": {
+              },
+              "ae2wtlib:has_crafting_terminal": {
+              },
+              "ae2wtlib:has_pattern_access_terminal": {
+              },
+              "ae2:stored_energy": 6400000.0,
+            },
           },
+          match_components: "fuzzy",
         },
       ],
       rewards: [
@@ -3049,14 +2765,13 @@
       ],
     },
     {
-      x: -14.0,
-      y: -4.0,
+      x: -6.875,
+      y: 0.25,
       hide_dependent_lines: true,
       dependencies: [
         "7E4367252A39BE6C",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "535525EA4DF4AB59",
       tasks: [
         {
@@ -3085,14 +2800,13 @@
       ],
     },
     {
-      x: -4.0,
-      y: 6.0,
+      x: -2.3125,
+      y: 6.25,
       hide_dependent_lines: true,
       dependencies: [
         "7377C657CED885AC",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "09D76E9B8CABC31E",
       tasks: [
         {
@@ -3122,14 +2836,13 @@
       ],
     },
     {
-      x: -4.0,
-      y: 8.0,
+      x: -3.0,
+      y: 7.4375,
       hide_dependent_lines: true,
       dependencies: [
         "7377C657CED885AC",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "215AD616E6847E9A",
       tasks: [
         {
@@ -3160,14 +2873,13 @@
       ],
     },
     {
-      x: -2.0,
-      y: 6.0,
+      x: -3.4375,
+      y: 5.8125,
       hide_dependent_lines: true,
       dependencies: [
         "7377C657CED885AC",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "6E3AD764A67829CB",
       tasks: [
         {
@@ -3197,13 +2909,10 @@
       ],
     },
     {
-      x: 6.0,
-      y: 2.0,
+      x: 3.875,
+      y: 8.6875,
       hide_dependent_lines: true,
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 1.25,
+      size: 0.95,
       id: "174D18D9D732EC10",
       tasks: [
         {
@@ -3225,13 +2934,10 @@
       ],
     },
     {
-      x: 6.0,
-      y: -2.0,
+      x: 9.125,
+      y: -2.3125,
       hide_dependent_lines: true,
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 1.25,
+      size: 0.95,
       id: "0E03F5EAE4963ECB",
       tasks: [
         {
@@ -3253,13 +2959,10 @@
       ],
     },
     {
-      x: 6.0,
-      y: 8.0,
+      x: 5.25,
+      y: 9.5625,
       hide_dependent_lines: true,
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 1.25,
+      size: 0.95,
       id: "36CF8D1DD1EF6307",
       tasks: [
         {
@@ -3281,13 +2984,10 @@
       ],
     },
     {
-      x: 6.0,
-      y: 6.0,
+      x: 6.8125,
+      y: 10.5625,
       hide_dependent_lines: true,
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 1.25,
+      size: 0.95,
       id: "08CE14FFED813992",
       tasks: [
         {
@@ -3309,13 +3009,10 @@
       ],
     },
     {
-      x: 6.0,
-      y: 4.0,
+      x: 1.5625,
+      y: 6.5625,
       hide_dependent_lines: true,
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 1.25,
+      size: 0.95,
       id: "62B5A84753ADFC35",
       tasks: [
         {
@@ -3337,13 +3034,10 @@
       ],
     },
     {
-      x: 4.0,
-      y: 6.0,
+      x: 2.4375,
+      y: 7.75,
       hide_dependent_lines: true,
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 1.25,
+      size: 0.95,
       id: "73E2A53A088AD29A",
       tasks: [
         {
@@ -3365,13 +3059,10 @@
       ],
     },
     {
-      x: 2.0,
-      y: 6.0,
+      x: 3.5625,
+      y: 7.125,
       hide_dependent_lines: true,
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 1.25,
+      size: 0.95,
       id: "08E47A27EFFB7C6B",
       tasks: [
         {
@@ -3397,13 +3088,11 @@
         id: "ae2:charger",
         count: 1,
       },
-      x: 3.5,
-      y: -12.0,
+      x: -11.75,
+      y: -3.25,
       shape: "rsquare",
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 2.0,
+      hide_dependent_lines: true,
+      size: 1.1,
       id: "4485C4ABD57874EB",
       tasks: [
         {
@@ -3437,13 +3126,11 @@
         id: "occultism:ritual_dummy/summon_marid_crusher",
         count: 1,
       },
-      x: -8.0,
-      y: 4.0,
+      x: 1.25,
+      y: -9.4375,
       shape: "rsquare",
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 2.0,
+      hide_dependent_lines: true,
+      size: 1.1,
       id: "216DA9782EBDFF34",
       tasks: [
         {
@@ -3473,13 +3160,11 @@
       ],
     },
     {
-      x: -8.0,
-      y: -6.0,
+      x: 0.0,
+      y: -12.25,
       shape: "rsquare",
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 2.0,
+      hide_dependent_lines: true,
+      size: 1.1,
       id: "21AB14A8553896E9",
       tasks: [
         {
@@ -3509,13 +3194,11 @@
       ],
     },
     {
-      x: -12.0,
-      y: -6.0,
+      x: 1.3125,
+      y: -12.25,
       shape: "rsquare",
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 2.0,
+      hide_dependent_lines: true,
+      size: 1.1,
       id: "0573B6F1BE5110FD",
       tasks: [
         {
@@ -3545,30 +3228,22 @@
     },
     {
       icon: {
-        id: "ftbquests:missing_item",
+        id: "arsmagicalegacy:affinity_essence",
         count: 1,
-        components: {
-          "ftbquests:missing_item": "irons_spellbooks:scroll",
-        },
       },
-      x: -4.5,
-      y: 13.5,
+      x: 8.8125,
+      y: -3.4375,
       shape: "rsquare",
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 2.0,
+      hide_dependent_lines: true,
+      size: 1.1,
       id: "340CDF4357E22A43",
       tasks: [
         {
           id: "14C0CA9C756B3ABD",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "arsmagicalegacy:vinteum_dust",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "irons_spellbooks:arcane_essence",
-            },
           },
         },
       ],
@@ -3577,11 +3252,8 @@
           id: "4D8A5DE5D26D5838",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "arsmagicalegacy:vinteum_dust",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "irons_spellbooks:arcane_essence",
-            },
           },
           count: 5,
         },
@@ -3594,30 +3266,22 @@
     },
     {
       icon: {
-        id: "ftbquests:missing_item",
+        id: "energizedpower:alloy_furnace",
         count: 1,
-        components: {
-          "ftbquests:missing_item": "pneumaticcraft:air_compressor",
-        },
       },
-      x: -12.0,
-      y: 1.0,
+      x: -9.875,
+      y: -5.3125,
       shape: "rsquare",
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 2.0,
+      hide_dependent_lines: true,
+      size: 1.1,
       id: "3AAB71E9BDFD4C1E",
       tasks: [
         {
           id: "4FBF146C9301DEC7",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "energizedpower:alloy_furnace",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "pneumaticcraft:ingot_iron_compressed",
-            },
           },
         },
       ],
@@ -3626,11 +3290,8 @@
           id: "3D51FB3501E2BBD3",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "energizedpower:steel_plate",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "pneumaticcraft:ingot_iron_compressed",
-            },
           },
           count: 3,
         },
@@ -3642,24 +3303,19 @@
       ],
     },
     {
-      x: 4.5,
-      y: 13.5,
+      x: 4.0,
+      y: -4.0625,
       shape: "rsquare",
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 2.0,
+      hide_dependent_lines: true,
+      size: 1.1,
       id: "11374A3B5BD644F5",
       tasks: [
         {
           id: "1362391602F13810",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "enderio:soularium_ingot",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:dryrubber",
-            },
           },
         },
       ],
@@ -3668,11 +3324,8 @@
           id: "2A9011532E27C3D4",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "enderio:soularium_ingot",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:dryrubber",
-            },
           },
           count: 3,
         },
@@ -3688,13 +3341,11 @@
         id: "ironfurnaces:iron_furnace",
         count: 1,
       },
-      x: 2.0,
-      y: 10.0,
+      x: 6.4375,
+      y: 8.9375,
       shape: "rsquare",
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 2.0,
+      hide_dependent_lines: true,
+      size: 1.1,
       id: "752DD0BF36B70D88",
       tasks: [
         {
@@ -3724,13 +3375,11 @@
       ],
     },
     {
-      x: -10.0,
-      y: 8.0,
+      x: 0.1875,
+      y: 5.0625,
       shape: "rsquare",
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 2.0,
+      hide_dependent_lines: true,
+      size: 1.1,
       id: "7377C657CED885AC",
       tasks: [
         {
@@ -3759,24 +3408,19 @@
       ],
     },
     {
-      x: 5.5,
-      y: -8.0,
+      x: 10.1875,
+      y: -3.9375,
       shape: "rsquare",
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 2.0,
+      hide_dependent_lines: true,
+      size: 1.1,
       id: "29D28983E0200A3C",
       tasks: [
         {
           id: "705258D54EF8E342",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "thaumaturge:salis_mundus",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "ars_nouveau:source_gem",
-            },
           },
         },
       ],
@@ -3785,11 +3429,8 @@
           id: "3905885D9FE438CA",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "thaumaturge:salis_mundus",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "ars_nouveau:source_gem",
-            },
           },
           count: 3,
         },
@@ -3802,28 +3443,24 @@
     },
     {
       icon: {
-        id: "ftbquests:missing_item",
+        id: "oritech:reactor_double_rod",
         count: 1,
-        components: {
-          "ftbquests:missing_item": "bigreactors:energizerchargingport_fe",
-        },
       },
-      x: 8.0,
-      y: 4.0,
+      x: 7.9375,
+      y: 9.875,
       shape: "rsquare",
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 2.0,
+      hide_dependent_lines: true,
+      size: 1.1,
       id: "3331EBE1BB4BF64D",
       tasks: [
         {
           id: "1BB0FB49B96E22E2",
           type: "item",
           item: {
-            id: "alltheores:uranium_ingot",
+            id: "oritech:reactor_double_rod",
             count: 1,
           },
+          count: 2,
         },
       ],
       rewards: [
@@ -3844,26 +3481,21 @@
     },
     {
       icon: {
-        id: "ftbquests:missing_item",
+        id: "advanced_ae:reaction_chamber",
         count: 1,
-        components: {
-          "ftbquests:missing_item": "mekanism:ultimate_induction_provider",
-        },
       },
-      x: -13.5,
-      y: 16.5,
+      x: -10.25,
+      y: -4.0,
       shape: "rsquare",
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 2.0,
+      hide_dependent_lines: true,
+      size: 1.1,
       id: "372B5BF416CA83A4",
       tasks: [
         {
           id: "1DCF1EB2F1D2F966",
           type: "item",
           item: {
-            id: "alltheores:steel_ingot",
+            id: "advanced_ae:reaction_chamber",
             count: 1,
           },
         },
@@ -3889,13 +3521,11 @@
         id: "powah:capacitor_nitro",
         count: 1,
       },
-      x: -18.0,
-      y: -6.0,
+      x: -10.9375,
+      y: -1.5,
       shape: "rsquare",
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 2.0,
+      hide_dependent_lines: true,
+      size: 1.1,
       id: "7E4367252A39BE6C",
       tasks: [
         {
@@ -3929,13 +3559,11 @@
         id: "apothic_enchanting:ender_library",
         count: 1,
       },
-      x: 2.5,
-      y: -16.0,
+      x: -2.375,
+      y: -2.1875,
       shape: "rsquare",
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 2.0,
+      hide_dependent_lines: true,
+      size: 1.1,
       id: "3CFD27F273B97FDD",
       tasks: [
         {
@@ -3969,13 +3597,11 @@
         id: "evilcraft:condensed_blood",
         count: 1,
       },
-      x: 12.0,
-      y: 1.0,
+      x: 3.3125,
+      y: 1.3125,
       shape: "rsquare",
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 2.0,
+      hide_dependent_lines: true,
+      size: 1.1,
       id: "3F5B5D6B788E0A73",
       tasks: [
         {
@@ -4005,24 +3631,19 @@
       ],
     },
     {
-      x: 14.0,
-      y: -2.0,
+      x: -1.25,
+      y: -12.1875,
       shape: "rsquare",
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 2.0,
+      hide_dependent_lines: true,
+      size: 1.1,
       id: "792990DC06DB98F9",
       tasks: [
         {
           id: "2065DC263D762764",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "witchery:guidebook",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "eternal_starlight:book",
-            },
           },
         },
       ],
@@ -4039,13 +3660,11 @@
         id: "generatorgalore:copper_generator",
         count: 1,
       },
-      x: 12.0,
-      y: 12.0,
+      x: 8.6875,
+      y: 12.0625,
       shape: "rsquare",
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 2.0,
+      hide_dependent_lines: true,
+      size: 1.1,
       id: "76C63670624C3C56",
       tasks: [
         {
@@ -4075,13 +3694,11 @@
       ],
     },
     {
-      x: -12.0,
-      y: 12.0,
+      x: 0.625,
+      y: 2.125,
       shape: "rsquare",
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 2.0,
+      hide_dependent_lines: true,
+      size: 1.1,
       optional: true,
       id: "24F3E90C14BFD1B4",
       tasks: [
@@ -4089,11 +3706,8 @@
           id: "64DA1A601744D578",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "energizedpower:assembling_machine",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "modern_industrialization:forge_hammer",
-            },
           },
         },
       ],
@@ -4116,12 +3730,10 @@
     },
     {
       x: 0.0,
-      y: -19.0,
+      y: -14.8125,
       shape: "rsquare",
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 2.0,
+      hide_dependent_lines: true,
+      size: 1.1,
       id: "7154D73516548149",
       tasks: [
         {
@@ -4150,25 +3762,19 @@
       ],
     },
     {
-      x: -5.5,
-      y: -8.0,
+      x: 0.0,
+      y: -9.4375,
       shape: "rsquare",
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 2.0,
+      hide_dependent_lines: true,
+      size: 1.1,
       id: "2171DC0B13C4BD43",
       tasks: [
         {
           id: "3768935221C60A6D",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "rootsclassic:verdant_sprig",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "rootsclassic:verdant_sprig",
-              "ftbquests:missing_item_count": 1,
-            },
           },
         },
       ],
@@ -4177,12 +3783,8 @@
           id: "7801AEE59EB6FAB8",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "rootsclassic:verdant_sprig",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "rootsclassic:verdant_sprig",
-              "ftbquests:missing_item_count": 1,
-            },
           },
           count: 5,
         },
@@ -4198,13 +3800,11 @@
         id: "justdirethings:fuel_canister",
         count: 1,
       },
-      x: -8.5,
-      y: 15.5,
+      x: -2.5,
+      y: -9.4375,
       shape: "rsquare",
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 2.0,
+      hide_dependent_lines: true,
+      size: 1.1,
       id: "6A46A9F04D2A0748",
       tasks: [
         {
@@ -4221,12 +3821,8 @@
           id: "2966D52F3D6E929F",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "patchouli:guide_book",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "patchouli:guide_book",
-              "ftbquests:missing_item_count": 1,
-            },
           },
         },
         {
@@ -4237,13 +3833,11 @@
       ],
     },
     {
-      x: 13.5,
-      y: 16.5,
+      x: -1.25,
+      y: -13.5,
       shape: "rsquare",
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 2.0,
+      hide_dependent_lines: true,
+      size: 1.1,
       id: "7A579E233C69871F",
       tasks: [
         {
@@ -4272,20 +3866,21 @@
       ],
     },
     {
-      x: 18.0,
-      y: -6.0,
+      x: 12.9375,
+      y: -4.1875,
       shape: "rsquare",
+      hide_dependent_lines: true,
       dependencies: [
-        "0764139EF1D88274",
+        "792990DC06DB98F9",
       ],
-      size: 2.0,
+      size: 1.1,
       id: "2E88CCBC7B97A1F0",
       tasks: [
         {
           id: "4F3FDE5B92E3EE76",
           type: "item",
           item: {
-            id: "minecraft:echo_shard",
+            id: "witchery:infernal_chalk",
             count: 1,
           },
         },
@@ -4309,19 +3904,14 @@
     },
     {
       icon: {
-        id: "ftbquests:missing_item",
+        id: "forbidden_arcanus:hephaestus_forge",
         count: 1,
-        components: {
-          "ftbquests:missing_item": "forbidden_arcanus:hephaestus_forge_tier_1",
-        },
       },
-      x: 10.0,
-      y: 8.0,
+      x: 9.875,
+      y: -5.25,
       shape: "rsquare",
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 2.0,
+      hide_dependent_lines: true,
+      size: 1.1,
       id: "022C38096F79EF07",
       tasks: [
         {
@@ -4351,24 +3941,19 @@
       ],
     },
     {
-      x: -14.0,
-      y: -2.0,
+      x: -14.1875,
+      y: -4.625,
       shape: "rsquare",
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 2.0,
+      hide_dependent_lines: true,
+      size: 1.1,
       id: "2B57C8D2F98A9279",
       tasks: [
         {
           id: "7330E1F4B62A7A99",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "sophisticatedbackpacks:backpack",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "pocketstorage:psu_1",
-            },
           },
         },
       ],
@@ -4391,199 +3976,25 @@
     },
     {
       icon: {
-        id: "ftbquests:missing_item",
+        id: "thaumaturge:infusion_matrix",
         count: 1,
-        components: {
-          "ftbquests:missing_item": "modern_industrialization:star_altar",
-        },
       },
-      x: 0.0,
-      y: 10.0,
+      x: 1.9375,
+      y: 0.125,
       shape: "hexagon",
+      hide_dependent_lines: true,
       dependencies: [
-        "0764139EF1D88274",
+        "29D28983E0200A3C",
       ],
-      size: 2.0,
+      size: 1.1,
       id: "70CCE558E03227AB",
       tasks: [
         {
           id: "58064333E54BF3A9",
           type: "item",
           item: {
-            id: "forbidden_arcanus:polished_darkstone",
+            id: "thaumaturge:infusion_matrix",
             count: 1,
-          },
-          count: 64,
-        },
-        {
-          id: "61A84970EB325AF6",
-          type: "item",
-          item: {
-            id: "forbidden_arcanus:polished_darkstone_stairs",
-            count: 1,
-          },
-          count: 64,
-        },
-        {
-          id: "4F40632F75B3DCFC",
-          type: "item",
-          item: {
-            id: "forbidden_arcanus:polished_darkstone_slab",
-            count: 1,
-          },
-          count: 20,
-        },
-        {
-          id: "66F847D1DFAEE4D7",
-          type: "item",
-          item: {
-            id: "forbidden_arcanus:arcane_polished_darkstone_pillar",
-            count: 1,
-          },
-          count: 40,
-        },
-        {
-          id: "1E74298B5DBFAC03",
-          type: "item",
-          item: {
-            id: "forbidden_arcanus:gilded_chiseled_polished_darkstone",
-            count: 1,
-          },
-          count: 17,
-        },
-        {
-          id: "67A533CBB47640D3",
-          type: "item",
-          item: {
-            id: "forbidden_arcanus:arcane_polished_darkstone",
-            count: 1,
-          },
-          count: 8,
-        },
-        {
-          id: "318AD48CD9B5AE51",
-          type: "item",
-          item: {
-            id: "forbidden_arcanus:chiseled_arcane_polished_darkstone",
-            count: 1,
-          },
-          count: 4,
-        },
-        {
-          id: "0A40DB7C36ADC441",
-          type: "item",
-          item: {
-            id: "forbidden_arcanus:darkstone_pedestal",
-            count: 1,
-          },
-          count: 8,
-        },
-        {
-          id: "19710811292FFD8F",
-          type: "item",
-          item: {
-            id: "forbidden_arcanus:arcane_crystal_obelisk",
-            count: 1,
-          },
-          count: 8,
-        },
-        {
-          id: "67D42E0DB8AA7578",
-          type: "item",
-          item: {
-            id: "forbidden_arcanus:arcane_crystal_block",
-            count: 1,
-          },
-          count: 4,
-        },
-        {
-          id: "15AE854C96012C43",
-          type: "item",
-          item: {
-            id: "forbidden_arcanus:rune_block",
-            count: 1,
-          },
-          count: 16,
-        },
-        {
-          id: "20E9FF92307089C5",
-          type: "item",
-          item: {
-            id: "forbidden_arcanus:quantum_injector",
-            count: 1,
-          },
-        },
-        {
-          id: "0305ECC8768D1F64",
-          type: "item",
-          item: {
-            id: "forbidden_arcanus:magnetized_darkstone_pedestal",
-            count: 1,
-          },
-        },
-        {
-          id: "12C139C9F719CDA4",
-          type: "item",
-          item: {
-            id: "forbidden_arcanus:polished_darkstone_stairs",
-            count: 1,
-          },
-          count: 48,
-        },
-        {
-          id: "180F54EFAC7A51F5",
-          type: "item",
-          item: {
-            id: "forbidden_arcanus:polished_darkstone",
-            count: 1,
-          },
-          count: 64,
-        },
-        {
-          id: "79962A6232D7FAA5",
-          type: "item",
-          item: {
-            id: "forbidden_arcanus:polished_darkstone",
-            count: 1,
-          },
-          count: 64,
-        },
-        {
-          id: "13D2C035C8E5A6A6",
-          type: "item",
-          item: {
-            id: "forbidden_arcanus:polished_darkstone",
-            count: 1,
-          },
-          count: 64,
-        },
-        {
-          id: "306B1B0DCA17C47A",
-          type: "item",
-          item: {
-            id: "forbidden_arcanus:polished_darkstone",
-            count: 1,
-          },
-          count: 64,
-        },
-        {
-          id: "7A88277A22BBC23D",
-          type: "item",
-          item: {
-            id: "forbidden_arcanus:polished_darkstone",
-            count: 1,
-          },
-          count: 2,
-        },
-        {
-          id: "79091A03D874F1A7",
-          type: "item",
-          item: {
-            id: "ftbquests:missing_item",
-            count: 1,
-            components: {
-              "ftbquests:missing_item": "modern_industrialization:star_altar",
-            },
           },
         },
       ],
@@ -4592,11 +4003,8 @@
           id: "3C9BDF570AB1D608",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "powah:energy_cell_nitro",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "mekanism:ultimate_energy_cube",
-            },
           },
         },
         {
@@ -4610,13 +4018,11 @@
       tags: [
         "arr",
       ],
-      x: 0.0,
-      y: 12.0,
+      x: 0.8125,
+      y: 3.875,
       shape: "circle",
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 1.0,
+      hide_dependent_lines: true,
+      size: 0.85,
       optional: true,
       invisible: true,
       id: "31B0267C47DB9D98",
@@ -4632,24 +4038,19 @@
       ],
     },
     {
-      x: 8.5,
-      y: 15.5,
+      x: -10.5,
+      y: -2.75,
       shape: "rsquare",
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 2.0,
+      hide_dependent_lines: true,
+      size: 1.1,
       id: "5EC1B868720BF521",
       tasks: [
         {
           id: "00C7C2A55B1F7E9E",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "energizedpower:energizer",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "immersiveengineering:hammer",
-            },
           },
         },
       ],
@@ -4658,11 +4059,8 @@
           id: "46BE52C57972FAD9",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "energizedpower:energized_crystal_matrix",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "immersiveengineering:manual",
-            },
           },
         },
         {
@@ -4673,14 +4071,14 @@
       ],
     },
     {
-      x: 8.0,
-      y: 12.0,
+      x: -7.9375,
+      y: -1.375,
       hide_dependent_lines: true,
       dependencies: [
+        "24F3E90C14BFD1B4",
         "5EC1B868720BF521",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       min_width: 250,
       id: "616F9B78B16B42A5",
       tasks: [
@@ -4688,12 +4086,10 @@
           id: "1E0B47C833DF68F7",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "energizedpower:energized_crystal_matrix",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "immersiveengineering:tesla_coil",
-            },
           },
+          count: 3,
         },
       ],
       rewards: [
@@ -4729,14 +4125,13 @@
       ],
     },
     {
-      x: 0.0,
-      y: -14.0,
+      x: 7.1875,
+      y: -3.5625,
       hide_dependent_lines: true,
       dependencies: [
         "1682CED78D9D4BA7",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "7D1A27CBF1508712",
       tasks: [
         {
@@ -4765,25 +4160,21 @@
       ],
     },
     {
-      x: -2.0,
-      y: -12.0,
+      x: 8.5,
+      y: -4.5625,
       hide_dependent_lines: true,
       dependencies: [
-        "309B0B2898893B4E",
-        "0764139EF1D88274",
+        "4B12425E74C5E511",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "55BF254B1831359B",
       tasks: [
         {
           id: "6373147D18B35DCE",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "oritech:promethium_pickaxe",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "stevescarts:module_galgadorian_drill",
-            },
           },
           count: 2,
         },
@@ -4810,13 +4201,11 @@
         id: "twilightforest:time_sapling",
         count: 1,
       },
-      x: -2.5,
-      y: -16.0,
+      x: 11.5,
+      y: -4.375,
       shape: "rsquare",
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 2.0,
+      hide_dependent_lines: true,
+      size: 1.1,
       id: "1682CED78D9D4BA7",
       tasks: [
         {
@@ -4847,31 +4236,24 @@
     },
     {
       icon: {
-        id: "ftbquests:missing_item",
+        id: "oritech:adamant_ingot",
         count: 1,
-        components: {
-          "ftbquests:missing_item": "stevescarts:module_standard_hull",
-        },
       },
-      x: -3.5,
-      y: -12.0,
+      x: 14.25,
+      y: -4.625,
       shape: "rsquare",
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 2.0,
+      hide_dependent_lines: true,
+      size: 1.1,
       id: "309B0B2898893B4E",
       tasks: [
         {
           id: "7D87951BDCAF7377",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "oritech:adamant_ingot",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "stevescarts:component_stabilized_metal",
-            },
           },
+          count: 3,
         },
       ],
       rewards: [
@@ -4879,11 +4261,8 @@
           id: "435A23A4126CB2B4",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "oritech:adamant_ingot",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "stevescarts:component_stabilized_metal",
-            },
           },
           count: 10,
         },
@@ -4895,23 +4274,18 @@
       ],
     },
     {
-      x: 0.0,
-      y: 8.0,
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 1.25,
+      x: -3.625,
+      y: 1.4375,
+      hide_dependent_lines: true,
+      size: 0.95,
       id: "62DDE5B1287BEB36",
       tasks: [
         {
           id: "6D38B25BA2016921",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "allthemodium:unobtainium_vibranium_block",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "allthemodium:unobtainium_vibranium_alloy_block",
-            },
           },
           count: 2,
         },
@@ -4944,216 +4318,106 @@
     },
     {
       icon: {
-        id: "ftbquests:missing_item",
+        id: "iceandfire:dragon_skull_fire",
         count: 1,
-        components: {
-          "ftbquests:missing_item": "create:andesite_alloy",
-        },
       },
-      x: 12.0,
-      y: -6.0,
+      x: 2.5,
+      y: -9.4375,
       shape: "rsquare",
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 2.0,
-      optional: true,
-      id: "4B7D387CEFF9667E",
-      tasks: [
-        {
-          id: "1ADA8EDA9196471C",
-          type: "item",
-          item: {
-            id: "minecraft:andesite",
-            count: 1,
-          },
-        },
-      ],
-    },
-    {
-      x: 10.0,
-      y: -4.0,
-      dependencies: [
-        "4B7D387CEFF9667E",
-        "0764139EF1D88274",
-      ],
-      dependency_requirement: "one_completed",
-      size: 1.25,
-      optional: true,
-      id: "30CC20E33EFA2EDA",
-      tasks: [
-        {
-          id: "63C76BC24DF941C2",
-          type: "item",
-          item: {
-            id: "ftbquests:missing_item",
-            count: 1,
-            components: {
-              "ftbquests:missing_item": "create:blaze_burner",
-            },
-          },
-        },
-      ],
-      rewards: [
-        {
-          id: "04B21AD545674E51",
-          type: "xp_levels",
-          xp_levels: 1,
-        },
-      ],
-    },
-    {
-      x: 12.0,
-      y: -4.0,
-      dependencies: [
-        "4B7D387CEFF9667E",
-        "0764139EF1D88274",
-      ],
-      dependency_requirement: "one_completed",
-      size: 1.25,
-      optional: true,
-      id: "5608C74936CA9E81",
-      tasks: [
-        {
-          id: "4419D03B50AA5626",
-          type: "item",
-          item: {
-            id: "ftbquests:missing_item",
-            count: 1,
-            components: {
-              "ftbquests:missing_item": "create:mechanical_arm",
-            },
-          },
-        },
-      ],
-      rewards: [
-        {
-          id: "383A3B5BA05B3A67",
-          type: "xp_levels",
-          xp_levels: 1,
-        },
-      ],
-    },
-    {
-      icon: {
-        id: "ftbquests:missing_item",
-        count: 1,
-        components: {
-          "ftbquests:missing_item": "cataclysm:the_incinerator",
-        },
-      },
-      x: 8.0,
-      y: -6.0,
-      shape: "rsquare",
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 2.0,
+      hide_dependent_lines: true,
+      size: 1.1,
       id: "7D359283625C1869",
       tasks: [
         {
           id: "43BC5EBC129DCE92",
-          type: "advancement",
-          advancement: "minecraft:adventure/root",
-          criterion: "",
+          type: "item",
+          item: {
+            id: "iceandfire:dragon_skull_fire",
+            count: 1,
+          },
         },
       ],
     },
     {
-      x: 6.0,
-      y: -4.0,
+      x: 2.3125,
+      y: -7.9375,
       hide_dependent_lines: true,
       dependencies: [
         "7D359283625C1869",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "2A444F4CCC72545D",
       tasks: [
         {
           id: "5445AEAA0A69731F",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "iceandfire:fire_dragon_heart",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "cataclysm:abyssal_sacrifice",
-            },
           },
         },
       ],
     },
     {
-      x: 8.0,
-      y: -4.0,
+      x: 0.5625,
+      y: -10.9375,
       hide_dependent_lines: true,
       dependencies: [
         "7D359283625C1869",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "4BD203AD481DDE8F",
       tasks: [
         {
           id: "3AD8B5818A760EB9",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "iceandfire:dragonsteel_fire_sword",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "cataclysm:meat_shredder",
-            },
           },
         },
       ],
     },
     {
-      x: 4.0,
-      y: -4.0,
+      x: 1.75,
+      y: -10.9375,
       hide_dependent_lines: true,
       dependencies: [
         "7D359283625C1869",
-        "0764139EF1D88274",
       ],
-      size: 1.25,
+      size: 0.95,
       id: "5B2FD54E425D5C9D",
       tasks: [
         {
           id: "77DB4C87C4D3FEF2",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "iceandfire:dragonsteel_lightning_block",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "cataclysm:void_forge",
-            },
           },
         },
       ],
     },
     {
-      x: -6.0,
-      y: -2.0,
+      icon: {
+        id: "ae2omnicells:quantum_omni_cell_component_256m",
+        count: 1,
+      },
+      x: -5.8125,
+      y: -3.125,
       hide_dependency_lines: true,
-      dependencies: [
-        "42AF4EBDA5D6CC36",
-        "0923C941A9696122",
-        "0764139EF1D88274",
-      ],
-      dependency_requirement: "one_completed",
-      size: 1.25,
+      hide_dependent_lines: true,
+      size: 0.95,
       id: "49FDD8666356A3E7",
       tasks: [
         {
           id: "44013B23AB5873A2",
           type: "item",
           item: {
-            id: "ftbfiltersystem:smart_filter",
+            id: "ae2omnicells:quantum_omni_cell_component_256m",
             count: 1,
-            components: {
-              "ftbfiltersystem:filter": "or(item(modern_industrialization:blastproof_casing)item(megacells:portable_item_cell_256m))",
-            },
           },
+          count: 2,
         },
       ],
       rewards: [
@@ -5165,27 +4429,23 @@
       ],
     },
     {
-      x: -6.0,
-      y: 4.0,
+      icon: {
+        id: "oritech:motor",
+        count: 1,
+      },
+      x: -8.25,
+      y: -0.25,
       hide_dependency_lines: true,
-      dependencies: [
-        "17598C171E610752",
-        "5608C74936CA9E81",
-        "0764139EF1D88274",
-      ],
-      dependency_requirement: "one_completed",
-      size: 1.25,
+      hide_dependent_lines: true,
+      size: 0.95,
       id: "7B140A034DF1291C",
       tasks: [
         {
           id: "3043AA3A143C2F09",
           type: "item",
           item: {
-            id: "ftbfiltersystem:smart_filter",
+            id: "oritech:motor",
             count: 1,
-            components: {
-              "ftbfiltersystem:filter": "or(item(modern_industrialization:large_advanced_motor)item(create:mechanical_arm))",
-            },
           },
         },
       ],
@@ -5198,27 +4458,26 @@
       ],
     },
     {
-      x: 6.0,
-      y: 0.0,
+      icon: {
+        id: "oritech:reactor_quad_rod",
+        count: 1,
+      },
+      x: -3.875,
+      y: -3.4375,
       hide_dependency_lines: true,
+      hide_dependent_lines: true,
       dependencies: [
-        "30CC20E33EFA2EDA",
-        "2B0C3AAAA6D0B0D2",
-        "0764139EF1D88274",
+        "3331EBE1BB4BF64D",
       ],
-      dependency_requirement: "one_completed",
-      size: 1.25,
+      size: 0.95,
       id: "4E8C32CD6057A1AB",
       tasks: [
         {
           id: "7098EE34DE595CD4",
           type: "item",
           item: {
-            id: "ftbfiltersystem:smart_filter",
+            id: "oritech:reactor_quad_rod",
             count: 1,
-            components: {
-              "ftbfiltersystem:filter": "or(item(modern_industrialization:uranium_fuel_rod_quad)item(create:blaze_burner))",
-            },
           },
         },
       ],
@@ -5231,22 +4490,21 @@
       ],
     },
     {
-      x: -2.0,
-      y: 10.0,
+      x: -1.25,
+      y: -9.4375,
       shape: "rsquare",
-      dependencies: [
-        "0764139EF1D88274",
-      ],
-      size: 2.0,
+      hide_dependent_lines: true,
+      size: 1.1,
       id: "28DB59B20109D0D4",
       tasks: [
         {
           id: "38348DA04593A4ED",
           type: "item",
           item: {
-            id: "oritech:magnetic_coil",
+            id: "oritech:flux_gate",
             count: 1,
           },
+          count: 4,
         },
       ],
       rewards: [
@@ -5276,318 +4534,235 @@
       ],
     },
     {
-      x: 0.0,
-      y: -21.0,
+      x: -0.625,
+      y: 2.125,
+      shape: "rsquare",
+      dependencies: [
+        "23AE395433AED3C0",
+        "24F3E90C14BFD1B4",
+      ],
       size: 1.0,
-      invisible: true,
-      id: "0764139EF1D88274",
+      id: "66BAC2B478F9B119",
       tasks: [
         {
-          id: "6A8086C937890A8C",
-          type: "checkmark",
+          id: "6E849DDBE1319A40",
+          type: "item",
+          item: {
+            id: "kubegroovy:atm_star_shard_1",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "75748F59BAB31B7E",
+          type: "xp_levels",
+          xp_levels: 5,
+        },
+      ],
+    },
+    {
+      x: -1.9375,
+      y: 2.1875,
+      shape: "rsquare",
+      dependencies: [
+        "61A4F4957D84C1E3",
+        "24F3E90C14BFD1B4",
+      ],
+      size: 1.0,
+      id: "7A066DD274F970C2",
+      tasks: [
+        {
+          id: "243AA6B32F9B4F79",
+          type: "item",
+          item: {
+            id: "kubegroovy:atm_star_shard_2",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "04FC2E8884C9B6CB",
+          type: "xp_levels",
+          xp_levels: 5,
+        },
+      ],
+    },
+    {
+      x: -2.5625,
+      y: 0.875,
+      shape: "rsquare",
+      dependencies: [
+        "62DDE5B1287BEB36",
+        "24F3E90C14BFD1B4",
+      ],
+      size: 1.0,
+      id: "235273F7C9A9B0D0",
+      tasks: [
+        {
+          id: "259990BB80D272C4",
+          type: "item",
+          item: {
+            id: "kubegroovy:atm_star_shard_3",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "78E654471D39F838",
+          type: "xp_levels",
+          xp_levels: 5,
+        },
+      ],
+    },
+    {
+      x: 1.5625,
+      y: -1.875,
+      shape: "rsquare",
+      dependencies: [
+        "4E82E843737045D9",
+        "54B1A876E9F6707A",
+        "39B4F361EF611927",
+        "70CCE558E03227AB",
+        "56FAF641C88D02E3",
+        "638ACB594E041937",
+      ],
+      size: 1.0,
+      id: "38BFF6F845EA479E",
+      tasks: [
+        {
+          id: "697C7D9A4E9466D9",
+          type: "item",
+          item: {
+            id: "kubegroovy:atm_star_shard_4",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "138FE7B1EC8A3D16",
+          type: "xp_levels",
+          xp_levels: 5,
+        },
+      ],
+    },
+    {
+      x: -2.1875,
+      y: -0.625,
+      shape: "rsquare",
+      dependencies: [
+        "36DF0D83EBC2B6A9",
+        "6CAD67D21E1EA861",
+        "2188C52C1F384DE4",
+        "1CE7B24E7E62C25B",
+        "24F3E90C14BFD1B4",
+      ],
+      size: 1.0,
+      id: "149C260C10B34BB0",
+      tasks: [
+        {
+          id: "5A1B5978D8C2574C",
+          type: "item",
+          item: {
+            id: "kubegroovy:atm_star_shard_5",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5F38E3A4816341B9",
+          type: "xp_levels",
+          xp_levels: 5,
+        },
+      ],
+    },
+    {
+      x: 2.6875,
+      y: 5.9375,
+      hide_dependent_lines: true,
+      size: 0.85,
+      id: "365E48C44F4BA721",
+      tasks: [
+        {
+          id: "411C70616081EB01",
+          type: "item",
+          item: {
+            id: "extendedcrafting:ultimate_table",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -2.0625,
+      y: 3.25,
+      shape: "rsquare",
+      hide_dependent_lines: true,
+      size: 0.9,
+      id: "61A4F4957D84C1E3",
+      tasks: [
+        {
+          id: "0DAD392A4942D6A5",
+          type: "item",
+          item: {
+            id: "allthecompressed:nether_star_block_3x",
+            count: 1,
+          },
+          count: 15,
+        },
+      ],
+    },
+    {
+      x: 2.125,
+      y: -3.0625,
+      shape: "rsquare",
+      hide_dependent_lines: true,
+      size: 0.95,
+      id: "56FAF641C88D02E3",
+      tasks: [
+        {
+          id: "589B8300EDD65476",
+          type: "item",
+          item: {
+            id: "stellaris:heart_of_luna_trophy",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: 0.375,
+      y: -2.125,
+      shape: "rsquare",
+      hide_dependent_lines: true,
+      size: 0.95,
+      id: "638ACB594E041937",
+      tasks: [
+        {
+          id: "5443B08B78D2ED4D",
+          type: "item",
+          item: {
+            id: "neovitae:prismatic_spiritus_gem",
+            count: 1,
+          },
         },
       ],
     },
   ],
   quest_links: [
+    {
+      linked_quest: "43E06B9806A99855",
+      x: -5.0,
+      y: -2.0625,
+      shape: "diamond",
+      size: 0.65,
+      id: "4B07E205CCEBDD7D",
+    },
   ],
   images: [
-    {
-      x: 6.0,
-      y: 16.0,
-      width: 3.4029850746268657,
-      height: 3.0,
-      rotation: 0.0,
-      image: "atm:textures/questpics/industrialforegoing/ether_gas_setup.png",
-      id: "13D7E171588D49FC",
-    },
-    {
-      x: 12.0,
-      y: 10.0,
-      width: 2.0,
-      height: 2.0,
-      rotation: 0.0,
-      image: "generatorgalore:block/copper_generator_top_on",
-      id: "43B648B48BAB10F3",
-    },
-    {
-      x: -10.0,
-      y: 2.5,
-      width: 2.0,
-      height: 2.0,
-      rotation: 0.0,
-      image: "atm:textures/questpics/occultism/aviarcircle.png",
-      id: "20BB8A0BF1EF7E52",
-    },
-    {
-      x: -10.0,
-      y: 5.5,
-      width: 7.5,
-      height: 5.0,
-      rotation: 0.0,
-      image: "atm:textures/questpics/mystical_agriculture/infusion_altar.png",
-      id: "633DB6E38BEEF92C",
-    },
-    {
-      x: 10.0,
-      y: 2.5,
-      width: 3.9338654503990877,
-      height: 3.0,
-      rotation: 0.0,
-      image: "atm:textures/questpics/extremereactors/titleimage2.png",
-      id: "58F4B9F699762DD3",
-    },
-    {
-      x: -10.0,
-      y: -6.0,
-      width: 2.0,
-      height: 2.0,
-      rotation: 0.0,
-      image: "productivebees:item/all_bees",
-      id: "3577F03276EB843A",
-    },
-    {
-      x: -13.5,
-      y: 14.0,
-      width: 3.8063063063063063,
-      height: 3.0,
-      rotation: 0.0,
-      image: "atm:textures/questpics/mek/sps_cutout.png",
-      id: "45E0226E34D99B13",
-    },
-    {
-      x: -11.0,
-      y: 16.5,
-      width: 3.003550295857988,
-      height: 3.0,
-      rotation: 0.0,
-      image: "atm:textures/questpics/justdirethings/goo_spread_ferricore.png",
-      id: "647214442E4B2B5B",
-    },
-    {
-      x: 1.5,
-      y: -17.0,
-      width: 1.8827258320126785,
-      height: 3.0,
-      rotation: 0.0,
-      image: "atm:textures/questpics/allthemodium/all_piglich.png",
-      id: "4447D9ED5E7C33CB",
-    },
-    {
-      x: -6.0,
-      y: -6.0,
-      width: 2.836575875486381,
-      height: 3.0,
-      rotation: 0.0,
-      image: "atm:textures/questpics/gettingstarted/started_tree.png",
-      id: "1213E34488AECB42",
-    },
-    {
-      x: -14.5,
-      y: 0.5,
-      width: 3.0,
-      height: 3.0,
-      rotation: 0.0,
-      image: "atm:textures/questpics/gettingstarted/started_pressure.png",
-      id: "0BDF7CDF686E8FCA",
-    },
-    {
-      x: -17.0,
-      y: -3.0,
-      width: 2.9328671328671327,
-      height: 3.0,
-      rotation: 0.0,
-      image: "atm:textures/questpics/gettingstarted/started_pocket4.png",
-      id: "4E33D0A68282E580",
-    },
-    {
-      x: -15.0,
-      y: -6.0,
-      width: 2.644736842105263,
-      height: 3.0,
-      rotation: 0.0,
-      image: "atm:textures/questpics/gettingstarted/started_reactor.png",
-      id: "3DAFE44BC0B673BD",
-    },
-    {
-      x: -4.0,
-      y: -9.5,
-      width: 3.527114967462039,
-      height: 3.0,
-      rotation: 0.0,
-      image: "atm:textures/questpics/gettingstarted/started_roots.png",
-      id: "1E7941B56990BB01",
-    },
-    {
-      x: 4.0,
-      y: -14.0,
-      width: 3.8555555555555556,
-      height: 2.0,
-      rotation: 0.0,
-      image: "atm:textures/questpics/gettingstarted/started_enchant.png",
-      id: "13612E30B4C0F343",
-    },
-    {
-      x: 6.0,
-      y: -6.0,
-      width: 3.0594059405940595,
-      height: 2.0,
-      rotation: 0.0,
-      image: "atm:textures/questpics/gettingstarted/started_ars.png",
-      id: "2C159E19C2C06A94",
-    },
-    {
-      x: 17.0,
-      y: -3.5,
-      width: 4.524033930254477,
-      height: 2.5,
-      rotation: 0.0,
-      image: "atm:textures/questpics/gettingstarted/started_starlight.png",
-      id: "33AFEA2C3D38CA7F",
-    },
-    {
-      x: 10.5,
-      y: 5.5,
-      width: 4.086448598130842,
-      height: 3.0,
-      rotation: 0.0,
-      image: "atm:textures/questpics/gettingstarted/started_forbidden.png",
-      id: "59FAEFD10B338A7F",
-    },
-    {
-      x: 4.5,
-      y: -10.0,
-      width: 2.0,
-      height: 2.0,
-      rotation: 0.0,
-      image: "ae2:block/controller_lights",
-      id: "2306955F72CEE58C",
-    },
-    {
-      x: 4.5,
-      y: -10.0,
-      width: 2.0,
-      height: 2.0,
-      rotation: 0.0,
-      image: "ae2:block/controller_powered",
-      id: "47B8CD513B6D6593",
-    },
-    {
-      x: 2.0,
-      y: 12.0,
-      width: 2.0,
-      height: 2.0,
-      rotation: 0.0,
-      image: "ironfurnaces:block/iron_furnace_front_on_smoke",
-      id: "723D43692133CDBC",
-    },
-    {
-      x: -6.5,
-      y: 15.5,
-      width: 1.9232409381663114,
-      height: 2.0,
-      rotation: 0.0,
-      image: "atm:textures/questpics/iron_spells/spells_anvil.png",
-      id: "45A38F3CF31687A1",
-    },
-    {
-      x: 11.5,
-      y: 17.0,
-      width: 5.0,
-      height: 5.0,
-      rotation: 0.0,
-      image: "immersiveengineering:textures/gui/workbench.png",
-      id: "076B4C48C6AF148A",
-    },
-    {
-      x: -2.0,
-      y: 12.0,
-      width: 2.3376623376623376,
-      height: 2.0,
-      rotation: 0.0,
-      image: "atm:textures/questpics/iron_spells/spells_scroll.png",
-      id: "73DC9F56DD7580A6",
-    },
-    {
-      x: 15.0,
-      y: -6.0,
-      width: 2.0,
-      height: 2.0,
-      rotation: 0.0,
-      image: "minecraft:textures/entity_icon/warden/warden.png",
-      id: "09082972A499DBC6",
-    },
-    {
-      x: 14.0,
-      y: 14.0,
-      width: 2.0,
-      height: 2.0,
-      rotation: 0.0,
-      image: "atm:textures/questpics/hnn.png",
-      id: "22256B651A8BFB4C",
-    },
-    {
-      x: -10.5,
-      y: 10.0,
-      width: 2.0,
-      height: 2.0,
-      rotation: 0.0,
-      image: "modern_industrialization:item/chromium_double_ingot",
-      id: "59041F4DCD054859",
-    },
-    {
-      x: -2.5,
-      y: -18.0,
-      width: 2.679611650485437,
-      height: 2.0,
-      rotation: 0.0,
-      image: "atm:textures/questpics/gettingstarted/twilight_portal.png",
-      id: "564E8AE73EA16160",
-    },
-    {
-      x: -4.0,
-      y: -14.0,
-      width: 2.0,
-      height: 2.0,
-      rotation: 0.0,
-      image: "stevescarts:item/creative_hull_icon",
-      id: "261A81078BAAB68B",
-    },
-    {
-      x: -16.0,
-      y: -12.5,
-      width: 21.494505494505493,
-      height: 4.0,
-      rotation: 0.0,
-      image: "atm:textures/questpics/chap2/atmstar_title1.png",
-      id: "5DE0466CF8829E90",
-    },
-    {
-      x: 15.5,
-      y: -12.5,
-      width: 19.208791208791208,
-      height: 4.0,
-      rotation: 0.0,
-      image: "atm:textures/questpics/chap2/atmstar_title2.png",
-      id: "26B959D3656FF5C7",
-    },
-    {
-      x: 10.0,
-      y: -6.0,
-      width: 2.0,
-      height: 2.0,
-      rotation: 0.0,
-      image: "atm:textures/questpics/cataclysm/cataclysm_harbinger.png",
-      id: "58926ED9E89EC483",
-    },
-    {
-      x: 14.5,
-      y: 0.5,
-      width: 3.0,
-      height: 3.0,
-      rotation: 0.0,
-      image: "atm:textures/questpics/gettingstarted/started_evil.png",
-      id: "5C2C3B5EE9A427B3",
-    },
   ],
 }

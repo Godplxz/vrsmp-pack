@@ -1,0 +1,13 @@
+name = "Little Big Redstone 1.9.13-26.1.2"
+filename = "little-big-redstone-1.9.13-26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/cdz2XZgU/versions/Oic8xmDB/little-big-redstone-1.9.13-26.1.2.jar"
+hash-format = "sha512"
+hash = "33e0bd0300cdc73bc2c919ee30b7742110b73276c149a935f07bd69a1db82a064cc02756c9a6198bffe2afdef9f61c8dfc787d50da1aa59cb9754f9ccb9ed58a"
+
+[update]
+[update.modrinth]
+mod-id = "cdz2XZgU"
+version = "Oic8xmDB"

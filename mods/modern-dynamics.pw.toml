@@ -1,0 +1,13 @@
+name = "Modern Dynamics v26.1.2.1"
+filename = "Modern-Dynamics-26.1.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fMpvLrnF/versions/2Hfb8P7A/Modern-Dynamics-26.1.2.1.jar"
+hash-format = "sha512"
+hash = "fc7b0cf15fea18a56da446b74b09c6636acf933ffe8ddaf5587997e943876f768837235a22da01b61460c42c61161c74828b3e7dc0186d37b0da7eb5e87b1f6e"
+
+[update]
+[update.modrinth]
+mod-id = "fMpvLrnF"
+version = "2Hfb8P7A"

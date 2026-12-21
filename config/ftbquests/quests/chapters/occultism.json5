@@ -2435,12 +2435,8 @@
           id: "2B2B8B432F1AF6A4",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "reliquary:void_tear",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "reliquary:void_tear",
-              "ftbquests:missing_item_count": 1,
-            },
           },
         },
         {

@@ -64,24 +64,16 @@
     {
       id: "214E6CECF3B57842",
       item: {
-        id: "ftbquests:missing_item",
+        id: "mininggadgets:mininggadget_simple",
         count: 1,
-        components: {
-          "ftbquests:missing_item": "mininggadgets:mininggadget_simple",
-          "ftbquests:missing_item_count": 1,
-        },
       },
       weight: 2.0,
     },
     {
       id: "2E925911D0F3B3A6",
       item: {
-        id: "ftbquests:missing_item",
+        id: "mininggadgets:mininggadget_fancy",
         count: 1,
-        components: {
-          "ftbquests:missing_item": "mininggadgets:mininggadget_fancy",
-          "ftbquests:missing_item_count": 1,
-        },
       },
     },
     {

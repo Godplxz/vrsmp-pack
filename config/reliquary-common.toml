@@ -72,11 +72,11 @@ mobDropsEnabled = true
 	[items.destructionCatalyst]
 		#List of mundane blocks the catalyst will break
 		mundaneBlocks = ["minecraft:dirt", "minecraft:coarse_dirt", "minecraft:podzol", "minecraft:mycelium", "minecraft:grass_block", "minecraft:gravel", "minecraft:cobblestone", "minecraft:stone", "minecraft:granite", "minecraft:diorite", "minecraft:andesite", "minecraft:sand", "minecraft:sandstone", "minecraft:snow", "minecraft:soul_sand", "minecraft:netherrack", "minecraft:end_stone", "minecraft:deepslate", "minecraft:tuff"]
-		#Number of gunpowder it costs per catalyst use
+		#Charge points consumed per catalyst use
 		# Default: 3
 		# Range: 0 ~ 10
 		gunpowderCost = 3
-		#Number of gunpowder that gets added to catalyst per one that's consumed from players inventory
+		#Charge points supplied by each gunpowder consumed from the player's inventory
 		# Default: 1
 		# Range: 1 ~ 3
 		gunpowderWorth = 1
@@ -102,15 +102,15 @@ mobDropsEnabled = true
 
 	#Ender Staff settings
 	[items.enderStaff]
-		#Number of ender pearls per use
+		#Charge points consumed per use
 		# Default: 1
 		# Range: 0 ~ 3
 		enderPearlCastCost = 1
-		#Number of ender pearls per teleportation to the wraith node
+		#Charge points consumed per teleportation to the wraith node
 		# Default: 1
 		# Range: 0 ~ 3
 		enderPearlNodeWarpCost = 1
-		#Number of ender pearls that get added to the staff per one that's consumed from players inventory
+		#Charge points supplied by each ender pearl consumed from the player's inventory
 		# Default: 1
 		# Range: 1 ~ 10
 		enderPearlWorth = 1
@@ -140,11 +140,11 @@ mobDropsEnabled = true
 		# Default: 250
 		# Range: 0 ~ 9999
 		snowballLimit = 250
-		#Number of snowballs it costs when the staff is used
+		#Charge points consumed per staff use
 		# Default: 1
 		# Range: 0 ~ 3
 		snowballCost = 1
-		#Number of snowballs that get added to the staff per one that's consumed from player's inventory
+		#Charge points supplied by each snowball consumed from the player's inventory
 		# Default: 1
 		# Range: 1 ~ 3
 		snowballWorth = 1
@@ -174,11 +174,11 @@ mobDropsEnabled = true
 		# Default: 250
 		# Range: 0 ~ 9999
 		boneMealLimit = 250
-		#Number of bonemeal consumed per use
+		#Charge points consumed per use
 		# Default: 1
 		# Range: 0 ~ 3
 		boneMealCost = 1
-		#Number of bonemeal that gets added to the rod per one that's consumed from player's inventory
+		#Charge points supplied by each bonemeal consumed from the player's inventory
 		# Default: 1
 		# Range: 1 ~ 3
 		boneMealWorth = 1
@@ -232,11 +232,11 @@ mobDropsEnabled = true
 		# Default: 250
 		# Range: 0 ~ 9999
 		snowballLimit = 250
-		#Number of snowballs it costs when the rod is used
+		#Charge points consumed per rod use
 		# Default: 1
 		# Range: 0 ~ 3
 		snowballCost = 1
-		#Number of snowballs that get added to the rod per one that's consumed from player's inventory
+		#Charge points supplied by each snowball consumed from the player's inventory
 		# Default: 1
 		# Range: 1 ~ 3
 		snowballWorth = 1
@@ -300,11 +300,11 @@ mobDropsEnabled = true
 	[items.midasTouchstone]
 		#Gold items that can be repaired by the touchstone
 		goldItems = []
-		#Number of glowstone that the repair costs
+		#Charge points consumed per repair
 		# Default: 1
 		# Range: 0 ~ 3
 		glowstoneCost = 1
-		#Number of glowstone that gets added to the touchstone per one in player's inventory
+		#Charge points supplied by each glowstone dust consumed from the player's inventory
 		# Default: 4
 		# Range: 1 ~ 12
 		glowstoneWorth = 4
@@ -380,15 +380,15 @@ mobDropsEnabled = true
 		# Default: 250
 		# Range: 0 ~ 9999
 		fireChargeLimit = 250
-		#Number of fire charges used when the staff is fired
+		#Fire charge points consumed when the staff is fired
 		# Default: 1
 		# Range: 0 ~ 3
 		fireChargeCost = 1
-		#Number of fire charges that get added to the staff per one that's consumed from player's inventory
+		#Charge points supplied by each fire charge consumed from the player's inventory
 		# Default: 1
 		# Range: 1 ~ 3
 		fireChargeWorth = 1
-		#Number of fire charges added to the staff per one that was shot by ghast and gets absorbed by the staff
+		#Fire charge points supplied by each absorbed ghast fireball
 		# Default: 1
 		# Range: 0 ~ 3
 		ghastAbsorbWorth = 1
@@ -396,15 +396,15 @@ mobDropsEnabled = true
 		# Default: 250
 		# Range: 0 ~ 9999
 		blazePowderLimit = 250
-		#Number of blaze powder used when staff is fired
+		#Blaze powder charge points consumed when staff is fired
 		# Default: 1
 		# Range: 0 ~ 3
 		blazePowderCost = 1
-		#Number of blaze powder that gets added to the staff per one that's consumed from player's inventory
+		#Charge points supplied by each blaze powder consumed from the player's inventory
 		# Default: 1
 		# Range: 1 ~ 3
 		blazePowderWorth = 1
-		#Number of blaze powder added to the staff per one fireball that was shot by blaze and gets absorbed by the staff
+		#Blaze powder charge points supplied by each absorbed blaze fireball
 		# Default: 1
 		# Range: 0 ~ 3
 		blazeAbsorbWorth = 1
@@ -415,15 +415,15 @@ mobDropsEnabled = true
 		# Default: 300
 		# Range: > 0
 		chargeLimit = 300
-		#Number of feathers used when the rending gale is cast in flight mode
+		#Charge points consumed per use tick in flight, push and pull modes
 		# Default: 1
 		# Range: 0 ~ 3
 		castChargeCost = 1
-		#Number of feathers used to cast a lightning bolt
+		#Charge points consumed to cast a lightning bolt
 		# Default: 100
 		# Range: 0 ~ 250
 		boltChargeCost = 100
-		#Number of feathers that get added to the rending gale per one that's consumed from player's inventory
+		#Charge points supplied by each feather consumed from the player's inventory
 		# Default: 100
 		# Range: 1 ~ 250
 		chargeFeatherWorth = 100
@@ -441,7 +441,7 @@ mobDropsEnabled = true
 		# Default: 30
 		# Range: 10 ~ 100
 		pedestalFlightRange = 30
-		#Cost per second of buffing players with flight
+		#Charge points consumed per second of buffing players with flight
 		# Default: 2
 		# Range: 1 ~ 20
 		pedestalCostPerSecond = 2

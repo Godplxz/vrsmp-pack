@@ -1,0 +1,13 @@
+name = "Logistics Network"
+filename = "logisticsnetworks-26.1.2-1.14.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c6dfac1511e3f3ae92764ff1354baa723a6927af"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9613294
+project-id = 1448257

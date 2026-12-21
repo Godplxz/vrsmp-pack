@@ -51,7 +51,7 @@ $ServerEvents.recipes((allthemods) -> {
   }
 
   //allthemods.remove([output: "reliquary:fertile_lily_pad"])
-  if ($Platform.isLoaded("reliquary")) awakenedEssenceCrafting(
+  awakenedEssenceCrafting(
     40,
     "minecraft:lily_pad",
     [

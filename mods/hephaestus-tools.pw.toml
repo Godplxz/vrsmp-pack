@@ -1,0 +1,13 @@
+name = "Hephaestus Tools"
+filename = "hephaestus_tools-neoforge-26.1.2-1.0.14.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "91840ca1f1342d1378b1bc03c15ab4f1f6fd248b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9806156
+project-id = 1725286

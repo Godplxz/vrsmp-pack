@@ -1,0 +1,13 @@
+name = "Villages&Pillages 2.0.1"
+filename = "villagesandpillages-neoforge-2.0.1-mc26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/klXONLDA/versions/JyGoFzn8/villagesandpillages-neoforge-2.0.1%2Bmc26.1.2.jar"
+hash-format = "sha512"
+hash = "4b916f71aef21d7cb6421a52f6790bcf0b96ba5b8a3caf70009865504034db3cb97e69c526c5cdc595634de33ea0da55606abd798d9afce013ba41c2b5235dd0"
+
+[update]
+[update.modrinth]
+mod-id = "klXONLDA"
+version = "JyGoFzn8"

@@ -1,0 +1,13 @@
+name = "Baubley Heart Canisters"
+filename = "baubley-heart-canisters-26.1.2-1.9.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8efbf14b2d1a2b0e4599c96103cdffbd8691d015"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9558892
+project-id = 282947

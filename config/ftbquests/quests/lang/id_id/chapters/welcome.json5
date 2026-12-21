@@ -4,7 +4,7 @@
     "",
     "Untuk mengklaim chunk, klik kiri dan tahan untuk menarik area yang ingin diklaim.",
     "",
-    "Untuk memaksa pemuatan (force load) suatu chunk, gunakan shift-klik kiri pada chunk tersebut. Jika berhasil, kamu akan melihat garis-garis di seluruh chunk tersebut.",
+    "Untuk memaksa pemuatan (force load) suatu chunk, gunakan shift-klik kiri pada chunk tersebut. Jika berhasil, kamu akan melihat garis-garis di seluruh chunk tersebut."
   ],
   "quest.3BC0A50886A3222B.title": "&dSelamat Datang di VR SMP!",
   "task.201F519941A2C7F4.title": "Hak Cipta Dilindungi",
@@ -22,16 +22,16 @@
     "",
     " - Untuk Singleplayer | &osaves/(nama save)/serverconfig/ftbessentials.snbt&r",
     "",
-    " - Untuk Server | &oworld/serverconfig/ftbessentials.snbt&r",
+    " - Untuk Server | &oworld/serverconfig/ftbessentials.snbt&r"
   ],
   "quest.5AC1BE754210429E.quest_desc": [
-    "Jika kamu ingin membuat tim untukmu dan teman-temanmu, gunakan perintah &a/ftbteams party create (nama tim)&r untuk membuat tim tersebut!",
+    "Jika kamu ingin membuat tim untukmu dan teman-temanmu, gunakan perintah &a/ftbteams party create (nama tim)&r untuk membuat tim tersebut!"
   ],
   "task.2C816285392535F0.title": "Hak Cipta Dilindungi",
   "quest.3708A4780ACEB34E.quest_desc": [
     "Dalam modpack ini, quest bersifat opsional. Mod tidak dikunci di balik penyelesaian quest apa pun!",
     "",
-    "Banyak rangkaian quest individual di luar quest utama dimaksudkan sebagai panduan mod. Jika kamu ingin mengikuti progresi yang ada, pastikan untuk memeriksa Main Questline!",
+    "Banyak rangkaian quest individual di luar quest utama dimaksudkan sebagai panduan mod. Jika kamu ingin mengikuti progresi yang ada, pastikan untuk memeriksa Main Questline!"
   ],
   "task.103C42C743E2A2DB.title": "Mengklaim Chunk",
   "quest.49EDAA2F57D3BF1D.quest_desc": [
@@ -39,8 +39,13 @@
     "",
     "Karena semua pack &6AllTheMods&r dilisensikan di bawah &eAll Rights Reserved&r, quest ini tidak diperbolehkan untuk digunakan dalam pack publik mana pun yang tidak dirilis oleh &6Tim AllTheMods&r tanpa izin eksplisit. ",
     "",
-    "Quest ini sengaja disembunyikan; jika kamu melihat ini, kamu sedang dalam mode pengeditan.",
+    "Quest ini sengaja disembunyikan; jika kamu melihat ini, kamu sedang dalam mode pengeditan."
   ],
   "task.4F13A02FB0055A62.title": "Membuat Tim",
   "task.10A16F89D4AD238D.title": "Perintah Bermanfaat",
+  "quest.3BC0A50886A3222B.quest_desc": [
+    "VR SMP adalah pack 'kitchensink' yang membebaskanmu menjelajahi dunia modded Minecraft dengan caramu sendiri!",
+    "",
+    "Jika kamu memiliki pertanyaan atau kendala, jangan ragu untuk bergabung ke Discord ATM!"
+  ]
 }

@@ -9,7 +9,7 @@
   "quest.2ACFD25B43F0499C.quest_subtitle": "Ipê + Sorte",
   "quest.15FF9D19FBC873CF.quest_subtitle": "Ameixa + Pêssego",
   "quest.76A0592F4C294545.quest_desc": [
-    "A Serraria corta Troncos em Serragem e mais Tábuas do que você obteria na criação. A Serragem pode ser usada para fazer Papel.\n\n - Troncos de Taiúva também lhe darão Fustic.\n - Troncos de Pau-Brasil e Troncos de Pau Campeche também lhe darão Hematoxilina.",
+    "A Serraria corta Troncos em Serragem e mais Tábuas do que você obteria na criação. A Serragem pode ser usada para fazer Papel.\n\n - Troncos de Taiúva também lhe darão Fustic.\n - Troncos de Pau-Brasil e Troncos de Pau Campeche também lhe darão Hematoxilina."
   ],
   "quest.0480DF316ACF12DA.quest_subtitle": "Cicuta do Oeste + Selva",
   "quest.6255E2FE6DD4084A.quest_subtitle": "Azevinho + Amieiro",
@@ -64,7 +64,7 @@
   "quest.4D562F5D72038083.quest_subtitle": "Amieiro + Lariço Europeu",
   "quest.054F3A0499F8A0D8.quest_subtitle": "Castanheira Portuguesa + Cupuaçu",
   "quest.25D8BE0280B6E7F1.quest_desc": [
-    "Esta Missão foi criada pela &6Equipe AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods. \n\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pacote público não lançado pela &6Equipe AllTheMods&r sem permissão explícita. \n\nEsta missão está intencionalmente oculta, se você está vendo isso, você está no modo de edição.",
+    "Esta Missão foi criada pela &6Equipe AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods. \n\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pacote público não lançado pela &6Equipe AllTheMods&r sem permissão explícita. \n\nEsta missão está intencionalmente oculta, se você está vendo isso, você está no modo de edição."
   ],
   "quest.29FA0E9664935566.quest_subtitle": "Balsa + Cacau",
   "quest.7D7DC3C695CD7236.quest_subtitle": "Tília Prateada + Abeto",
@@ -82,13 +82,13 @@
   "quest.77D3546953550E39.quest_subtitle": "Pinheiro Real + Abeto",
   "quest.75CE67D3AA75C798.quest_subtitle": "Maçã Red Delicious + Maçã Granny Smith",
   "quest.5577F49A93ADB19C.quest_desc": [
-    "&lProductive Trees&r é um Mod irmão de &lProductive Bees&r.\n\nPara obter as diferentes Árvores, você precisará de Folhas Polinizadas. Para obter Folhas Polinizadas, você precisa de Pólen. Para Pólen, você precisa de Abelhas.\n\nAbelhas florindo perto das Árvores polinizarão automaticamente as Folhas, ou você pode usar uma Melhoria de Peneira de Pólen na Colmeia para obter e usar o Pólen você mesmo! Pegue uma por conta da casa!",
+    "&lProductive Trees&r é um Mod irmão de &lProductive Bees&r.\n\nPara obter as diferentes Árvores, você precisará de Folhas Polinizadas. Para obter Folhas Polinizadas, você precisa de Pólen. Para Pólen, você precisa de Abelhas.\n\nAbelhas florindo perto das Árvores polinizarão automaticamente as Folhas, ou você pode usar uma Melhoria de Peneira de Pólen na Colmeia para obter e usar o Pólen você mesmo! Pegue uma por conta da casa!"
   ],
   "quest.4C3B7BAEA653587B.quest_desc": [
-    "Estes podem ser encontrados em baús dentro de Pirâmides do Deserto.",
+    "Estes podem ser encontrados em baús dentro de Pirâmides do Deserto."
   ],
   "quest.768C07D1B5EB1FEB.quest_desc": [
-    "Estes podem ser encontrados em Areia e Cascalho Suspeitos dentro de Ruínas de Oceano Frio.",
+    "Estes podem ser encontrados em Areia e Cascalho Suspeitos dentro de Ruínas de Oceano Frio."
   ],
   "quest.5A84A64CB3D3E6F5.quest_subtitle": "Salgueiro Branco + Carvalho/Bétula/Tília Prateada",
   "quest.3A79E24283523E58.quest_subtitle": "Pinheiro + Bétula",
@@ -98,7 +98,7 @@
   "quest.3707C3EDA1C5A0B2.quest_subtitle": "Bombinha + Sol Cintilante",
   "quest.768C07D1B5EB1FEB.quest_subtitle": "Blocos Suspeitos de Ruínas de Oceano Frio",
   "quest.543F00603790AD3E.quest_desc": [
-    "O Descascador descasca Troncos automaticamente usando Machados colocados na máquina.",
+    "O Descascador descasca Troncos automaticamente usando Machados colocados na máquina."
   ],
   "quest.3458F19FB41C7F0E.quest_subtitle": "Extremosa Vermelha + Sorte",
   "quest.257D8912FC58DB59.quest_subtitle": "Pau-Brasil + Mogno",
@@ -106,7 +106,7 @@
   "quest.5FD88ED4937971D7.title": "Muda de Resedá Moonlight Magic",
   "quest.2993EAB4850B7172.quest_subtitle": "Salgueiro Branco + Cereja",
   "quest.289B30DAC960BFF2.quest_desc": [
-    "Estes podem ser encontrados em baús dentro das Cidades do End.",
+    "Estes podem ser encontrados em baús dentro das Cidades do End."
   ],
   "quest.4AEB4BF7624ABA0F.quest_subtitle": "Bombinha + Árvore das Almas",
   "task.79889CC26DCD7F19.title": "Automutação",
@@ -131,7 +131,7 @@
   "quest.0D888A4C5EF0073E.quest_subtitle": "Mogno + Samaúma",
   "quest.53BA0C64804ADD24.quest_subtitle": "Pomelo + Cerejeira Selvagem",
   "quest.22151D56616559CB.quest_desc": [
-    "Estes podem ser encontrados em baús dentro de Naufrágios.",
+    "Estes podem ser encontrados em baús dentro de Naufrágios."
   ],
   "task.6609E5E7EDE6F92B.title": "Mudas",
   "quest.53BDD0459F7B1D60.quest_subtitle": "Café + Teca",
@@ -175,7 +175,7 @@
   "quest.74297A72584F5D7B.quest_subtitle": "Amieiro + Cerejeira Selvagem",
   "quest.4281BCDCE233F65B.quest_subtitle": "Baús da Cidade Ancestral",
   "quest.4281BCDCE233F65B.quest_desc": [
-    "Estes podem ser encontrados em baús dentro de Cidade Antiga.",
+    "Estes podem ser encontrados em baús dentro de Cidade Antiga."
   ],
   "quest.37B805E875D82A8B.quest_subtitle": "Balsa + Teca",
   "quest.6DAECA44E28DA9BA.quest_subtitle": "Faias + Bétula",
@@ -187,13 +187,13 @@
   "quest.052BE1D845794702.quest_subtitle": "Teca + Acácia",
   "quest.45D1FFB263CD722D.quest_subtitle": "Teca + Cravo-da-índia",
   "quest.0661E9669E639621.quest_desc": [
-    "Algumas mudas não podem ser polinizadas. Essas mudas têm uma chance aleatória de crescer em outra árvore.\n\nPor exemplo, se você quiser obter uma &4Muda de Extremosa Vermelha&r, primeiro cultive uma Muda de Extremosa Roxa. Você terá uma chance de obter uma &4Árvore de Extremosa Vermelha&r a partir dela.\n\nA chance de mutação é baixa, então continue cultivando a árvore repetidamente.",
+    "Algumas mudas não podem ser polinizadas. Essas mudas têm uma chance aleatória de crescer em outra árvore.\n\nPor exemplo, se você quiser obter uma &4Muda de Extremosa Vermelha&r, primeiro cultive uma Muda de Extremosa Roxa. Você terá uma chance de obter uma &4Árvore de Extremosa Vermelha&r a partir dela.\n\nA chance de mutação é baixa, então continue cultivando a árvore repetidamente."
   ],
   "quest.20DDAC076A2479A8.quest_subtitle": "Espiral Roxa + Cerejeira Luminosa",
   "quest.70F7B018CD61E946.quest_subtitle": "Carvalho Escuro + Selva",
   "quest.0661E9669E639621.quest_subtitle": "Autoreprodução?",
   "quest.18A2F6BA778D96B1.quest_desc": [
-    "Estes podem ser encontrados em baús dentro de Ruínas do Bastião.",
+    "Estes podem ser encontrados em baús dentro de Ruínas do Bastião."
   ],
   "quest.3BD304D851F49EC0.quest_subtitle": "Baga de Sabugueiro + Abeto Prateado",
   "quest.543F00603790AD3E.quest_subtitle": "Por favor, não",
@@ -205,5 +205,5 @@
   "task.0E7EAD7D7DF5E7C3.title": "TodosOsDireitosReservados",
   "quest.76A0592F4C294545.title": "Serrando",
   "quest.5C26EBA2F58F28F1.quest_subtitle": "Maçã Red Delicious + Cereja",
-  "quest.6497A255E427A5EB.quest_subtitle": "Abeto Balsâmico + Pinheiro-de-folhas-grossas",
+  "quest.6497A255E427A5EB.quest_subtitle": "Abeto Balsâmico + Pinheiro-de-folhas-grossas"
 }

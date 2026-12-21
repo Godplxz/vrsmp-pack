@@ -1,0 +1,13 @@
+name = "Hephaestus Metalworks"
+filename = "hephaestusmetalworks-26.1.2-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5b8b1826e52f4d6ab38f5809b29c308011003b12"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9629054
+project-id = 1751401

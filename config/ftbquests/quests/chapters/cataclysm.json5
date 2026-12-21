@@ -3677,12 +3677,8 @@
           id: "388C6D4D376FAA2E",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "dyenamics:amber_glazed_terracotta",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "dyenamics:amber_glazed_terracotta",
-              "ftbquests:missing_item_count": 1,
-            },
           },
           count: 2,
         },

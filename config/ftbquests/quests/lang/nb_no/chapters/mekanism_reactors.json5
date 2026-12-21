@@ -13,7 +13,7 @@
     "",
     "Whenever the Reactor has critical damage, it will then activate the bottom Adapter, causing the redstone to get a signal, which then activates the Piston and pushes up the Gravel/Sand. This will activate the Observer, which then turns off the Reactor.",
     "",
-    "{image:atm:textures/questpics/mek/example_circuit.png width:200 height:250 align:1}",
+    "{image:atm:textures/questpics/mek/example_circuit.png width:200 height:250 align:1}"
   ],
-  "quest.7B0764DDE94E73D0.title": "Example Circuit Breaker",
+  "quest.7B0764DDE94E73D0.title": "Example Circuit Breaker"
 }

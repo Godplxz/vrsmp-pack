@@ -1,0 +1,13 @@
+name = "Croptopia"
+filename = "croptopia-neoforge-26.1.2-4.4.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "75fa434180709f168c1658c060d03d4a971d9c77"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10181781
+project-id = 415438

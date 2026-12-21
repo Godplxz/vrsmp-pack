@@ -12,7 +12,7 @@
     "Sawmill memotong Batang Kayu (Log) menjadi Serbuk Gergaji (Sawdust) dan menghasilkan lebih banyak Papan (Plank) dibanding crafting biasa. Serbuk gergaji bisa digunakan untuk membuat Kertas.",
     "",
     " - Fustic Log juga akan memberimu Fustic.",
-    " - Brazilwood Log dan Logwood Log juga akan memberimu Haematoxylin.",
+    " - Brazilwood Log dan Logwood Log juga akan memberimu Haematoxylin."
   ],
   "quest.0480DF316ACF12DA.quest_subtitle": "Western Hemlock + Jungle",
   "quest.6255E2FE6DD4084A.quest_subtitle": "Holly + Alder",
@@ -71,7 +71,7 @@
     "",
     "Karena semua pack &6AllTheMods&r dilisensikan di bawah &eAll Rights Reserved&r, quest ini tidak diperbolehkan untuk digunakan dalam pack publik mana pun yang tidak dirilis oleh &6Tim AllTheMods&r tanpa izin eksplisit. ",
     "",
-    "Quest ini sengaja disembunyikan; jika kamu melihat ini, berarti kamu sedang dalam mode pengeditan.",
+    "Quest ini sengaja disembunyikan; jika kamu melihat ini, berarti kamu sedang dalam mode pengeditan."
   ],
   "quest.29FA0E9664935566.quest_subtitle": "Balsa + Cacao",
   "quest.7D7DC3C695CD7236.quest_subtitle": "Silver Lime + Spruce",
@@ -93,13 +93,13 @@
     "",
     "Untuk mendapatkan berbagai jenis pohon, kamu membutuhkan Daun yang Terpolinasi (Pollinated Leaves). Untuk mendapatkannya, kamu butuh Serbuk Sari (Pollen). Untuk serbuk sari, kamu butuh Lebah.",
     "",
-    "Lebah yang mengambil sari bunga di dekat pohon akan otomatis melakukan polinasi pada daun, atau kamu bisa menggunakan Pollen Sieve Upgrade di dalam sarang (Hive) untuk mendapatkan dan menggunakan serbuk sari sendiri! Ini, satu buat kamu gratis!",
+    "Lebah yang mengambil sari bunga di dekat pohon akan otomatis melakukan polinasi pada daun, atau kamu bisa menggunakan Pollen Sieve Upgrade di dalam sarang (Hive) untuk mendapatkan dan menggunakan serbuk sari sendiri! Ini, satu buat kamu gratis!"
   ],
   "quest.4C3B7BAEA653587B.quest_desc": [
-    "Bisa ditemukan di dalam peti di Piramida Gurun (Desert Pyramid).",
+    "Bisa ditemukan di dalam peti di Piramida Gurun (Desert Pyramid)."
   ],
   "quest.768C07D1B5EB1FEB.quest_desc": [
-    "Bisa ditemukan di dalam Pasir dan Kerikil Mencurigakan (Suspicious Sand/Gravel) di dalam Reruntuhan Laut Dingin (Cold Ocean Ruins).",
+    "Bisa ditemukan di dalam Pasir dan Kerikil Mencurigakan (Suspicious Sand/Gravel) di dalam Reruntuhan Laut Dingin (Cold Ocean Ruins)."
   ],
   "quest.5A84A64CB3D3E6F5.quest_subtitle": "White Willow + Oak/Birch/Silver Lime",
   "quest.3A79E24283523E58.quest_subtitle": "Spruce + Birch",
@@ -109,7 +109,7 @@
   "quest.3707C3EDA1C5A0B2.quest_subtitle": "Firecracker + Flickering Sun",
   "quest.768C07D1B5EB1FEB.quest_subtitle": "Blok Mencurigakan Reruntuhan Laut Dingin",
   "quest.543F00603790AD3E.quest_desc": [
-    "Log Stripper menguliti Batang Kayu (Log) secara otomatis menggunakan Kapak yang dimasukkan ke dalam mesin.",
+    "Log Stripper menguliti Batang Kayu (Log) secara otomatis menggunakan Kapak yang dimasukkan ke dalam mesin."
   ],
   "quest.3458F19FB41C7F0E.quest_subtitle": "Red Crepe Myrtle + Luck",
   "quest.257D8912FC58DB59.quest_subtitle": "Brazilwood + Mahogany",
@@ -117,7 +117,7 @@
   "quest.5FD88ED4937971D7.title": "Moonlight Magic Crepe Myrtle Sapling",
   "quest.2993EAB4850B7172.quest_subtitle": "White Willow + Cherry",
   "quest.289B30DAC960BFF2.quest_desc": [
-    "Bisa ditemukan di dalam peti di End City.",
+    "Bisa ditemukan di dalam peti di End City."
   ],
   "quest.4AEB4BF7624ABA0F.quest_subtitle": "Firecracker + Soul Tree",
   "task.79889CC26DCD7F19.title": "Polinasi Mandiri",
@@ -142,7 +142,7 @@
   "quest.0D888A4C5EF0073E.quest_subtitle": "Mahogany + Kapok",
   "quest.53BA0C64804ADD24.quest_subtitle": "Pomelo + Wild Cherry",
   "quest.22151D56616559CB.quest_desc": [
-    "Bisa ditemukan di dalam peti di Bangkai Kapal (Shipwreck).",
+    "Bisa ditemukan di dalam peti di Bangkai Kapal (Shipwreck)."
   ],
   "task.6609E5E7EDE6F92B.title": "Bibit Pohon",
   "quest.53BDD0459F7B1D60.quest_subtitle": "Coffea + Teak",
@@ -185,7 +185,7 @@
   "quest.74297A72584F5D7B.quest_subtitle": "Alder + Wild Cherry",
   "quest.4281BCDCE233F65B.quest_subtitle": "Peti Ancient City",
   "quest.4281BCDCE233F65B.quest_desc": [
-    "Bisa ditemukan di dalam peti di Ancient City.",
+    "Bisa ditemukan di dalam peti di Ancient City."
   ],
   "quest.37B805E875D82A8B.quest_subtitle": "Balsa + Teak",
   "quest.6DAECA44E28DA9BA.quest_subtitle": "Beech + Birch",
@@ -199,13 +199,13 @@
   "quest.0661E9669E639621.quest_desc": [
     "Beberapa bibit (sapling) tidak bisa diserbuksarikan. Bibit-bibit ini memiliki peluang acak untuk tumbuh menjadi pohon jenis lain.",
     "",
-    "Misalnya, jika kamu ingin mendapatkan &4Red Crepe Myrtle Sapling&r, pertama tumbuhkan dulu Purple Crepe Myrtle Sapling. Kamu akan memiliki peluang untuk mendapatkan &4Red Crepe Myrtle Tree&r dari sana.",
+    "Misalnya, jika kamu ingin mendapatkan &4Red Crepe Myrtle Sapling&r, pertama tumbuhkan dulu Purple Crepe Myrtle Sapling. Kamu akan memiliki peluang untuk mendapatkan &4Red Crepe Myrtle Tree&r dari sana."
   ],
   "quest.20DDAC076A2479A8.quest_subtitle": "Purple Spiral + Sparkle Cherry",
   "quest.70F7B018CD61E946.quest_subtitle": "Dark Oak + Jungle",
   "quest.0661E9669E639621.quest_subtitle": "Berkembang Biak Sendiri?",
   "quest.18A2F6BA778D96B1.quest_desc": [
-    "Bisa ditemukan di dalam peti di Bastion.",
+    "Bisa ditemukan di dalam peti di Bastion."
   ],
   "quest.3BD304D851F49EC0.quest_subtitle": "Elderberry + Silver Fir",
   "quest.543F00603790AD3E.quest_subtitle": "Tolong jangan lakukan itu",
@@ -217,5 +217,5 @@
   "task.0E7EAD7D7DF5E7C3.title": "Hak Cipta Dilindungi",
   "quest.76A0592F4C294545.title": "Penggergajian",
   "quest.5C26EBA2F58F28F1.quest_subtitle": "Red Delicious Apple + Cherry",
-  "quest.6497A255E427A5EB.quest_subtitle": "Balsam Fir + Bull Pine",
+  "quest.6497A255E427A5EB.quest_subtitle": "Balsam Fir + Bull Pine"
 }

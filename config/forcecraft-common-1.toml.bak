@@ -1,4 +1,0 @@
-#Torch settings
-[torch]
-	#Enable Time Torch [Default: true]
-	timeTorchEnabled = false

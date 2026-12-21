@@ -1,0 +1,13 @@
+name = "Dyenamics and Friends"
+filename = "dyenamicsandfriends-26.1.2-3.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c655533780f28e306f3f91f6759b7b742b8551fc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9919437
+project-id = 709617

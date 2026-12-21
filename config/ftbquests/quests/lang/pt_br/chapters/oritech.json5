@@ -1,6 +1,6 @@
 {
   "quest.418E0A23EC74F320.quest_desc": [
-    "Uma máquina importante para seus futuros empreendimentos.",
+    "Uma máquina importante para seus futuros empreendimentos."
   ],
   "quest.46EFCAE81C09368A.title": "Núcleos de Máquina",
   "quest.208F759905CF7744.quest_subtitle": "Sim, existem drones",
@@ -12,17 +12,17 @@
   "quest.1B2BD489D5173B40.quest_subtitle": "Muitas maneiras de obter isso",
   "quest.58819CE09A648A43.title": "Componentes Básicos de Construção",
   "quest.7032AC2B9066CC39.quest_desc": [
-    "Coloque-o em um slot de addon e você terá mais espaço para colocar seus addons.",
+    "Coloque-o em um slot de addon e você terá mais espaço para colocar seus addons."
   ],
   "quest.4EAD06B0B3AD7D6E.quest_subtitle": "Fragmenta minérios brutos",
   "quest.53D5A6F210DF199C.title": "Transferindo Energia",
   "quest.5932B5AD48F6AB74.quest_desc": [
-    "Use energia com um &5Acelerador de Tubo&r para impulsionar a velocidade de extração dos tubos &2Oritech&r.",
+    "Use energia com um &5Acelerador de Tubo&r para impulsionar a velocidade de extração dos tubos &2Oritech&r."
   ],
   "quest.55DCCC4035B8BB2A.quest_subtitle": "Misture netherita e platina",
   "quest.4A19FA0912FE38B5.title": "EM BREVE",
   "quest.175509632CBF8631.quest_desc": [
-    "Melhora o rendimento em todas as receitas de pulverização.",
+    "Melhora o rendimento em todas as receitas de pulverização."
   ],
   "quest.0C9F9196CA49FF8D.title": "O Início no Oritech",
   "quest.6134991F25B25B42.quest_subtitle": "Mais que um fabricante",
@@ -39,20 +39,20 @@
     "1. Eles podem transferir energia de uma maneira muito estilosa.",
     "2. Eles são usados para transformar materiais.",
     "3. Eles podem quebrar blocos.",
-    "4. Eles aceleram o crescimento de ametista.",
+    "4. Eles aceleram o crescimento de ametista."
   ],
   "quest.70FAD4013FA8A14A.quest_subtitle": "Aumente a velocidade de processamento",
   "quest.161EDD68FF1A7F1B.quest_subtitle": "Funciona com lava",
   "quest.5E9AF8BB2C67DCCE.quest_subtitle": "Muitas maneiras de transportar líquidos",
   "quest.0EC0F93FA4B4BE49.quest_desc": [
-    "Esta máquina só pode ser energizada por &5Lasers Endéricos&r. Usada para fabricar itens de alto valor.",
+    "Esta máquina só pode ser energizada por &5Lasers Endéricos&r. Usada para fabricar itens de alto valor."
   ],
   "task.7C85CBE79E91F28B.title": "Addons",
   "quest.1D9A00C81C2A97F0.quest_subtitle": "Decepcionante",
   "quest.6539582429A70EE8.quest_subtitle": "Oritech pode usar energia gerada pela maioria das fontes neste pacote",
   "quest.1F139091C1B4E50B.quest_subtitle": "Um circuito normal",
   "quest.3DD27DED791C6A0B.quest_desc": [
-    "Para processar minérios usando &5Oritech&r, você precisa usar uma &aCentrífuga&r com um &6Complemento de Fluido&r e um &aPulverizador&r ou &6Forja de Fragmentos&r.",
+    "Para processar minérios usando &5Oritech&r, você precisa usar uma &aCentrífuga&r com um &6Complemento de Fluido&r e um &aPulverizador&r ou &6Forja de Fragmentos&r."
   ],
   "quest.418E0A23EC74F320.quest_subtitle": "Você gira minha cabeça...",
   "task.3CC9C741B461AD4B.title": "Grumos",
@@ -61,7 +61,7 @@
   "quest.7D2F41DD9774DDA7.title": "Transportando itens",
   "quest.5F8363EC8F4499B6.quest_subtitle": "Fazendo ligas",
   "quest.6134991F25B25B42.quest_desc": [
-    "&lMontadoras&r não apenas permitem que você fabrique &aitens mais novos&r, mas também melhoram o rendimento de alguns outros itens.",
+    "&lMontadoras&r não apenas permitem que você fabrique &aitens mais novos&r, mas também melhoram o rendimento de alguns outros itens."
   ],
   "quest.0C9F9196CA49FF8D.quest_subtitle": "Encontre minério de níquel para começar sua jornada",
   "quest.4ED29ACF4A699E1B.quest_subtitle": "É 'mais melhor'",
@@ -71,7 +71,7 @@
   "quest.5189D72ED3808DC6.quest_desc": [
     "&aShift + botão direito&r com seu designador de alvo no agregado de ametista e então &aShift + botão direito&r no laser para definir o alvo.",
     "",
-    "Esses pequenos cristais fazem mais do que apenas parecer bonitos. Eles podem armazenar energia e são usados para fazer máquinas mais complexas.",
+    "Esses pequenos cristais fazem mais do que apenas parecer bonitos. Eles podem armazenar energia e são usados para fazer máquinas mais complexas."
   ],
   "quest.5932B5AD48F6AB74.quest_subtitle": "Torna-os mais rápidos",
   "quest.7937DE650CABC1FF.quest_subtitle": "Funciona com combustível de fornalha",
@@ -88,7 +88,7 @@
     "",
     "&l&o&nNota&r",
     "",
-    "Atualmente, algumas receitas que produzem pós ou pepitas estão quebradas.",
+    "Atualmente, algumas receitas que produzem pós ou pepitas estão quebradas."
   ],
   "quest.124CD4B8876B81F6.quest_subtitle": "Armazene a energia que você gera",
   "quest.1630CFBFB562C43B.quest_subtitle": "Use combustível líquido para gerar energia",
@@ -105,7 +105,7 @@
     "",
     "{image:atm:textures/questpics/oritech/ori-addon-slot.png width:50 height:100 align:left}",
     "",
-    "Addons também adicionam funcionalidades extras às máquinas. Às vezes, você precisará adicionar addons específicos para permitir que receitas funcionem",
+    "Addons também adicionam funcionalidades extras às máquinas. Às vezes, você precisará adicionar addons específicos para permitir que receitas funcionem"
   ],
   "quest.4F89C04CEBF812F9.title": "Barras",
   "quest.1DBF1D4061518B0B.title": "Refinando Minérios",
@@ -119,15 +119,15 @@
     "",
     "Para usar portos de drone, coloque 2 deles e &aShift + clique direito&r com seu &5designador de alvo&r em um deles para armazenar sua localização. Abra a interface do segundo e coloque seu &5designador de alvo&r nele.",
     "",
-    "Agora, quando o porto de drones onde você colocou o &5designador de alvo&r tiver itens, ele lançará um drone para transportá-los. ",
+    "Agora, quando o porto de drones onde você colocou o &5designador de alvo&r tiver itens, ele lançará um drone para transportá-los. "
   ],
   "quest.46EFCAE81C09368A.quest_desc": [
     "Núcleos de máquina formam a base do &9Oritech&r. Clique com o botão direito nas máquinas com núcleos de máquina para construí-las.",
     "",
-    "Eles não afetam a velocidade ou eficiência das máquinas diretamente, apenas o número de modificadores.",
+    "Eles não afetam a velocidade ou eficiência das máquinas diretamente, apenas o número de modificadores."
   ],
   "quest.50243E5CF1B156ED.quest_desc": [
-    "Para obter &5Pó de Plutônio&r, você deve fragmentar &aUrânio Bruto&r na Forja de Fragmentos para adquirir &5Pó de Plutônio Pequeno&r ou disparar um &5Laser Endérico&r em um &aCristal de Uranita&r.",
+    "Para obter &5Pó de Plutônio&r, você deve fragmentar &aUrânio Bruto&r na Forja de Fragmentos para adquirir &5Pó de Plutônio Pequeno&r ou disparar um &5Laser Endérico&r em um &aCristal de Uranita&r."
   ],
   "quest.310FA9380CB3E0BB.quest_subtitle": "Permite a adição de fluidos à centrífuga",
   "quest.49D03933633D6A45.quest_subtitle": "É IA",
@@ -138,5 +138,5 @@
   "quest.5189D72ED3808DC6.quest_subtitle": "Carregue a ametista com o laser",
   "quest.01C0DC225CB25A0C.quest_subtitle": "O Complemento de Caçador permite que o laser mire em criaturas",
   "quest.124CD4B8876B81F6.title": "Armazenando Energia",
-  "quest.2A69272FD3C57924.quest_subtitle": "Um pouco melhor",
+  "quest.2A69272FD3C57924.quest_subtitle": "Um pouco melhor"
 }

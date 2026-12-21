@@ -1,0 +1,13 @@
+name = "Dyenamics"
+filename = "dyenamics-26.1.2-3.5.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6ffb1b6984777796e16a7531f5acf92673fed7f5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9012945
+project-id = 509276

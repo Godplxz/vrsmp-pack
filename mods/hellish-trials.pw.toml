@@ -1,0 +1,13 @@
+name = "Nether Trials & Chambers"
+filename = "HellishTrials-neoforge-1.0.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fb4d41416567e5bc207f5b1c8881c10cc4dda82d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9166839
+project-id = 1414295

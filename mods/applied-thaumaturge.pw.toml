@@ -1,0 +1,13 @@
+name = "Applied Thaumaturge"
+filename = "appliedthaumaturge-1.2.1-BETA.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "06ab18231ea0239e5553b34f933631924202bd9b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9979852
+project-id = 1718689

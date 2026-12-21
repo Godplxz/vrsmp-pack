@@ -5,7 +5,7 @@
     "",
     "Como todos los packs de &6AllTheMods&r están licenciados bajo &eTodos los Derechos Reservados&r, esta Misión no puede ser utilizada en ningún pack público no lanzado por el &6Equipo de AllTheMods&r sin permiso explícito. ",
     "",
-    "Esta misión está intencionalmente oculta, si estás viendo esto, estás en modo edición.",
+    "Esta misión está intencionalmente oculta, si estás viendo esto, estás en modo edición."
   ],
   "task.363BADA865C39474.title": "TodosLosDerechosReservados",
   "task.59F0226D83026397.title": "TodosLosDerechosReservados",
@@ -22,7 +22,7 @@
     "",
     "Cuando el Reactor tenga daño crítico, activará el Adaptador inferior, lo que hará que la redstone reciba una señal, que luego activa el Pistón y empuja hacia arriba la Grava/Arena. Esto activará el Observador, que luego apaga el Reactor.",
     "",
-    "{image:atm:textures/questpics/mek/example_circuit.png width:200 height:250 align:1}",
+    "{image:atm:textures/questpics/mek/example_circuit.png width:200 height:250 align:1}"
   ],
-  "quest.7B0764DDE94E73D0.title": "Ejemplo de Interruptor de Circuito",
+  "quest.7B0764DDE94E73D0.title": "Ejemplo de Interruptor de Circuito"
 }

@@ -55,7 +55,7 @@
 #Time settings
 [time]
 	#Enable Time Torch infusing [Default: true]
-	timeTorchEnabled = true
+	timeTorchEnabled = false
 	#Enable Time Rod infusing [Default: true]
 	timeRodEnabled = true
 	#Enable Time Weapon infusing [Default: true]

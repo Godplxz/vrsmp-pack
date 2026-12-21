@@ -24,7 +24,7 @@
   "quest.0B70D40FA951E13B.quest_subtitle": "참나무 + 자작나무",
   "quest.15FF9D19FBC873CF.quest_subtitle": "자두 + 복숭아",
   "quest.76A0592F4C294545.quest_desc": [
-    "제재소는 통나무를 톱밥으로 자르고 제작하는 것보다 더 많은 판자를 만듭니다. 톱밥은 종이를 만드는 데 사용할 수 있습니다.\\\\n\\\\n - 푸스틱 통나무는 푸스틱도 제공합니다.\\\\n - 브라질우드 통나무와 로그우드 통나무는 헤마톡실린도 제공합니다.",
+    "제재소는 통나무를 톱밥으로 자르고 제작하는 것보다 더 많은 판자를 만듭니다. 톱밥은 종이를 만드는 데 사용할 수 있습니다.\\\\n\\\\n - 푸스틱 통나무는 푸스틱도 제공합니다.\\\\n - 브라질우드 통나무와 로그우드 통나무는 헤마톡실린도 제공합니다."
   ],
   "quest.0480DF316ACF12DA.quest_subtitle": "미국개잎갈나무 + 정글",
   "quest.1322907FDFF08ADA.quest_subtitle": "호두 + 야생 벚나무/은색 연두색",
@@ -38,7 +38,7 @@
   "quest.0D888A4C5EF0073E.quest_subtitle": "마호가니 + 카폭",
   "quest.53BA0C64804ADD24.quest_subtitle": "포멜로 + 야생 벚나무",
   "quest.22151D56616559CB.quest_desc": [
-    "이것들은 난파선 내부의 상자에서 찾을 수 있습니다.",
+    "이것들은 난파선 내부의 상자에서 찾을 수 있습니다."
   ],
   "quest.7DA48EDCF28DBE03.quest_subtitle": "은행나무 + 개암나무",
   "task.6609E5E7EDE6F92B.title": "묘목",
@@ -126,7 +126,7 @@
   "quest.054F3A0499F8A0D8.quest_subtitle": "달콤한 밤 + 카포아주",
   "quest.08DB91D079C5B715.quest_subtitle": "붉은 단풍나무 + 마호가니",
   "quest.25D8BE0280B6E7F1.quest_desc": [
-    "이 퀘스트는 &6AllTheMods Staff&r 또는 AllTheMods 모드팩에서 사용하기 위해 &2커뮤니티 기여자&r가 작성했습니다. \\\\n\\\\n모든 &6AllTheMods&r 팩은 &eAll Rights Reserved&r에 따라 라이선스가 부여되므로, 이 퀘스트는 &6AllTheMods Team&r에서 명시적인 허가 없이 출시되지 않은 공개 팩에서 사용할 수 없습니다.\\\\n\\\\n이 퀘스트는 의도적으로 숨겨져 있습니다. 이 메시지가 보인다면 편집 모드에 있는 것입니다.",
+    "이 퀘스트는 &6AllTheMods Staff&r 또는 AllTheMods 모드팩에서 사용하기 위해 &2커뮤니티 기여자&r가 작성했습니다. \\\\n\\\\n모든 &6AllTheMods&r 팩은 &eAll Rights Reserved&r에 따라 라이선스가 부여되므로, 이 퀘스트는 &6AllTheMods Team&r에서 명시적인 허가 없이 출시되지 않은 공개 팩에서 사용할 수 없습니다.\\\\n\\\\n이 퀘스트는 의도적으로 숨겨져 있습니다. 이 메시지가 보인다면 편집 모드에 있는 것입니다."
   ],
   "quest.29FA0E9664935566.quest_subtitle": "발사 + 카카오",
   "quest.74297A72584F5D7B.quest_subtitle": "오리나무 + 야생 벚나무",
@@ -134,7 +134,7 @@
   "quest.4281BCDCE233F65B.quest_subtitle": "고대 도시 상자",
   "quest.06EA86F9F6C9DECF.quest_subtitle": "자두 + 복숭아",
   "quest.4281BCDCE233F65B.quest_desc": [
-    "이것들은 고대 도시 내부의 상자에서 찾을 수 있습니다.",
+    "이것들은 고대 도시 내부의 상자에서 찾을 수 있습니다."
   ],
   "quest.1A09AF508EFAE0EC.quest_subtitle": "시트론 + 키 라임",
   "quest.0BD908937BC6E97B.quest_subtitle": "카폭 + 로즈우드",
@@ -157,18 +157,18 @@
   "quest.25F4D4A723B298A4.quest_subtitle": "레드 딜리셔스 사과 + 자작나무",
   "quest.052BE1D845794702.quest_subtitle": "티크 + 아카시아",
   "quest.5577F49A93ADB19C.quest_desc": [
-    "&l프로덕티브 트리&r는 &l프로덕티브 비&r의 자매 모드입니다.\\\\n\\\\n다양한 나무를 얻으려면 수분된 잎이 필요합니다. 수분된 잎을 얻으려면 꽃가루가 필요합니다. 꽃가루를 얻으려면 벌이 필요합니다.\\\\n\\\\n나무 근처에서 꽃을 피우는 벌은 자동으로 잎을 수분시키거나, 벌집에서 꽃가루 체 업그레이드를 사용하여 직접 꽃가루를 얻고 사용할 수도 있습니다! 자, 하나 드릴게요!",
+    "&l프로덕티브 트리&r는 &l프로덕티브 비&r의 자매 모드입니다.\\\\n\\\\n다양한 나무를 얻으려면 수분된 잎이 필요합니다. 수분된 잎을 얻으려면 꽃가루가 필요합니다. 꽃가루를 얻으려면 벌이 필요합니다.\\\\n\\\\n나무 근처에서 꽃을 피우는 벌은 자동으로 잎을 수분시키거나, 벌집에서 꽃가루 체 업그레이드를 사용하여 직접 꽃가루를 얻고 사용할 수도 있습니다! 자, 하나 드릴게요!"
   ],
   "quest.4C3B7BAEA653587B.quest_desc": [
-    "이것들은 사막 피라미드 내부의 상자에서 찾을 수 있습니다.",
+    "이것들은 사막 피라미드 내부의 상자에서 찾을 수 있습니다."
   ],
   "quest.768C07D1B5EB1FEB.quest_desc": [
-    "이것들은 차가운 바다 폐허 내부의 수상한 모래와 자갈에서 찾을 수 있습니다.",
+    "이것들은 차가운 바다 폐허 내부의 수상한 모래와 자갈에서 찾을 수 있습니다."
   ],
   "quest.45D1FFB263CD722D.quest_subtitle": "티크 + 정향",
   "quest.5A84A64CB3D3E6F5.quest_subtitle": "하얀색 버드나무 + 참나무/자작나무/은빛 연두색",
   "quest.0661E9669E639621.quest_desc": [
-    "일부 묘목은 수분될 수 없습니다. 이러한 묘목은 다른 나무로 자랄 확률이 무작위로 주어집니다.\\\\n\\\\n예를 들어 &4붉은 배롱나무 묘목&r을 얻고 싶다면 먼저 보라색 배롱나무 묘목을 키우세요. 그러면 &4붉은 배롱나무&r를 얻을 기회가 생깁니다.",
+    "일부 묘목은 수분될 수 없습니다. 이러한 묘목은 다른 나무로 자랄 확률이 무작위로 주어집니다.\\\\n\\\\n예를 들어 &4붉은 배롱나무 묘목&r을 얻고 싶다면 먼저 보라색 배롱나무 묘목을 키우세요. 그러면 &4붉은 배롱나무&r를 얻을 기회가 생깁니다."
   ],
   "quest.3A79E24283523E58.quest_subtitle": "가문비나무 + 자작나무",
   "quest.799CC9FEEDE471B1.quest_subtitle": "망고 + 스타 아니스",
@@ -177,7 +177,7 @@
   "quest.70F7B018CD61E946.quest_subtitle": "짙은 참나무 + 정글",
   "quest.0661E9669E639621.quest_subtitle": "자가 번식?",
   "quest.18A2F6BA778D96B1.quest_desc": [
-    "이것들은 보루 내부의 상자에서 찾을 수 있습니다.",
+    "이것들은 보루 내부의 상자에서 찾을 수 있습니다."
   ],
   "quest.396E7A2078F2CBC5.quest_subtitle": "재 + 화이트빔",
   "quest.3BD304D851F49EC0.quest_subtitle": "엘더베리 + 은 전나무",
@@ -189,7 +189,7 @@
   "quest.3707C3EDA1C5A0B2.quest_subtitle": "폭죽 + 깜박이는 태양",
   "quest.768C07D1B5EB1FEB.quest_subtitle": "차가운 바다 유적 수상한 블록",
   "quest.543F00603790AD3E.quest_desc": [
-    "(통나무) 벗기개는 기계에 넣은 도끼를 사용하여 통나무를 자동으로 벗겨냅니다.",
+    "(통나무) 벗기개는 기계에 넣은 도끼를 사용하여 통나무를 자동으로 벗겨냅니다."
   ],
   "quest.3458F19FB41C7F0E.quest_subtitle": "붉은 배롱나무 + 행운",
   "quest.10162AD188CB3327.quest_subtitle": "자두 + 레드 딜리셔스 사과",
@@ -199,10 +199,10 @@
   "task.0E7EAD7D7DF5E7C3.title": "AllRightsReserved",
   "quest.2993EAB4850B7172.quest_subtitle": "하얀색 버드나무 + 벚나무",
   "quest.289B30DAC960BFF2.quest_desc": [
-    "이것들은 엔드 시티 내부의 상자에서 찾을 수 있습니다.",
+    "이것들은 엔드 시티 내부의 상자에서 찾을 수 있습니다."
   ],
   "quest.76A0592F4C294545.title": "제재",
   "quest.4AEB4BF7624ABA0F.quest_subtitle": "폭죽 + 영혼 나무",
   "quest.5C26EBA2F58F28F1.quest_subtitle": "레드 딜리셔스 사과 + 벚나무",
-  "quest.6497A255E427A5EB.quest_subtitle": "발삼 전나무 + 황소 소나무",
+  "quest.6497A255E427A5EB.quest_subtitle": "발삼 전나무 + 황소 소나무"
 }

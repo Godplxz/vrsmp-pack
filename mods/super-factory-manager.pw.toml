@@ -1,0 +1,13 @@
+name = "Super Factory Manager MC26.1.2 v4.34.0"
+filename = "Super Factory Manager (SFM)-MC26.1.2-4.34.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/aecUorJQ/versions/tAxE7U7F/Super%20Factory%20Manager%20%28SFM%29-MC26.1.2-4.34.0.jar"
+hash-format = "sha512"
+hash = "515afb9933f97610c884608cb512f7d7cc451265e46345960f727370f272b9b630fccb83e1171f09a8b5c51fc78abbe3edf4478905c4c8b3420feca590fd18bd"
+
+[update]
+[update.modrinth]
+mod-id = "aecUorJQ"
+version = "tAxE7U7F"

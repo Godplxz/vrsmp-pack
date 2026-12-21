@@ -2230,12 +2230,8 @@
           id: "427C079B92F20671",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "rootsclassic:engraved_blade",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "rootsclassic:engraved_blade",
-              "ftbquests:missing_item_count": 1,
-            },
           },
         },
       ],

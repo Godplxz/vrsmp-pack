@@ -1,0 +1,13 @@
+name = "Chisel-26.1.2.22"
+filename = "chisel-26.1.2.22.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/GOQwOWlB/versions/pXxNi9H5/chisel-26.1.2.22.jar"
+hash-format = "sha512"
+hash = "282199c41062a0242fc15be48d94d03747dfdc4431a0f10a1b99be0aef9258538498d9e679222edd5f96740cdaa6d3c9b423f38043ac54f299ff32aefbd0c169"
+
+[update]
+[update.modrinth]
+mod-id = "GOQwOWlB"
+version = "pXxNi9H5"

@@ -590,12 +590,8 @@
           id: "5D3951C458EB1B00",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "reliquary:pedestals/passive/red_passive_pedestal",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "reliquary:pedestals/passive/red_passive_pedestal",
-              "ftbquests:missing_item_count": 1,
-            },
           },
         },
         {

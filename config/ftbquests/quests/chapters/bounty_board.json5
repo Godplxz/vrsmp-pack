@@ -469,12 +469,8 @@
           id: "4EBAA7B79E209573",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "reliquary:zombie_heart",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "reliquary:zombie_heart",
-              "ftbquests:missing_item_count": 1,
-            },
           },
           count: 3,
         },
@@ -506,12 +502,8 @@
           id: "336B4ED178536BCF",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "reliquary:zombie_heart",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "reliquary:zombie_heart",
-              "ftbquests:missing_item_count": 1,
-            },
           },
           count: 10,
         },
@@ -551,12 +543,8 @@
           id: "4F44BBAB46CB9770",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "reliquary:zombie_heart",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "reliquary:zombie_heart",
-              "ftbquests:missing_item_count": 1,
-            },
           },
           count: 30,
         },
@@ -588,12 +576,8 @@
           id: "388BC41A90D9F36E",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "reliquary:rib_bone",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "reliquary:rib_bone",
-              "ftbquests:missing_item_count": 1,
-            },
           },
           count: 3,
         },
@@ -625,12 +609,8 @@
           id: "66CB7C768D28CD55",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "reliquary:rib_bone",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "reliquary:rib_bone",
-              "ftbquests:missing_item_count": 1,
-            },
           },
           count: 10,
         },
@@ -670,12 +650,8 @@
           id: "272C93B6B0A199A4",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "reliquary:rib_bone",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "reliquary:rib_bone",
-              "ftbquests:missing_item_count": 1,
-            },
           },
           count: 30,
         },
@@ -739,12 +715,8 @@
           id: "1DD984A689AC21F1",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "reliquary:chelicerae",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "reliquary:chelicerae",
-              "ftbquests:missing_item_count": 1,
-            },
           },
           count: 3,
         },
@@ -776,12 +748,8 @@
           id: "3789CAE559DC880C",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "reliquary:chelicerae",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "reliquary:chelicerae",
-              "ftbquests:missing_item_count": 1,
-            },
           },
           count: 10,
         },
@@ -821,12 +789,8 @@
           id: "6058306D0855ECE4",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "reliquary:chelicerae",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "reliquary:chelicerae",
-              "ftbquests:missing_item_count": 1,
-            },
           },
           count: 30,
         },
@@ -858,12 +822,8 @@
           id: "6728C7BAF444FB7D",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "reliquary:catalyzing_gland",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "reliquary:catalyzing_gland",
-              "ftbquests:missing_item_count": 1,
-            },
           },
           count: 3,
         },
@@ -895,12 +855,8 @@
           id: "08A9B0090B5E3C1A",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "reliquary:catalyzing_gland",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "reliquary:catalyzing_gland",
-              "ftbquests:missing_item_count": 1,
-            },
           },
           count: 10,
         },
@@ -940,12 +896,8 @@
           id: "01D4CBCBA8864FAC",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "reliquary:catalyzing_gland",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "reliquary:catalyzing_gland",
-              "ftbquests:missing_item_count": 1,
-            },
           },
           count: 30,
         },
@@ -1083,12 +1035,8 @@
           id: "79E8736D4C949402",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "reliquary:molten_core",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "reliquary:molten_core",
-              "ftbquests:missing_item_count": 1,
-            },
           },
           count: 3,
         },
@@ -1120,12 +1068,8 @@
           id: "6216DD4A68C3E437",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "reliquary:molten_core",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "reliquary:molten_core",
-              "ftbquests:missing_item_count": 1,
-            },
           },
           count: 10,
         },
@@ -1165,12 +1109,8 @@
           id: "12DFFBAFBFE64008",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "reliquary:molten_core",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "reliquary:molten_core",
-              "ftbquests:missing_item_count": 1,
-            },
           },
           count: 30,
         },
@@ -1202,12 +1142,8 @@
           id: "7782828506CF6D0D",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "reliquary:withered_rib",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "reliquary:withered_rib",
-              "ftbquests:missing_item_count": 1,
-            },
           },
           count: 3,
         },
@@ -1239,12 +1175,8 @@
           id: "1FD678ECA503082A",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "reliquary:withered_rib",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "reliquary:withered_rib",
-              "ftbquests:missing_item_count": 1,
-            },
           },
           count: 10,
         },
@@ -1284,12 +1216,8 @@
           id: "293605E2C6699B89",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "reliquary:withered_rib",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "reliquary:withered_rib",
-              "ftbquests:missing_item_count": 1,
-            },
           },
           count: 30,
         },
@@ -1321,12 +1249,8 @@
           id: "141D6256B3FB3705",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "reliquary:nebulous_heart",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "reliquary:nebulous_heart",
-              "ftbquests:missing_item_count": 1,
-            },
           },
           count: 3,
         },
@@ -1358,12 +1282,8 @@
           id: "26DF378B9435CE06",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "reliquary:nebulous_heart",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "reliquary:nebulous_heart",
-              "ftbquests:missing_item_count": 1,
-            },
           },
           count: 10,
         },
@@ -1403,12 +1323,8 @@
           id: "6F55102F813E82E9",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "reliquary:nebulous_heart",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "reliquary:nebulous_heart",
-              "ftbquests:missing_item_count": 1,
-            },
           },
           count: 30,
         },
@@ -1472,12 +1388,8 @@
           id: "5DA7A3EC2B3EAB26",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "reliquary:slime_pearl",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "reliquary:slime_pearl",
-              "ftbquests:missing_item_count": 1,
-            },
           },
           count: 3,
         },
@@ -1509,12 +1421,8 @@
           id: "649E8B564BC510F8",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "reliquary:slime_pearl",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "reliquary:slime_pearl",
-              "ftbquests:missing_item_count": 1,
-            },
           },
           count: 10,
         },
@@ -1554,12 +1462,8 @@
           id: "49D3D9014CDD6A1D",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "reliquary:slime_pearl",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "reliquary:slime_pearl",
-              "ftbquests:missing_item_count": 1,
-            },
           },
           count: 30,
         },

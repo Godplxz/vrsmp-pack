@@ -3395,48 +3395,32 @@
           id: "5FB19785080A4904",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "rootsclassic:sylvan_hood",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "rootsclassic:sylvan_hood",
-              "ftbquests:missing_item_count": 1,
-            },
           },
         },
         {
           id: "2D2427E7A590734F",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "rootsclassic:sylvan_robe",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "rootsclassic:sylvan_robe",
-              "ftbquests:missing_item_count": 1,
-            },
           },
         },
         {
           id: "557BE9E399731173",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "rootsclassic:sylvan_tunic",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "rootsclassic:sylvan_tunic",
-              "ftbquests:missing_item_count": 1,
-            },
           },
         },
         {
           id: "022599B0FF8D1597",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "rootsclassic:sylvan_boots",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "rootsclassic:sylvan_boots",
-              "ftbquests:missing_item_count": 1,
-            },
           },
         },
       ],
@@ -3462,48 +3446,32 @@
           id: "3698FCC4A3A87382",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "rootsclassic:wildwood_mask",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "rootsclassic:wildwood_mask",
-              "ftbquests:missing_item_count": 1,
-            },
           },
         },
         {
           id: "7170D3B3A46FAC4D",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "rootsclassic:wildwood_plate",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "rootsclassic:wildwood_plate",
-              "ftbquests:missing_item_count": 1,
-            },
           },
         },
         {
           id: "419052A580B4D089",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "rootsclassic:wildwood_leggings",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "rootsclassic:wildwood_leggings",
-              "ftbquests:missing_item_count": 1,
-            },
           },
         },
         {
           id: "5B34C5665F2858A6",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "rootsclassic:wildwood_boots",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "rootsclassic:wildwood_boots",
-              "ftbquests:missing_item_count": 1,
-            },
           },
         },
       ],

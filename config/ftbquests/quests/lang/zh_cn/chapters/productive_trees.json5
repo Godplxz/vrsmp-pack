@@ -12,7 +12,7 @@
     "锯木厂将原木切割成锯末和比通过合成获得更多的木板。锯末可以用来制作纸张。",
     "",
     " - 染料木原木还会给你染料木。",
-    " - 巴西木原木和木原木还会给你血黄素。",
+    " - 巴西木原木和木原木还会给你血黄素。"
   ],
   "quest.0480DF316ACF12DA.quest_subtitle": "西黄杉 + 丛林木",
   "quest.6255E2FE6DD4084A.quest_subtitle": "冬青 + 赤杨",
@@ -71,7 +71,7 @@
     "",
     "由于所有 &6AllTheMods&r 包都采用 &e保留所有权利&r 许可，此任务不得在未经 &6AllTheMods 团队&r 明确许可的情况下用于任何非 AllTheMods 团队发布的公共包。",
     "",
-    "此任务故意隐藏，如果你看到此任务，说明你正在编辑模式。",
+    "此任务故意隐藏，如果你看到此任务，说明你正在编辑模式。"
   ],
   "quest.29FA0E9664935566.quest_subtitle": "轻木 + 可可",
   "quest.7D7DC3C695CD7236.quest_subtitle": "银桦 + 云杉",
@@ -93,13 +93,13 @@
     "",
     "为了获得不同的树木，你需要授粉树叶。要获得授粉树叶，你需要花粉。要获得花粉，你需要蜜蜂。",
     "",
-    "在树木附近开花的蜜蜂会自动授粉树叶，或者你可以在蜂巢中使用花粉筛升级来获取和使用花粉！祝你好运！",
+    "在树木附近开花的蜜蜂会自动授粉树叶，或者你可以在蜂巢中使用花粉筛升级来获取和使用花粉！祝你好运！"
   ],
   "quest.4C3B7BAEA653587B.quest_desc": [
-    "这些可以在沙漠金字塔内的箱子中找到。",
+    "这些可以在沙漠金字塔内的箱子中找到。"
   ],
   "quest.768C07D1B5EB1FEB.quest_desc": [
-    "这些可以在寒带海底废墟中的可疑沙和砾石中找到。",
+    "这些可以在寒带海底废墟中的可疑沙和砾石中找到。"
   ],
   "quest.5A84A64CB3D3E6F5.quest_subtitle": "白柳 + 橡木/白桦/银桦",
   "quest.3A79E24283523E58.quest_subtitle": "云杉 + 白桦",
@@ -109,7 +109,7 @@
   "quest.3707C3EDA1C5A0B2.quest_subtitle": "烟花树 + 闪烁太阳",
   "quest.768C07D1B5EB1FEB.quest_subtitle": "寒带海底废墟可疑方块",
   "quest.543F00603790AD3E.quest_desc": [
-    "(原木) 去皮机使用放入机器中的斧头自动去皮原木。",
+    "(原木) 去皮机使用放入机器中的斧头自动去皮原木。"
   ],
   "quest.3458F19FB41C7F0E.quest_subtitle": "红木棉 + 运气",
   "quest.257D8912FC58DB59.quest_subtitle": "巴西木 + 桃花心木",
@@ -117,7 +117,7 @@
   "quest.5FD88ED4937971D7.title": "月光魔力木棉树苗",
   "quest.2993EAB4850B7172.quest_subtitle": "白柳木 + 樱桃",
   "quest.289B30DAC960BFF2.quest_desc": [
-    "这些可以在末地城中找到的箱子中获得。",
+    "这些可以在末地城中找到的箱子中获得。"
   ],
   "quest.4AEB4BF7624ABA0F.quest_subtitle": "烟火四射 + 灵魂树",
   "task.79889CC26DCD7F19.title": "自花授粉",
@@ -142,7 +142,7 @@
   "quest.0D888A4C5EF0073E.quest_subtitle": "桃花心木 + 木棉木",
   "quest.53BA0C64804ADD24.quest_subtitle": "芒果 + 野生樱桃",
   "quest.22151D56616559CB.quest_desc": [
-    "这些可以在沉船中找到的箱子中获得。",
+    "这些可以在沉船中找到的箱子中获得。"
   ],
   "task.6609E5E7EDE6F92B.title": "树苗",
   "quest.53BDD0459F7B1D60.quest_subtitle": "咖啡 + 檀木",
@@ -185,7 +185,7 @@
   "quest.74297A72584F5D7B.quest_subtitle": "赤杨 + 野生樱桃",
   "quest.4281BCDCE233F65B.quest_subtitle": "古代城市箱子",
   "quest.4281BCDCE233F65B.quest_desc": [
-    "这些可以在古代城市中找到的箱子中获得。",
+    "这些可以在古代城市中找到的箱子中获得。"
   ],
   "quest.37B805E875D82A8B.quest_subtitle": "轻木 + 柚木",
   "quest.6DAECA44E28DA9BA.quest_subtitle": "山毛榉 + 白桦",
@@ -199,13 +199,13 @@
   "quest.0661E9669E639621.quest_desc": [
     "一些树苗无法被授粉。这些树苗有随机概率成长为另一种树。",
     "",
-    "例如，如果你想要获得一个 &4红木棉树苗&r，首先种植一个紫木棉树苗。你将有机会从该树苗获得一个 &4红木棉树&r。",
+    "例如，如果你想要获得一个 &4红木棉树苗&r，首先种植一个紫木棉树苗。你将有机会从该树苗获得一个 &4红木棉树&r。"
   ],
   "quest.20DDAC076A2479A8.quest_subtitle": "紫螺旋 + 闪光樱桃",
   "quest.70F7B018CD61E946.quest_subtitle": "深色橡木 + 丛林木",
   "quest.0661E9669E639621.quest_subtitle": "自我繁殖？",
   "quest.18A2F6BA778D96B1.quest_desc": [
-    "这些可以在堡垒遗迹中找到的箱子中获得。",
+    "这些可以在堡垒遗迹中找到的箱子中获得。"
   ],
   "quest.3BD304D851F49EC0.quest_subtitle": "接骨木 + 银冷杉",
   "quest.543F00603790AD3E.quest_subtitle": "请不要",
@@ -217,5 +217,5 @@
   "task.0E7EAD7D7DF5E7C3.title": "保留所有权利",
   "quest.76A0592F4C294545.title": "锯削",
   "quest.5C26EBA2F58F28F1.quest_subtitle": "红苹果 + 樱桃",
-  "quest.6497A255E427A5EB.quest_subtitle": "香脂冷杉 + 牛松",
+  "quest.6497A255E427A5EB.quest_subtitle": "香脂冷杉 + 牛松"
 }

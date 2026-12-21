@@ -1,8 +1,8 @@
 {
   "index": [
     "allthemodium/forbidden_arcanus/hephaestus_forge/ritual/alloy_axe.json",
-    //"allthemodium/forbidden_arcanus/hephaestus_forge/ritual/alloy_paxel.json",
-    //"allthemodium/forbidden_arcanus/hephaestus_forge/ritual/alloy_pick.json",
+    "allthemodium/forbidden_arcanus/hephaestus_forge/ritual/alloy_paxel.json",
+    "allthemodium/forbidden_arcanus/hephaestus_forge/ritual/alloy_pick.json",
     "allthemodium/forbidden_arcanus/hephaestus_forge/ritual/alloy_shovel.json",
     "allthemodium/forbidden_arcanus/hephaestus_forge/ritual/alloy_sword.json",
     "allthemodium/loot_table/chest/generic_loot.json",
@@ -144,7 +144,7 @@
     "iceandfire/tags/worldgen/biome/structure_gen/mausoleum.json",
     "iceandfire/tags/worldgen/biome/structure_gen/myrmex_hive_desert.json",
     "iceandfire/tags/worldgen/biome/structure_gen/myrmex_hive_jungle.json",
-    "iceandfire/tags/worldgen/biome/structure_gen/no_graveyard.json",
+    //"iceandfire/tags/worldgen/biome/structure_gen/no_graveyard.json",
     "iceandfire/tags/worldgen/biome/structure_gen/pixie_village.json",
     "iceandfire/tags/worldgen/biome/structure_gen/siren_island.json",
     "immersiveengineering/recipe/arc_recycling_list.json",

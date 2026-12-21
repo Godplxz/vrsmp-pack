@@ -1,0 +1,13 @@
+name = "Pipe Connector 0.6.12"
+filename = "pipe_connector-neoforge-0.6.12.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XrnRgQJw/versions/jFZX7416/pipe_connector-neoforge-0.6.12.jar"
+hash-format = "sha512"
+hash = "87ec185b13b9daafe42c99bb27dd28e588215afab984ef5b1145ce401d6fd09d7506221e96d941ff186b5b79ffbdea06aa5b5e21c776d6baf4079eb0cfaea9ac"
+
+[update]
+[update.modrinth]
+mod-id = "XrnRgQJw"
+version = "jFZX7416"

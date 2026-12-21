@@ -147,6 +147,7 @@
       "thunderstorm_sensor": true,
       "motion_sensor_detection_mode": true,
       "switch_state": true,
+      "industrial_light": true,
       "motion_sensor_sound": true,
       "power_level": true,
       "pressure_plate_detection_mode": true,
@@ -359,6 +360,9 @@
     "witchery": {
       "cauldron_brew": true
     },
+    "jadeaddons.lootr": {
+      "info": true
+    },
     "arsmagicalegacy": {
       "altar": true,
       "tier": true,
@@ -375,7 +379,8 @@
       1424900612,
       2136886718,
       -1433852737,
-      308957598
+      308957598,
+      -1819365473
     ]
   }
 }

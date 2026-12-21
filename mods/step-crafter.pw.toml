@@ -1,0 +1,13 @@
+name = "Step-Crafter 0.0.0"
+filename = "stepcrafter-neoforge-26.1.2-1.0.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DI2geZT1/versions/ZE88hb2G/stepcrafter-neoforge-26.1.2-1.0.6.jar"
+hash-format = "sha512"
+hash = "32ea7eea44bf52ed8eed685390a186430991a4f183a8068c8f313d44138dee4a425af72d1c9b72600f5486e16d5fa6e325b8214c70e3274ebc61311ec4e6009e"
+
+[update]
+[update.modrinth]
+mod-id = "DI2geZT1"
+version = "ZE88hb2G"

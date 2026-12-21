@@ -13,12 +13,8 @@
   quests: [
     {
       icon: {
-        id: "ftbquests:missing_item",
+        id: "croptopia:starfruit",
         count: 1,
-        components: {
-          "ftbquests:missing_item": "croptopia:starfruit",
-          "ftbquests:missing_item_count": 1,
-        },
       },
       x: 0.5,
       y: 0.0,
@@ -355,12 +351,8 @@
           id: "634BD1679C226F35",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "croptopia:fried_chicken",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "croptopia:fried_chicken",
-              "ftbquests:missing_item_count": 1,
-            },
           },
         },
         {

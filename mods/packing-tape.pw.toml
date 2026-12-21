@@ -1,0 +1,13 @@
+name = "Packing Tape"
+filename = "PackingTape-26.1.2-0.22.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a90a04852039fdd91def58eb8f65ec23e12ae400"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8258694
+project-id = 238659

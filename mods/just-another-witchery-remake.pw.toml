@@ -1,0 +1,13 @@
+name = "Just Another Witchery Remake 0.6.5+mc26.1.2"
+filename = "witchery-0.6.5-mc26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LCO8KZvC/versions/Kpbr1I4n/witchery-0.6.5%2Bmc26.1.2.jar"
+hash-format = "sha512"
+hash = "1b3d28139cdbca40945353168e40dfaa2e2d72d3de47aac9e55ccdffd896979a0d7cfade5c605c27c1b531fa6e2ebe59fe3bff46f8aedc334347a1c2578c92a4"
+
+[update]
+[update.modrinth]
+mod-id = "LCO8KZvC"
+version = "Kpbr1I4n"

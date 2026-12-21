@@ -1,0 +1,13 @@
+name = "Applied-Flow-Analytics 26.1.2-2.0.1"
+filename = "appliedflowanalytics-26.1.2-2.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/64dRMwFs/versions/rBQHtb9s/appliedflowanalytics-26.1.2-2.0.1.jar"
+hash-format = "sha512"
+hash = "b4f8dd1ddd80e90935da43411a354dbc60b54f3653cc7e3c7fff3e52df48b308ea7d190a5e9449272727f7588bfc7ed26462337db5b699a9b20e6f270997a250"
+
+[update]
+[update.modrinth]
+mod-id = "64dRMwFs"
+version = "rBQHtb9s"

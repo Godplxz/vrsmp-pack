@@ -5679,14 +5679,10 @@
           id: "3A060AC1249E4D3A",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "patchouli:guide_book",
             count: 1,
             components: {
-              "ftbquests:missing_item": "patchouli:guide_book",
-              "ftbquests:missing_item_count": 1,
-              "ftbquests:missing_item_data": {
-                "patchouli:book": "productivetrees:guide",
-              },
+              "patchouli:book": "productivetrees:guide",
             },
           },
         },

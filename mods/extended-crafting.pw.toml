@@ -1,0 +1,13 @@
+name = "ExtendedCrafting-26.1.2-8.0.3.jar"
+filename = "ExtendedCrafting-26.1.2-8.0.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5JMG1gql/versions/soXMrjKe/ExtendedCrafting-26.1.2-8.0.3.jar"
+hash-format = "sha512"
+hash = "577d88e88a7eddbb91125757881f4235657631c4112f4825ad7d455ec9fc6bdf42c2981b6a7725c11f0c60a063292268f9685a5d9517904e14565e7ad61c4f58"
+
+[update]
+[update.modrinth]
+mod-id = "5JMG1gql"
+version = "soXMrjKe"

@@ -283,14 +283,10 @@
           id: "132CB9337EBD2555",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "patchouli:guide_book",
             count: 1,
             components: {
-              "ftbquests:missing_item": "patchouli:guide_book",
-              "ftbquests:missing_item_count": 1,
-              "ftbquests:missing_item_data": {
-                "patchouli:book": "buildinggadgets2:buildinggadgets2book",
-              },
+              "patchouli:book": "buildinggadgets2:buildinggadgets2book",
             },
           },
         },

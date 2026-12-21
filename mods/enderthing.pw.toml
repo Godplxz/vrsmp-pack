@@ -1,0 +1,13 @@
+name = "Enderthing"
+filename = "Enderthing-26.1.2-1.10.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c29c02ac37d5652ac23ad7d3e042ead10c1fa153"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9345671
+project-id = 244421

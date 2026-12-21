@@ -1,0 +1,13 @@
+name = "Fireproof Boats"
+filename = "fireproofboats-26.1.2-1.0.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6b5219f148055cc9137d4211d87c74e5a96a1632"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9143580
+project-id = 830962

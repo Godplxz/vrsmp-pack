@@ -1,0 +1,13 @@
+name = "Jonn's Trophies 26.1.2-3.1.0"
+filename = "trophymanager-26.1.2-3.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pK0Ko6yV/versions/JTmc4qdX/trophymanager-26.1.2-3.1.0.jar"
+hash-format = "sha512"
+hash = "d0ccb3362f944b0dc9855ca0c5024df1ef2faa7ef68474284c75495b958ee36d9930df3f3f0a396eb7d0bc534bad5426e5e65c42f4024af9b5f17766532bdde2"
+
+[update]
+[update.modrinth]
+mod-id = "pK0Ko6yV"
+version = "JTmc4qdX"

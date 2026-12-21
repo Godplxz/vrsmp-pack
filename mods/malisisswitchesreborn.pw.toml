@@ -1,0 +1,13 @@
+name = "MalisisSwitches Reborn"
+filename = "malisisswitchesreborn-neoforge-26.1.2-1.0.13.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8279a6a4154ee230e053ad86042d83416cc52b4d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10224740
+project-id = 1526106

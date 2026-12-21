@@ -6,7 +6,7 @@
     "",
     "Gabungin &aUranium Oxide&r sama &7Hydrofluoric Acid&r buat bikin &aUranium Hexafluoride&r. ",
     "",
-    "Sekarang kita bisa proses &aUranium Hexafluoride&r lewat &5&lIsotopic Centrifuge&r buat akhirnya dapet &2Fissile Fuel&r kita yang indah.",
+    "Sekarang kita bisa proses &aUranium Hexafluoride&r lewat &5&lIsotopic Centrifuge&r buat akhirnya dapet &2Fissile Fuel&r kita yang indah."
   ],
   "quest.3E5BE6D6422F682C.quest_desc": [
     "&9&lTurbine&r kita butuh Steam masuk, &9Air&r keluar, sama &aEnergi&r keluar. ",
@@ -15,7 +15,7 @@
     "",
     "Kita bisa pake &9Turbine Port&r buat masukin Steam sama keluarin &aEnergi&r. Kita perlu pake &9Turbine Vent&r buat keluarin &9Air&r! ",
     "",
-    "Dua-duanya ditaro di dalam Dinding &9&lTurbine&r.",
+    "Dua-duanya ditaro di dalam Dinding &9&lTurbine&r."
   ],
   "quest.4447EEEB8D762721.quest_subtitle": "Semua Armor",
   "quest.22171982D22CE15F.title": "&aCharge Distribution &7Unit",
@@ -30,7 +30,7 @@
     "",
     "&aRadioaktivitas&r juga bisa datang dari &2&lReaktor&r yang bocor atau meleleh. ",
     "",
-    "Gimana cara ngatasi &aRadioaktivitas&r? &6Hazmat Suit&r dan waktu. Cek Quest-nya buat belajar lebih banyak!",
+    "Gimana cara ngatasi &aRadioaktivitas&r? &6Hazmat Suit&r dan waktu. Cek Quest-nya buat belajar lebih banyak!"
   ],
   "quest.56DB53F255100136.title": "&a&lMekaSuit Pants",
   "quest.00E19377BAE5DD6A.quest_subtitle": "Meka-Tool",
@@ -43,7 +43,7 @@
     "",
     "Gabungin 1,000mB &9Air&r, dengan 1,000mB &aPolonium&r, sama 1 &dFluorite Dust&r buat bikin 1 &aPolonium Pellet&r dan 1,000mB &8Spent Nuclear Waste&r. ",
     "",
-    "&dFluorite Dust&r bisa dibuat kayak Metal Dust pada umumnya: &4&lCrusher&r, &d&lEnrichment Chamber&r, atau bahkan Ore Hammer!",
+    "&dFluorite Dust&r bisa dibuat kayak Metal Dust pada umumnya: &4&lCrusher&r, &d&lEnrichment Chamber&r, atau bahkan Ore Hammer!"
   ],
   "quest.5CE7756D80E051CC.title": "&8Soul Surfer &7Unit",
   "quest.298A7BED5C2C7582.quest_desc": [
@@ -57,7 +57,7 @@
     "",
     "&bElite Induction Cell&r: bakal nyimpen 204.8GFE masing-masing. ",
     "",
-    "&5Ultimate Induction Cell&r: bakal nyimpen 1.6TFE masing-masing.",
+    "&5Ultimate Induction Cell&r: bakal nyimpen 1.6TFE masing-masing."
   ],
   "quest.09D7D3CF61E156B1.title": "Storage dan penggunaan &2Fissile Fuel&r",
   "quest.18EB2170CAC48E99.quest_subtitle": "Meka-Tool",
@@ -75,7 +75,7 @@
     "",
     "Fast: pake &aEnergi&r jauh lebih banyak tapi jauh lebih cepet! Kayak Efficiency V. ",
     "",
-    "Off: gak bakal ngehancurin Blok, tapi tujuan utamanya cuma buat BUNUH!",
+    "Off: gak bakal ngehancurin Blok, tapi tujuan utamanya cuma buat BUNUH!"
   ],
   "quest.3E5BE6D6422F682C.title": "Input dan Output &9&lTurbine&r",
   "quest.27195E9A3482C158.quest_desc": [
@@ -85,7 +85,7 @@
     "",
     "2. Bisa di-Configure buat blokir Efek Potion berdasarkan level bantuan atau bahayanya. Beneficial, Neutral, sama Harmful. ",
     "",
-    "Beneficial bakal bantu Player dengan cara apapun. Kayak Regeneration, Healing, Speed, sama Strength. Neutral gak ngapa-ngapain, kayak Glowing. Harmful bakal bikin Game lebih susah buat Player. Kayak Wither, Weakness, atau Blindness.",
+    "Beneficial bakal bantu Player dengan cara apapun. Kayak Regeneration, Healing, Speed, sama Strength. Neutral gak ngapa-ngapain, kayak Glowing. Harmful bakal bikin Game lebih susah buat Player. Kayak Wither, Weakness, atau Blindness."
   ],
   "quest.43DB0CFC5F5B0967.title": "&aDosimeter &7Unit",
   "quest.459AEC4C2A611824.quest_subtitle": "Helmet",
@@ -106,7 +106,7 @@
     "",
     "Damage Critical: bakal, kayak yang lain, kasih &4Signal&r pas &2&lReaktor&r hampir meledak! ",
     "",
-    "Insufficient Fuel: bakal kasih &4Signal&r pas mulai kehabisan &2Fissile Fuel&r.",
+    "Insufficient Fuel: bakal kasih &4Signal&r pas mulai kehabisan &2Fissile Fuel&r."
   ],
   "quest.6B7E13AB3BF2C5C8.title": "&6&lThermoelectric Boiler",
   "quest.7846B7FFC3DD85C5.title": "&dSPS Port",
@@ -115,7 +115,7 @@
     "",
     "Gak bisa dipake sama &cJetpack &7Unit&r dan iya bakal pake &aEnergi&r buat Terbang! ",
     "",
-    "Di Config bisa naikin seberapa cepet lo Terbang.",
+    "Di Config bisa naikin seberapa cepet lo Terbang."
   ],
   "quest.58B5EF8EB72934C2.title": "&cJetpack &7Unit",
   "quest.13A5748DF69D832E.title": "&eQIO Dashboard",
@@ -124,7 +124,7 @@
     "",
     "Lo bisa Sprint Jump lebih tinggi dan naik tangga lebih tinggi. ",
     "",
-    "Lo bisa Jump sama step lebih tinggi dengan lebih banyak &7Unit&r yang di-Install dan lo bisa ubah Config &7Unit&r buat lebih tinggi lagi!",
+    "Lo bisa Jump sama step lebih tinggi dengan lebih banyak &7Unit&r yang di-Install dan lo bisa ubah Config &7Unit&r buat lebih tinggi lagi!"
   ],
   "quest.03840E4C74731E0C.quest_desc": [
     "Dengerin, gue udah bilang kalian pake &9Electric Pump&r buat kebanyakan Quest &5&lMekanism&r. ",
@@ -133,13 +133,13 @@
     "",
     "&9Sink&r punya &9Air&r Unlimited dan bisa di-&bPipe&r keluar dari hampir semua Mod. Gue saranin pake &9&lID&r kalo ada soalnya bisa narik lebih dari 2 Miliar mB &9Air&r tiap Tick! ",
     "",
-    "Alasan gue pake &9Electric Pump&r bukan karena gue gak percaya kalian pake &9Sink&r tapi karena alasan ini. 1. bakal tetep ada di Modpack yang gak punya &9Sink&r dan 2. ini dari &5&lMekanism&r. ",
+    "Alasan gue pake &9Electric Pump&r bukan karena gue gak percaya kalian pake &9Sink&r tapi karena alasan ini. 1. bakal tetep ada di Modpack yang gak punya &9Sink&r dan 2. ini dari &5&lMekanism&r. "
   ],
   "quest.795B80BF12D23897.title": "&bFrost Walker &7Unit",
   "quest.6C1F7A0B330B3F42.title": "&a&lMekaSuit Bodyarmor",
   "quest.505799C894C771B2.quest_desc": [
     "Beberapa &5Mesin&r dari &5&lMekanism&r bisa di-Upgrade kayak &9&lMetallurgic Infuser&r sama &d&lEnrichment Chamber&r. Beberapa gak bisa, mereka cuma bisa nerima &8Upgrade&r Card. ",
-    "Dev &6&lATM&r liat ini dan pengen Player daripada bikin 50 &9&lElectrolytic Separator&r mereka bisa bikin 1 Multiblock! ",
+    "Dev &6&lVR SMP&r liat ini dan pengen Player daripada bikin 50 &9&lElectrolytic Separator&r mereka bisa bikin 1 Multiblock! ",
     "",
     "Buat Craft Multiblock ini, kita butuh Multiblock sebelumnya. &c&lAutomatic Hepheastus Forge&r. ",
     "",
@@ -157,7 +157,7 @@
     "{image:atm:textures/questpics/mek/mek_multi_runic4.png width:150 height:100 align:center}",
     "Buat selesaiin, taro &bArcane Crystal Block&r di atas &9Darkstone Pillar&r dan &8Quantum Injector&r di atas &7Rune Block&r yang belom ditutup.",
     "{image:atm:textures/questpics/mek/mek_multi_runic5.png width:150 height:100 align:center}",
-    "&5&lMultiblock Machine&r kita butuh Hatch buat kerja! Buat tambahin mereka, ganti &9Darkstone Brick&r di layer pertama dengan Hatch.",
+    "&5&lMultiblock Machine&r kita butuh Hatch buat kerja! Buat tambahin mereka, ganti &9Darkstone Brick&r di layer pertama dengan Hatch."
   ],
   "quest.3CCBE9BBCA8ADA38.quest_desc": [
     "&d&lSuper-Critical Phase Shifter&r bakal butuh banyak banget &aEnergi&r. Maksud gue banyak banget! Ratusan Juta FE. ",
@@ -168,7 +168,7 @@
     "",
     "&dSupercharged Coil&r ditaro di dalam &d&lS.P.S.&r, di &dSPS Port&r. &dPort&r bakal ngasih &dSupercharged Coil &aEnergi&r. ",
     "",
-    "Tiap &dSupercharged Coil&r bisa kirim 400MFE per Tick. Dan kita butuh banyak banget buat &dAntimatter&r!",
+    "Tiap &dSupercharged Coil&r bisa kirim 400MFE per Tick. Dan kita butuh banyak banget buat &dAntimatter&r!"
   ],
   "quest.4926C95DD02F1410.quest_desc": [
     "Lo pernah liat Tutorial yang pake Beacon sebagai &4Laser Security Gate&r. Terus, pas lo coba ternyata gak bunuh orang? ",
@@ -181,7 +181,7 @@
     "",
     "Mereka juga pake &aEnergi&r daripada Material buat powered. ",
     "",
-    "Gue gak tau persis berapa banyak Damage yang mereka kasih tapi cukup buat Goreng Ayam pas kena &4Laser&r!",
+    "Gue gak tau persis berapa banyak Damage yang mereka kasih tapi cukup buat Goreng Ayam pas kena &4Laser&r!"
   ],
   "quest.0306D25C7407FE88.quest_desc": [
     "Komponen lain yang dibutuhin buat nyalain &c&lFusion Reactor&r adalah &6Panas&r! Bisa pake &4Laser&r atau &cPort &6Panas&r ke dalamnya. ",
@@ -194,7 +194,7 @@
     "",
     "Daripada nunggu setahun, bisa pake banyak &4Laser&r yang nembak ke banyak &4Laser Amplifier&r yang nembak ke satu yang ngarah ke &cLaser Focus Matrix&r. ",
     "",
-    "Taro &4Laser Amplifier&r biar ada satu di belakang masing-masing, sambil semuanya punya 4 &4Laser&r yang nembak dari arah lain!",
+    "Taro &4Laser Amplifier&r biar ada satu di belakang masing-masing, sambil semuanya punya 4 &4Laser&r yang nembak dari arah lain!"
   ],
   "quest.23B68F19A04AF5D7.quest_subtitle": "Celana",
   "quest.56DB53F255100136.quest_desc": [
@@ -206,7 +206,7 @@
     "",
     "Iya... itu... worth! Kita bisa Charge &a&lMekaSuit Pants&r dan daripada lo kena Damage, &a&lMekaSuit Pants&r bakal pake &aEnergi&r! Ya semua Damage kecuali Magic Damage... ",
     "",
-    "Terus, pake di &7&lModification Station&r buat tambahin &7Module Unit&r yang kebanyakan upgrade Movement lo. Iya, itu bisa penting banget!",
+    "Terus, pake di &7&lModification Station&r buat tambahin &7Module Unit&r yang kebanyakan upgrade Movement lo. Iya, itu bisa penting banget!"
   ],
   "quest.6CCE920735187234.quest_desc": [
     "&9&lTurbine&r minimal 5x7x5 &5Mesin&r tapi bisa diperbesar buat nampung lebih banyak Steam dan bikin lebih banyak &aEnergi&r! ",
@@ -242,7 +242,7 @@
     "{image:atm:textures/questpics/mek/mek_turbine4.png width:100 height:100 align:center}",
     "{image:atm:textures/questpics/mek/mek_turbine5.png width:100 height:110 align:center}",
     "{image:atm:textures/questpics/mek/mek_turbine6.png width:100 height:120 align:center}",
-    "{image:atm:textures/questpics/mek/mek_turbine7.png width:100 height:125 align:center}",
+    "{image:atm:textures/questpics/mek/mek_turbine7.png width:100 height:125 align:center}"
   ],
   "quest.35D9CD19EAADED6C.quest_subtitle": "Semua Armor",
   "quest.48F496BD0FFE5A34.title": "&4Magnetic &9Attraction &7Unit",
@@ -253,7 +253,7 @@
     "",
     "Karena semua pack &6AllTheMods&r dilisensiin dengan &eAll Rights Reserved&r, Quest ini gak boleh dipake di public pack manapun yang gak dirilis sama &6AllTheMods Team&r tanpa izin. ",
     "",
-    "Quest ini sengaja disembunyiin, kalo lo liat ini berarti lo lagi di mode editing.",
+    "Quest ini sengaja disembunyiin, kalo lo liat ini berarti lo lagi di mode editing."
   ],
   "quest.5AEA705D6A64A982.quest_desc": [
     "Kalo lo punya &2&lFission Reactor&r kecil terutama buat &aPolonium&r maka kita harus pake ini sebagai fail safe sederhana! ",
@@ -266,7 +266,7 @@
     "",
     "Sekarang kita bisa taro &eDaylight Sensor&r dan sambungin ke &2FRLA&r dengan &4Redstone&r. ",
     "",
-    "Terus, boom, udah siap!",
+    "Terus, boom, udah siap!"
   ],
   "quest.0133DA323E24A455.title": "&9Electrolytic Breathing &7Unit",
   "quest.03840E4C74731E0C.title": "&9Water &bCoolant",
@@ -276,7 +276,7 @@
     "Dengan &7Unit&r ini &dMeka-Tool&r bakal Nambang Blok lebih cepet! ",
     "",
     "Makin banyak yang lo punya, makin cepet! ",
-    "Persis kayak Enchantment Efficiency.",
+    "Persis kayak Enchantment Efficiency."
   ],
   "quest.7B385FD1CBE02C85.title": "Steam",
   "quest.14385D3D359224BC.title": "&dMeka-Tool",
@@ -307,7 +307,7 @@
     "{image:atm:textures/questpics/mek/mek_boiler1.png width:100 height:75 align:center}",
     "{image:atm:textures/questpics/mek/mek_boiler2.png width:100 height:100 align:center}",
     "{image:atm:textures/questpics/mek/mek_boiler3.png width:110 height:100 align:center}",
-    "{image:atm:textures/questpics/mek/mek_boiler4.png width:100 height:110 align:center}",
+    "{image:atm:textures/questpics/mek/mek_boiler4.png width:100 height:110 align:center}"
   ],
   "quest.011D8CADA29C9C70.title": "&eQIO Drive",
   "quest.52B3955A80DB0B4A.title": "&6Blasting &7Unit",
@@ -323,7 +323,7 @@
     "",
     "&bElite Induction Provider&r: bakal Input dan Output 6.55MFE tiap Tick. ",
     "",
-    "&5Ultimate Induction Provider&r: bakal Input dan Output 52.41MFE tiap Tick.",
+    "&5Ultimate Induction Provider&r: bakal Input dan Output 52.41MFE tiap Tick."
   ],
   "quest.71766BD7321FCB13.title": "&2Fissile Fuel",
   "quest.2747AEE1F7F97848.title": "&eLocomotive Boosting &7Unit",
@@ -334,7 +334,7 @@
     "",
     "Bisa ditumpuk ke atas sama samping, tapi tiap tumpukan butuh... ",
     "",
-    "&2Control Rod Assembly&r di atasnya! &2Control Rod Assembly&r gak ngubah apa-apa kayak Efisiensi tapi &2Fission Fuel Assembly&r gak bakal kerja kalo gak ada &2Control Rod Assembly&r di atasnya dalam &2&lFission Reactor&r!",
+    "&2Control Rod Assembly&r di atasnya! &2Control Rod Assembly&r gak ngubah apa-apa kayak Efisiensi tapi &2Fission Fuel Assembly&r gak bakal kerja kalo gak ada &2Control Rod Assembly&r di atasnya dalam &2&lFission Reactor&r!"
   ],
   "quest.5194A067BEA98E79.title": "Spinning buat &3Plutonium",
   "quest.55702BE0151D33FE.quest_desc": [
@@ -342,7 +342,7 @@
     "",
     "Kayak di hampir semua Multiblock, lo perlu taro &aPort&r di dalam Dinding &a&lInduction Matrix&r. ",
     "",
-    "Gue gak yakin &aPort&r punya limit selain yang dimiliki &a&lInduction Matrix&r, jadi lo gak butuh lebih dari 2 kecuali lo ambil dari sumber yang beda!",
+    "Gue gak yakin &aPort&r punya limit selain yang dimiliki &a&lInduction Matrix&r, jadi lo gak butuh lebih dari 2 kecuali lo ambil dari sumber yang beda!"
   ],
   "quest.40E8940C92668D4F.quest_subtitle": "D",
   "quest.40B24676E11D9410.quest_desc": [
@@ -350,7 +350,7 @@
     "",
     "&dOre Refinement&r bakal kerja kayak Fortune. Pas Ore ditambang, ada kesempatan buat dapet lebih banyak Drop. ",
     "",
-    "Kita gak bisa pake &bSilk Touch &7Unit&r sama yang ini. Antara Ore Block atau Ore Drop, pilih 1!",
+    "Kita gak bisa pake &bSilk Touch &7Unit&r sama yang ini. Antara Ore Block atau Ore Drop, pilih 1!"
   ],
   "quest.27195E9A3482C158.quest_subtitle": "Helmet",
   "quest.35D9CD19EAADED6C.quest_desc": [
@@ -358,14 +358,14 @@
     "",
     "Tapi pertanyaannya tetep, lo lebih pilih pake &6Hazmat Suit&r yang stylish tapi lemah banget atau... &a&lMekaSuit&r yang super kuat dengan &aRadiation Shielding &7Unit&r! ",
     "",
-    "Kalo semua &a&lMekaSuit Part&r punya &aRadiation Shielding &7Unit&r yang diinstall, lo bisa jalan dengan aman di sekitar &aRadiasi&r!",
+    "Kalo semua &a&lMekaSuit Part&r punya &aRadiation Shielding &7Unit&r yang diinstall, lo bisa jalan dengan aman di sekitar &aRadiasi&r!"
   ],
   "quest.63B0E39CA4B25A7E.quest_desc": [
     "&dNutritional Paste&r dibuat dari proses &eItem&r apapun yang kasih Food Bar pas dimakan lewat &d&lNutritional Liquifier&r. ",
     "",
     "Bayangkan kayak Blender gede! Gue gak bisa jamin &dNutritional Paste&r bakal enak rasanya... ",
     "",
-    "&a&lMekaSuit Helmet&r bisa nyimpen &dNutritional Paste&r dan dengan &7Unit&r ini bakal otomatis ngasih makan pas lo kehilangan Hunger Point.",
+    "&a&lMekaSuit Helmet&r bisa nyimpen &dNutritional Paste&r dan dengan &7Unit&r ini bakal otomatis ngasih makan pas lo kehilangan Hunger Point."
   ],
   "quest.4211F29561F21643.quest_desc": [
     "Cara kerja &9&lTurbine&r adalah dengan ngambil Steam lewat &9Port&r dan Steam itu bakal gerakin &9Blade&r di &9Rotor&r. ",
@@ -376,7 +376,7 @@
     "",
     "Makin banyak &9Blade &fdan &9Rotor&r makin lebar. Kita gak bisa pake Base 5x5 dengan bagian dalam yang lebih gede. ",
     "",
-    "Di atas &9Rotor&r paling tinggi kita taro &9Rotational Complex&r. Percaya deh ini penting!",
+    "Di atas &9Rotor&r paling tinggi kita taro &9Rotational Complex&r. Percaya deh ini penting!"
   ],
   "quest.48F496BD0FFE5A34.quest_subtitle": "Sepatu",
   "quest.0306D25C7407FE88.title": "&cLaser Focus Matrix",
@@ -387,10 +387,10 @@
     "",
     "Lo bisa ngisi dengan &7Hydrogen&r dengan 2 cara. Lo bisa taro di &5Mesin&r yang punya &7Hydrogen&r di dalamnya. Atau ada di bawah &9Air&r sambil &a&lMekaSuit Helmet&r lo punya &9&lElectrolytic Breathing&r. ",
     "",
-    "Lo gak bisa pake &7Unit&r ini pas lo punya &dGravitational Modulating &7Unit&r.",
+    "Lo gak bisa pake &7Unit&r ini pas lo punya &dGravitational Modulating &7Unit&r."
   ],
   "quest.1FC88A3BFCE6C9D7.quest_desc": [
-    "Ini cuma Enchantment Swift Sneaking... tapi jadi &7Unit&r sekarang!",
+    "Ini cuma Enchantment Swift Sneaking... tapi jadi &7Unit&r sekarang!"
   ],
   "quest.7E3C84D7FCEC9D52.title": "&2&lFission Reactor",
   "quest.459AEC4C2A611824.title": "&aVision Enhancement &7Unit",
@@ -404,7 +404,7 @@
     "",
     "Pake beberapa lagi lo bakal jalan lebih cepet di &8Soul Sand &fdan &8Soil&r daripada di Blok lain! ",
     "",
-    "Hei, mungkin jalan dari &8Soul Sand&r bukan ide buruk lagi...",
+    "Hei, mungkin jalan dari &8Soul Sand&r bukan ide buruk lagi..."
   ],
   "quest.6D7D0A5313284B53.quest_desc": [
     "Hei, Sepatu bagus! &a&lMekaSuit Boots&r adalah upgrade dari &5Unobtainium Boots&r. ",
@@ -415,7 +415,7 @@
     "",
     "Kalo gak di-charge bakal melindungi sama kayak &cNetherite Boots&r... tapi kalo di-Charge bakal pake &aEnergi&r buat lindungin lo. ",
     "",
-    "&7&lModification Station&r adalah &5Mesin&r yang bisa kita pake buat tambahin &7Module Unit&r buat upgrade &a&lMekaSuit Part&r, termasuk &a&lBoots&r. Upgrade ini mirip banyak Enchantment!",
+    "&7&lModification Station&r adalah &5Mesin&r yang bisa kita pake buat tambahin &7Module Unit&r buat upgrade &a&lMekaSuit Part&r, termasuk &a&lBoots&r. Upgrade ini mirip banyak Enchantment!"
   ],
   "quest.3B936CA3F0F7B26B.quest_desc": [
     "&l&7Digital Miner&r adalah 3x2x3... Blok? &5Mesin&r? ",
@@ -432,7 +432,7 @@
     "",
     "Config sisi kiri set Working Area buat Nambang. Seberapa jauh, tinggi, dan rendah! Sisi kanan buat Filter &eItem&r yang beneran. Filter sama kayak &e&lQIO&r &eImporter &fdan &eExporter&r, cek Quest mereka buat belajar cara set! ",
     "",
-    "Lo juga bisa pake Inverse Mode buat Blacklist Filter. Plus Replacement yang bakal ngisi Blok yang ditambang. ",
+    "Lo juga bisa pake Inverse Mode buat Blacklist Filter. Plus Replacement yang bakal ngisi Blok yang ditambang. "
   ],
   "quest.40B24676E11D9410.quest_subtitle": "Meka-Tool",
   "quest.3561A33758A1E8C3.title": "&c&lFusion Reactor",
@@ -445,7 +445,7 @@
     "",
     "Jadi kenapa gak dipercepat! Kayak Depth Strider! ",
     "",
-    "Pake &9Hydrostatic Repulsor &7Unit&r lo bisa Jalan sama Berenang lebih cepet di &9Air&r.",
+    "Pake &9Hydrostatic Repulsor &7Unit&r lo bisa Jalan sama Berenang lebih cepet di &9Air&r."
   ],
   "quest.008E65AF545A706E.title": "&d&lSuper-Critical Phase Shifter",
   "quest.3CCBE9BBCA8ADA38.title": "&dSupercharged Coil",
@@ -454,7 +454,7 @@
     "",
     "Gue gak bisa bilang berapa banyak tambahan yang dikasih tiap &7Unit&r, tapi pasti nambah makin banyak yang ditambah. ",
     "",
-    "Persis kayak Sharpness!",
+    "Persis kayak Sharpness!"
   ],
   "quest.5CE7756D80E051CC.quest_subtitle": "Sepatu",
   "quest.4447EEEB8D762721.title": "&4Laser Dissipation &7Unit",
@@ -463,14 +463,14 @@
     "",
     "&7Elytra&r atau &a&lMekaSuit Bodyarmor&r... ",
     "",
-    "Kenapa gak dua-duanya?",
+    "Kenapa gak dua-duanya?"
   ],
   "quest.24E800EEC2CAD626.quest_desc": [
     "&2Geiger &7Unit&r bakal kerja kayak &aDosimeter &7Unit&r tapi bukan &aRadiasi&r di dalam lo, melainkan &aRadiasi&r di sekitar lo! ",
     "",
     "Biar lo bisa tau di mana dia bersembunyi. ",
     "",
-    "Lo juga bisa enable sama disable!",
+    "Lo juga bisa enable sama disable!"
   ],
   "quest.5B9F3F32AB28A83A.quest_desc": [
     "Bagian dalam, dan yang penting, dari &6&lThermoelectric Boiler&r dibuat dari Blok keren! ",
@@ -479,7 +479,7 @@
     "",
     "Kalo kita pake Build yang lebih gede, kita bisa kasih ruang antara Blok yang beda di dalam &6&lBoiler&r buat kasih lebih banyak storage ke Steam sama &9Air&r. ",
     "",
-    "Udara antara Atas sama &9Pressure Disperser&r bakal nambah Steam Storage. Udara antara &9Pressure Disperser&r sama &6Superheating Element&r bakal kasih lebih banyak ruang buat &9Air&r.",
+    "Udara antara Atas sama &9Pressure Disperser&r bakal nambah Steam Storage. Udara antara &9Pressure Disperser&r sama &6Superheating Element&r bakal kasih lebih banyak ruang buat &9Air&r."
   ],
   "quest.795B80BF12D23897.quest_subtitle": "Sepatu",
   "quest.16DDAE318535D0F9.title": "&bAtomic &cDisassembler",
@@ -491,7 +491,7 @@
     "",
     "Pake &7Module Unit&r ini di &a&lMekaSuit Helmet&r, kita bisa berenang &9Underwater&r sambil napas! ",
     "",
-    "Kalo punya &cJetpack &7Unit&r di &a&lMekaSuit Bodyarmor&r bakal ngasih &7Hydrogen&r pas lagi di &9Air&r.",
+    "Kalo punya &cJetpack &7Unit&r di &a&lMekaSuit Bodyarmor&r bakal ngasih &7Hydrogen&r pas lagi di &9Air&r."
   ],
   "quest.5194A067BEA98E79.quest_desc": [
     "Hei, gue inget lo! ",
@@ -500,7 +500,7 @@
     "",
     "Buat tiap 5mB &8Nuclear Waste&r kita bisa bikin 1mB &3Plutonium&r. ",
     "",
-    "Kalo tiap &3Plutonium Pellet&r senilai 1,000mB &3Plutonium&r, berarti kita butuh 5,000mB &8Nuclear Waste&r dan sama buat &2Fissile Fuel&r.",
+    "Kalo tiap &3Plutonium Pellet&r senilai 1,000mB &3Plutonium&r, berarti kita butuh 5,000mB &8Nuclear Waste&r dan sama buat &2Fissile Fuel&r."
   ],
   "quest.302E9BC711779A4A.title": "Persiapan &aUranium",
   "quest.008E65AF545A706E.quest_desc": [
@@ -520,7 +520,7 @@
     "{image:atm:textures/questpics/mek/mek_sps5.png width:120 height:100 align:center}",
     "{image:atm:textures/questpics/mek/mek_sps6.png width:110 height:100 align:center}",
     "{image:atm:textures/questpics/mek/mek_sps7.png width:100 height:100 align:center}",
-    "{@pagebreak}",
+    "{@pagebreak}"
   ],
   "quest.5A4C9F7F81D6B9DB.quest_subtitle": "Bodyarmor",
   "quest.4F9C8D90ACF563F5.title": "&9Hydrostatic Repulsor &7Unit",
@@ -536,7 +536,7 @@
     "",
     "Juga pas dipakai, bakal nunjukin di HUD: Koordinat, &aEnergi&r di dalam &a&lMekaSuit&r, dan bakal ganti Armor Point dengan &aEnergy Bar&r. ",
     "",
-    "Kita bisa pake &7&lModification Station&r buat kasih Upgrade ke &a&lMekaSuit Helmet&r, kayak lebih banyak &aEnergi&r buat dapet damage lebih sedikit! Napas dalam air, perlindungan dari &aRadiasi&r, bahkan &eCharging Solar&r!",
+    "Kita bisa pake &7&lModification Station&r buat kasih Upgrade ke &a&lMekaSuit Helmet&r, kayak lebih banyak &aEnergi&r buat dapet damage lebih sedikit! Napas dalam air, perlindungan dari &aRadiasi&r, bahkan &eCharging Solar&r!"
   ],
   "quest.6A1174845810C7A1.quest_desc": [
     "&7&lModification Station&r adalah cara kita masukin &7Module Unit&r ke Tool sama Armor. ",
@@ -551,7 +551,7 @@
     "",
     "Kalo lo mau keluarin &7Module Unit&r, klik di Layar, terus pencet tombol Remove. ",
     "",
-    "Pas kita punya &7Module Unit&r yang di-install kita bisa pencet (\\\\\\\\) buat munculin Config mereka. Di sini kita bisa Enable atau Disable, dan lebih! ",
+    "Pas kita punya &7Module Unit&r yang di-install kita bisa pencet (\\\\\\\\) buat munculin Config mereka. Di sini kita bisa Enable atau Disable, dan lebih! "
   ],
   "task.11151860F09B78E1.title": "&eQIO Drive",
   "quest.1C87535D3CDCDA5F.title": "&4Laser Amplifying",
@@ -596,7 +596,7 @@
     "{image:atm:textures/questpics/mek/mek_fusion2.png width:110 height:90 align:center}",
     "{image:atm:textures/questpics/mek/mek_fusion3.png width:110 height:100 align:center}",
     "{image:atm:textures/questpics/mek/mek_fusion4.png width:100 height:100 align:center}",
-    "{image:atm:textures/questpics/mek/mek_fusion5.png width:100 height:100 align:center}",
+    "{image:atm:textures/questpics/mek/mek_fusion5.png width:100 height:100 align:center}"
   ],
   "quest.7D279FC39DA5C630.quest_desc": [
     "Kita belom selesai sama &cSulfur Trioxide&r! Kita butuh Water Vapor buat proses lebih lanjut. ",
@@ -606,7 +606,7 @@
     "",
     "Sekarang udah jadi Acid... tapi belom yang bener... ",
     "",
-    "Oh iya, kita butuh &dFluorite&r yang bisa dari Nambang Ore. Terus, pake &3&lChemical Dissolution Chamber&r buat encerkan &aSulfuric Acid&r dengan &dFluorite&r buat akhirnya dapet &7Hydrofluoric Acid&r!",
+    "Oh iya, kita butuh &dFluorite&r yang bisa dari Nambang Ore. Terus, pake &3&lChemical Dissolution Chamber&r buat encerkan &aSulfuric Acid&r dengan &dFluorite&r buat akhirnya dapet &7Hydrofluoric Acid&r!"
   ],
   "quest.35D9CD19EAADED6C.title": "&aRadiation Shielding &7Unit",
   "quest.67A9329C05F98633.quest_desc": [
@@ -618,7 +618,7 @@
     "",
     "Tapi Steam pada dasarnya cuma buat Turbine bikin &aEnergi&r. ",
     "",
-    "Gak butuh? Tubing aja ke Ultimate Trash Can!",
+    "Gak butuh? Tubing aja ke Ultimate Trash Can!"
   ],
   "quest.2747AEE1F7F97848.quest_desc": [
     "Potion bagus tapi lo gak benci mereka punya batas waktu? ",
@@ -627,7 +627,7 @@
     "",
     "Pake &7Unit&r ini lo bakal lari lebih cepet dan lompat lebih tinggi! (Tapi lo masih gak jago main Basket). ",
     "",
-    "Makin banyak yang lo punya, makin cepet dan tinggi lo!",
+    "Makin banyak yang lo punya, makin cepet dan tinggi lo!"
   ],
   "quest.6C1F7A0B330B3F42.quest_desc": [
     "&a&lMekaSuit Bodyarmor&r, adalah upgrade dari &5Unobtainium Chestplate&r. ",
@@ -636,7 +636,7 @@
     "",
     "&a&lMekaSuit Bodyarmor&r tanpa &aEnergi&r bakal kerja kayak &cNetherite Chestplate&r. Gimana kalo pake &aEnergi&r? Bisa blokir semua Damage kecuali Magic Damage dan bakal pake &aEnergi&r daripada Health! ",
     "",
-    "Kita bisa masukin ke &7&lModification Station&r buat tambahin &7Module Unit&r yang bisa upgrade! &a&lMekaSuit Bodyarmor&r punya &7Module Unit&r paling banyak dari semua Armor, jadi pasti cek!",
+    "Kita bisa masukin ke &7&lModification Station&r buat tambahin &7Module Unit&r yang bisa upgrade! &a&lMekaSuit Bodyarmor&r punya &7Module Unit&r paling banyak dari semua Armor, jadi pasti cek!"
   ],
   "quest.6B3BD54A34EB02C2.title": "&aInduction Provider",
   "quest.5A088F8402230BA5.quest_desc": [
@@ -652,14 +652,14 @@
     "",
     "&eOutput Waste&r bakal kirim &8Nuclear Waste&r keluar dari &2&lFission Reactor&r. ",
     "",
-    "&bOutput Coolant&r bakal entah keluarin Steam kalo &9Air&r dipake sebagai &bCoolant&r atau kalo Sodium dipake bakal keluarin &6Superheated Sodium&r.",
+    "&bOutput Coolant&r bakal entah keluarin Steam kalo &9Air&r dipake sebagai &bCoolant&r atau kalo Sodium dipake bakal keluarin &6Superheated Sodium&r."
   ],
   "quest.4447EEEB8D762721.quest_desc": [
     "&4Laser Dissipation &7Unit&r bakal upgrade &a&lMekaSuit&r. Ya tiap bagiannya. ",
     "",
     "Daripada langsung bunuh lo pas jalan ke &4Laser&r, mereka gak bakal kasih Damage sama sekali! ",
     "",
-    "Sedikit &4Laser&r sebenernya bakal lewat langsung! Gak semuanya.",
+    "Sedikit &4Laser&r sebenernya bakal lewat langsung! Gak semuanya."
   ],
   "quest.5B18676A77CD6069.quest_desc": [
     "Minggir &b&lAE2&r sama &3&lRS2&r! Kita punya &5&lMekanism&r! ",
@@ -670,7 +670,7 @@
     "",
     "Gak butuh &aEnergi&r tapi kayak &a&lTeleporter&r sama &5&lQuantum Entangloporter&r harus diset ke Network! &eItem&r lain yang tersambung ke &e&lQIO Drive Array&r juga harus diset ke Network yang sama. ",
     "",
-    "Buat &eQIO Drive&r tinggal taro di dalam &e&lQIO Drive Array&r! ",
+    "Buat &eQIO Drive&r tinggal taro di dalam &e&lQIO Drive Array&r! "
   ],
   "quest.7C7BD54624ED9AC2.quest_subtitle": "Bodyarmor",
   "quest.593CB120B657126C.title": "&aRadioaktivitas",
@@ -688,7 +688,7 @@
     "",
     "Minimum adalah jumlah &aEnergi&r yang ditahan sebelum nembak &4Laser&r yang lebih kuat! Paling sedikit FE yang ditunggu adalah 800mFE sedangkan paling banyak 2GFE. ",
     "",
-    "Maximum kerjanya mirip dengan berapa banyak yang ditahan sebelum nembak &4Laser&r. ",
+    "Maximum kerjanya mirip dengan berapa banyak yang ditahan sebelum nembak &4Laser&r. "
   ],
   "quest.369DADE3B3D8416F.quest_desc": [
     "&aTritium&r sayangnya gak segampang &cDeuterium&r... ",
@@ -699,7 +699,7 @@
     "",
     "Terus, kita bisa pake &e&lSolar Neutron Activator&r buat ubah &6Lithium&r jadi &aTritium&r.",
     "",
-    "Lebih susah dari &cDeuterium&r, tapi lebih gampang dari &2Fissile Fuel&r.",
+    "Lebih susah dari &cDeuterium&r, tapi lebih gampang dari &2Fissile Fuel&r."
   ],
   "quest.02C6132919DEAF2A.title": "Bikin &aEnergi&r pake &9&lTurbine&r",
   "quest.23B68F19A04AF5D7.title": "Gyroscopic Stabilization &7Unit",
@@ -707,7 +707,7 @@
     "&aDosimeter&r bakal nunjukin berapa banyak Unit SVP &aRadiasi&r yang ada di dalam lo. ",
     "Iya, di dalam lo. ",
     "",
-    "Inget lo bisa enable sama disable buat bebasin ruang di HUD!",
+    "Inget lo bisa enable sama disable buat bebasin ruang di HUD!"
   ],
   "quest.4BAF44FCA0894DE8.quest_desc": [
     "Kayak &5&lIsotopic Centrifuge&r, &e&lSolar Neutron Activator&r cuma dipake buat 2 Recipe dan salah satunya pake &8Nuclear Waste&r! ",
@@ -718,7 +718,7 @@
     "",
     "Tiap 5mB &8Nuclear Waste&r bakal jadi 1mB &aPolonium&r. ",
     "",
-    "Jadi lo butuh 5,000mB &2Fissile Fuel&r buat bikin 5,000mB &8Nuclear Waste&r.",
+    "Jadi lo butuh 5,000mB &2Fissile Fuel&r buat bikin 5,000mB &8Nuclear Waste&r."
   ],
   "quest.18EB2170CAC48E99.title": "&5Teleportation &7Unit",
   "quest.5AC68C8A4024F4C9.quest_desc": [
@@ -726,7 +726,7 @@
     "",
     "Kita bisa tambahin 8 ke tiap &eItem&r. Masing-masing nambahin lebih banyak &aEnergy Storage&r ke &eItem&r. ",
     "",
-    "Gak, ini gak nambah &aEnergi&r yang udah ada di dalamnya. Gak ada yang namanya &aEnergi&r Gratis!",
+    "Gak, ini gak nambah &aEnergi&r yang udah ada di dalamnya. Gak ada yang namanya &aEnergi&r Gratis!"
   ],
   "quest.40E8940C92668D4F.quest_desc": [
     "&cDeuterium&r sebenernya relatif gampang didapet! ",
@@ -737,7 +737,7 @@
     "",
     "Proses &9Heavy Water&r lewat &9&lElectrolytic Separator&r bakal kasih &bOxygen&r sama &cDeuterium&r daripada &7Hydrogen&r. ",
     "",
-    "Kan gue bilang gampang!",
+    "Kan gue bilang gampang!"
   ],
   "quest.32ABE5D734703B9C.title": "&7Elytra Unit",
   "quest.2DC4446A644A4079.quest_desc": [
@@ -745,7 +745,7 @@
     "",
     "Lo harus pake satu set lengkap buat cegah &aRadiation Poisoning&r! ",
     "",
-    "&aRadiasi&r bakal bunuh Mob sama Player lain di dekatnya, Player bisa diselamatin pake &6Hazmat Suit&r... tapi Mob gak seberuntung itu!",
+    "&aRadiasi&r bakal bunuh Mob sama Player lain di dekatnya, Player bisa diselamatin pake &6Hazmat Suit&r... tapi Mob gak seberuntung itu!"
   ],
   "quest.6D7D0A5313284B53.title": "&a&lMekaSuit Boots",
   "quest.4869D9DBDD1A15CD.quest_desc": [
@@ -755,7 +755,7 @@
     "",
     "Berapa banyak &cC&6o&el&ao&br&r yang tersedia? Gue gak tau, berapa banyak &cC&6o&el&ao&br&r yang ada dengan Hex Code! ",
     "",
-    "Ini cuma ngaruh ke &a&lMekaSuit Part&r itu doang, tiap &a&lMekaSuit Part&r butuh &7Unit&r sendiri.",
+    "Ini cuma ngaruh ke &a&lMekaSuit Part&r itu doang, tiap &a&lMekaSuit Part&r butuh &7Unit&r sendiri."
   ],
   "quest.14385D3D359224BC.quest_desc": [
     "&dMeka-Tool&r adalah Tool terbaik yang ditawarin &5&lMekanism&r, makanya namanya gitu! ",
@@ -764,7 +764,7 @@
     "",
     "Tapi daripada punya Mode, dia bisa pake Modification Unit! Cek Quest masing-masing. ",
     "",
-    "Meski pake &3Configurator&r buat Craft, dia gak niru fungsinya sama sekali.",
+    "Meski pake &3Configurator&r buat Craft, dia gak niru fungsinya sama sekali."
   ],
   "quest.2DC4446A644A4079.title": "&6Hazmat Suit",
   "quest.2747AEE1F7F97848.quest_subtitle": "Celana",
@@ -778,7 +778,7 @@
     "",
     "Kalo mereka diset buat Import atau Export tanpa Filter, mereka bakal otomatis ambil (atau keluar) semua &eItem&r di Inventory atau System yang berkaitan. ",
     "",
-    "Kalo lo mau Filter, pake Itemstack, Tag, sama Mod. Masing-masing diset dengan taro &eItem&r ke Slot. Itemstack bakal pake cuma &eItem&r itu. Tag butuh Item Tag diketik di Text Box. Mod bakal pake Mod dari &eItem&r. Kayak &2&lMinecraft&r buat semua Blok &2&lVanilla&r.",
+    "Kalo lo mau Filter, pake Itemstack, Tag, sama Mod. Masing-masing diset dengan taro &eItem&r ke Slot. Itemstack bakal pake cuma &eItem&r itu. Tag butuh Item Tag diketik di Text Box. Mod bakal pake Mod dari &eItem&r. Kayak &2&lMinecraft&r buat semua Blok &2&lVanilla&r."
   ],
   "quest.7D279FC39DA5C630.title": "&cSulfur Trioxide&r jadi &7Hydrofluoric Acid",
   "quest.0F97EFAFD6E68F8D.quest_subtitle": "Meka-Tool",
@@ -787,7 +787,7 @@
   "quest.00E19377BAE5DD6A.quest_desc": [
     "Yang ini nambah &7Gunting&r ke &dMeka-Tool&r kita! ",
     "",
-    "Gak bisa dipake bareng &2Farming &7Unit&r atau &5Teleportation &7Unit&r.",
+    "Gak bisa dipake bareng &2Farming &7Unit&r atau &5Teleportation &7Unit&r."
   ],
   "quest.7E3C84D7FCEC9D52.quest_desc": [
     "&2&lFission Reactor&r paling kecil (yang berfungsi) yang bisa kita bikin adalah 3x4x3. ",
@@ -836,7 +836,7 @@
     "{image:atm:textures/questpics/mek/mek_fission1.png width:100 height:75 align:center}",
     "{image:atm:textures/questpics/mek/mek_fission2.png width:100 height:100 align:center}",
     "{image:atm:textures/questpics/mek/mek_fission3.png width:100 height:100 align:center}",
-    "{image:atm:textures/questpics/mek/mek_fission4.png width:100 height:110 align:center}",
+    "{image:atm:textures/questpics/mek/mek_fission4.png width:100 height:110 align:center}"
   ],
   "quest.17E2C05C48B03043.quest_desc": [
     "Sodium bisa dipake sebagai &bCoolant&r selain &9Air&r. Sodium lebih Efisien, dapet &6Temperature&r lebih tinggi, tapi lebih susah dapetin sama dipake ulang. ",
@@ -849,7 +849,7 @@
     "",
     "Terus, kita bisa pake &9&lElectrolytic Separator&r buat hancurin &eBrine&r buat dapetin Sodium! ",
     "",
-    "Dan &cChemical&r lain tapi kita gak peduli!",
+    "Dan &cChemical&r lain tapi kita gak peduli!"
   ],
   "quest.505799C894C771B2.title": "Upgraded, Un-Upgradable &5Machine",
   "quest.77B6A7151B3E5980.title": "&aVein Mining &7Unit",
@@ -862,7 +862,7 @@
     "",
     "Pake &aEnergi&r dan punya jangkauan terbatas, tapi tenang jangkauannya masih lumayan jauh! ",
     "",
-    "&7Unit&r ini gak bisa kerja sama &2Farming &7Unit&r atau &7Shearing Unit&r.",
+    "&7Unit&r ini gak bisa kerja sama &2Farming &7Unit&r atau &7Shearing Unit&r."
   ],
   "quest.05DA7F48E2A1B77F.title": "&a&lRobit",
   "quest.302E9BC711779A4A.quest_desc": [
@@ -876,7 +876,7 @@
     "",
     "Gak, jangan dimakan. Ini bukan Kue beneran! ",
     "",
-    "Panggang &eYellow Cake Uranium&r di &c&lChemical &eOxidizer&r buat bikin &aUranium Oxide&r.",
+    "Panggang &eYellow Cake Uranium&r di &c&lChemical &eOxidizer&r buat bikin &aUranium Oxide&r."
   ],
   "quest.32ABE5D734703B9C.quest_subtitle": "Bodyarmor",
   "quest.27195E9A3482C158.title": "&bInhalation Purification &7Unit",
@@ -890,7 +890,7 @@
     "",
     "&7Module Unit&r ini bakal kasih &aNight Vision&r pas lo pake &a&lMekaSuit Helmet&r. ",
     "",
-    "Meski iya, banyak &eItem&r yang bikin ini gak guna, gue tetep bakal kasih tau!",
+    "Meski iya, banyak &eItem&r yang bikin ini gak guna, gue tetep bakal kasih tau!"
   ],
   "quest.54E0B946BAC13654.quest_desc": [
     "Secara teknis &a&lEnergized Induction Matrix&r paling kecil (yang berfungsi) yang bisa kita bikin cuma punya 1 &aInduction Cell &fdan &aInduction Provider&r tapi semua dibuat dengan cara yang sama. ",
@@ -907,7 +907,7 @@
     "{image:atm:textures/questpics/mek/mek_matrix1.png width:100 height:75 align:center}",
     "{image:atm:textures/questpics/mek/mek_matrix2.png width:100 height:90 align:center}",
     "{image:atm:textures/questpics/mek/mek_matrix3.png width:100 height:100 align:center}",
-    "{image:atm:textures/questpics/mek/mek_matrix4.png width:100 height:110 align:center}",
+    "{image:atm:textures/questpics/mek/mek_matrix4.png width:100 height:110 align:center}"
   ],
   "quest.3526D444F81AD6D9.title": "&4Attack Amplification &7Unit",
   "quest.4E18E28BDF6B7983.quest_desc": [
@@ -917,14 +917,14 @@
     "",
     "Kalo lo mau pake &9Air&r buat dinginkan &c&lFusion Reactor&r, lo butuh 2 &cPort&r lagi. 1 buat Input &9Air&r dan 1 buat Output Steam. ",
     "",
-    "Kayak Port lain, kita bisa pake &3Configurator&r buat set apakah &cPort&r Input atau Output!",
+    "Kayak Port lain, kita bisa pake &3Configurator&r buat set apakah &cPort&r Input atau Output!"
   ],
   "quest.23B68F19A04AF5D7.quest_desc": [
     "Banyak &a&lMekaSuit Pants&r &7Unit&r ini kerjanya kayak Enchantment. ",
     "",
     "Yang ini 2 dalam 1! Air Affinity sama Aqua Affinity. ",
     "",
-    "Lo gak bakal kena penalti Mining lagi pas Berenang atau Terbang atau Jatuh.",
+    "Lo gak bakal kena penalti Mining lagi pas Berenang atau Terbang atau Jatuh."
   ],
   "quest.6A1174845810C7A1.title": "&l&7Modification Station",
   "quest.369DADE3B3D8416F.title": "&aTritium",
@@ -933,7 +933,7 @@
     "",
     "Keduanya harus di-Install buat pake mereka! ",
     "",
-    "Jadi apa Upgrade-nya? Ya lo bakal langsung berhenti pas lo berhenti pencet tombol Movement saat Terbang. Lo bisa naik lebih cepet! Bahkan bisa Terbang terus!",
+    "Jadi apa Upgrade-nya? Ya lo bakal langsung berhenti pas lo berhenti pencet tombol Movement saat Terbang. Lo bisa naik lebih cepet! Bahkan bisa Terbang terus!"
   ],
   "quest.123C0417D85B9DB2.quest_subtitle": "Helmet",
   "quest.6518480251F0565A.quest_subtitle": "Meka-Tool",
@@ -952,7 +952,7 @@
     "",
     "Pake &dAntimatter&r, &aEnergi&r, sama &eItem&r tertentu buat bikin &eItem&r baru (dan biasanya langka). Beberapa bahkan gak bisa di-Craft! ",
     "",
-    "Kayak &5Amethyst&f jadi &9Echo Shard&f, &eGolden Apple&f jadi &eEnchanted Golden Apple&r, bahkan Egg jadi &dDragon Egg&r!",
+    "Kayak &5Amethyst&f jadi &9Echo Shard&f, &eGolden Apple&f jadi &eEnchanted Golden Apple&r, bahkan Egg jadi &dDragon Egg&r!"
   ],
   "quest.011D8CADA29C9C70.quest_desc": [
     "&eQIO Drive&r nentuin Storage di &e&lQIO Drive Array&r. ",
@@ -969,7 +969,7 @@
     "",
     "&bTime-Dilating QIO Drive&r: bisa nyimpen 1,048k Item sama 1,024 Item Type. ",
     "",
-    "&dSupermassive QIO Drive&r: butuh &dAntimatter&r buat Craft tapi jelas kasih Storage paling banyak. Bisa 16b Item sama 8,192 Item Type.",
+    "&dSupermassive QIO Drive&r: butuh &dAntimatter&r buat Craft tapi jelas kasih Storage paling banyak. Bisa 16b Item sama 8,192 Item Type."
   ],
   "quest.5AC68C8A4024F4C9.quest_subtitle": "Semua",
   "task.363BADA865C39474.title": "Hak Cipta Dilindungi",
@@ -992,7 +992,7 @@
     "",
     "Tombol di bawah Tombol Crafting ngaruhin Shift Click &eItem&r dari Inventory kita. Antara bakal kirim ke Jendela Crafting yang terbuka, atau ke &e&lQIO System&r. ",
     "",
-    "Tombol terakhir dipake sama &lEMI&r buat otomatis nge-set Recipe. Blok yang diganti bakal ditaro di Inventory lo, atau balik ke &e&lQIO System&r.",
+    "Tombol terakhir dipake sama &lEMI&r buat otomatis nge-set Recipe. Blok yang diganti bakal ditaro di Inventory lo, atau balik ke &e&lQIO System&r."
   ],
   "quest.141D68BAD039784B.quest_desc": [
     "&6&lThermoelectric Boiler&r bisa dipake buat dapetin &6Superheated Sodium&r sama &9Air&r terus daur ulang jadi Sodium sama Steam! ",
@@ -1003,7 +1003,7 @@
     "",
     "&6Superheated Sodium&r sama &9Air&r bakal dimasukin lewat Input &6Port&r (Port Input terpisah). ",
     "",
-    "Sodium yang udah dingin, bakal dikeluarin lewat Output &6Port&r. Dan Steam dapet &6Port&r Output Steam sendiri!",
+    "Sodium yang udah dingin, bakal dikeluarin lewat Output &6Port&r. Dan Steam dapet &6Port&r Output Steam sendiri!"
   ],
   "quest.3561A33758A1E8C3.quest_subtitle": "Gabungin 2 Elemen jadi 1",
   "quest.4BAF44FCA0894DE8.title": "Pake &eMatahari&r buat bikin &aPolonium",
@@ -1017,7 +1017,7 @@
     "",
     "Gabungin 1,000mB &9Air&r, dengan 1,000mB &3Plutonium&r, sama 1 &dFluorite Dust&r buat bikin 1 &3Plutonium Pellet&r dan 1,000mB &8Spent Nuclear Waste&r. ",
     "",
-    "&dFluorite Dust&r bisa dibuat kayak Metal Dust pada umumnya: &4&lCrusher&r, &d&lEnrichment Chamber&r, atau bahkan Ore Hammer!",
+    "&dFluorite Dust&r bisa dibuat kayak Metal Dust pada umumnya: &4&lCrusher&r, &d&lEnrichment Chamber&r, atau bahkan Ore Hammer!"
   ],
   "task.59F0226D83026397.title": "Hak Cipta Dilindungi",
   "quest.123C0417D85B9DB2.quest_desc": [
@@ -1025,12 +1025,12 @@
     "",
     "Makin banyak yang ditambah, makin banyak FE yang dihasilin. ",
     "",
-    "Iya, kerjanya persis kayak &eSolar Generator&r biasa... &eSiang hari&r dan kena langsung sama &bLangit&r!",
+    "Iya, kerjanya persis kayak &eSolar Generator&r biasa... &eSiang hari&r dan kena langsung sama &bLangit&r!"
   ],
   "quest.48F496BD0FFE5A34.quest_desc": [
     "&4Magnetic &9Attraction &7Unit&r kerjanya kayak Simple Magnet. Pas dipake/dipakai, bakal narik &eItem&r ke arah lo yang di luar jangkauan. ",
     "",
-    "Makin banyak &4Magnetic &9Attraction &7Unit&r makin jauh &eItem&r yang bisa ditarik ke arah lo.",
+    "Makin banyak &4Magnetic &9Attraction &7Unit&r makin jauh &eItem&r yang bisa ditarik ke arah lo."
   ],
   "quest.7846B7FFC3DD85C5.quest_desc": [
     "&d&lSuper-Critical Phase Shifter&r (&d&lS.P.S.&r) bakal ubah &aPolonium&r jadi &dAntimatter&r. ",
@@ -1038,7 +1038,7 @@
     "Buat lakuin itu, kita butuh &aPolonium&r, &aEnergi&r, tempat buat campur keduanya, sama tempat buat keluarin &dAntimatter&r! ",
     "",
     "Jadi kita butuh &dPort&r buat masing-masing! ",
-    "2 &dPort&r buat &aEnergi&r di samping, 1 &dPort&r buat kasih &d&lSPS&r &aPolonium&r, sama yang terakhir buat keluarin &dAntimatter&r.",
+    "2 &dPort&r buat &aEnergi&r di samping, 1 &dPort&r buat kasih &d&lSPS&r &aPolonium&r, sama yang terakhir buat keluarin &dAntimatter&r."
   ],
   "quest.00E19377BAE5DD6A.title": "&7Shearing Unit",
   "quest.5A088F8402230BA5.title": "&2Fission Reactor Port",
@@ -1050,7 +1050,7 @@
     "",
     "Sekarang lo bisa Klik Kanan dan set Network Frequency ke &e&lQIO System&r. ",
     "",
-    "Boom semua yang &eQIO Dashboard&r bisa, kita bisa lakuin dengan temen kecil ini!",
+    "Boom semua yang &eQIO Dashboard&r bisa, kita bisa lakuin dengan temen kecil ini!"
   ],
   "quest.141D68BAD039784B.title": "&6Boiler Port",
   "quest.4869D9DBDD1A15CD.title": "&cC&6o&el&ao&br &cM&6o&ed&au&bl&ca&6t&ei&ao&bn &7Unit",
@@ -1059,7 +1059,7 @@
   "quest.7B385FD1CBE02C85.quest_desc": [
     "Kalo kita pake &9Air&r sebagai &bCoolant&r, kita bakal dapet Steam sebagai produk samping! ",
     "",
-    "Sekarang apa yang kita lakuin sama itu?",
+    "Sekarang apa yang kita lakuin sama itu?"
   ],
   "quest.4F9C8D90ACF563F5.quest_subtitle": "Celana",
   "quest.02C6132919DEAF2A.quest_desc": [
@@ -1067,7 +1067,7 @@
     "",
     "Di atas layer itu kita butuh layer baru, yang ini penuh &aElectromagnetic Coil&r. Ini bakal digerakin sama &9Rotational Complex&r, mereka gerak bareng itu yang bikin &aEnergi&r lewat Gaya Magnetnya. Sama kayak di Pembangkit Listrik Tenaga Air! ",
     "",
-    "Di atas &aElectromagnetic Coil&r bisa pake &9Saturating Condenser&r yang bakal daur ulang Steam jadi &9Air&r! &9Air&r-nya bakal dikeluarin lewat &9Vent&r.",
+    "Di atas &aElectromagnetic Coil&r bisa pake &9Saturating Condenser&r yang bakal daur ulang Steam jadi &9Air&r! &9Air&r-nya bakal dikeluarin lewat &9Vent&r."
   ],
   "quest.078B69E9362A5496.quest_desc": [
     "Iya, &5&lMekanism&r segede itu! ",
@@ -1080,7 +1080,7 @@
     "",
     "Terus, bikin &bOxygen&r dengan proses &9Air&r lewat &9&lElectrolytic Separator&r. ",
     "",
-    "Sekarang kita bisa &cTubing&r &bOxygen&r sama &eSulfur Dioxide&r ke &c&lChemical Infuser&r buat bikin &cSulfur Trioxide&r.",
+    "Sekarang kita bisa &cTubing&r &bOxygen&r sama &eSulfur Dioxide&r ke &c&lChemical Infuser&r buat bikin &cSulfur Trioxide&r."
   ],
   "quest.05DA7F48E2A1B77F.quest_desc": [
     "Kenalan sama &a&lRobit&r! Dia Temen Robot baru lo! ",
@@ -1093,7 +1093,7 @@
     "",
     "Di bawah &aEnergy Slot&r ada Tombol buat set Pekerjaannya. Pickup: bikin &a&lRobit&r ngambil &eItem&r dari tanah terus taro di Inventory-nya. Follow: bikin &a&lRobit&r ikutin lo atau berhenti di tempat dia. ",
     "",
-    "Di kanan banget, ada Tombol lagi! Yang pertama, bakal munculin menu utama &a&lRobit&r. Crafting bakal buka Crafting Table di dalam &a&lRobit&r! Inventory bakal buka Inventory &a&lRobit&r. Di sini lo bisa nyimpen &eItem&r atau tempat &eItem&r yang diambil. Smelting bakal pake &aEnergi&r buat Smelt &eItem&r kayak Furnace. Repairing bakal bikin lo gabungin dua &eItem&r buat Repair Durability-nya.",
+    "Di kanan banget, ada Tombol lagi! Yang pertama, bakal munculin menu utama &a&lRobit&r. Crafting bakal buka Crafting Table di dalam &a&lRobit&r! Inventory bakal buka Inventory &a&lRobit&r. Di sini lo bisa nyimpen &eItem&r atau tempat &eItem&r yang diambil. Smelting bakal pake &aEnergi&r buat Smelt &eItem&r kayak Furnace. Repairing bakal bikin lo gabungin dua &eItem&r buat Repair Durability-nya."
   ],
   "quest.5AEA705D6A64A982.title": "Clock Switch",
   "quest.50F23B2688D7E699.quest_desc": [
@@ -1105,7 +1105,7 @@
     "",
     "Tapi akhirnya, kita dapet! &eItem&r paling berharga di &5&lMekanism&r! &dAntimatter Pellet&r. ",
     "",
-    "Sekarang kita bisa bikin MekaSuit, lebih banyak storage buat &e&lQIO&r, bahkan &6&lATM Star&r!",
+    "Sekarang kita bisa bikin MekaSuit, lebih banyak storage buat &e&lQIO&r, bahkan &6&lATM Star&r!"
   ],
   "quest.7B0764DDE94E73D0.quest_desc": [
     "Di &2&lReaktor&r yang lebih gede kita butuh fail safe yang lebih canggih. ",
@@ -1119,7 +1119,7 @@
     "",
     "Di Blok itu, taro &4Redstone Torch&r ke arah &2FRLA&r kedua. ",
     "",
-    "Habis itu, taro &4Redstone Dust&r di sebelah &4Torch&r, sambil di X/Z Level yang sama dengan &2FRLA&r kedua. Dan terakhir, taro &4Redstone Repeater&r kedua dari &4Redstone Dust&r ke &2FRLA&r kedua.",
+    "Habis itu, taro &4Redstone Dust&r di sebelah &4Torch&r, sambil di X/Z Level yang sama dengan &2FRLA&r kedua. Dan terakhir, taro &4Redstone Repeater&r kedua dari &4Redstone Dust&r ke &2FRLA&r kedua."
   ],
   "quest.52B3955A80DB0B4A.quest_desc": [
     "&6Blasting&r gak mirip Enchantment &2&lVanilla&r, tapi lebih ke Modded! ",
@@ -1128,7 +1128,7 @@
     "",
     "Default adalah 1x1 alias 1 Blok. Kita bisa ganti jadi 3x3, 5x5, 7x7, sama 9x9. ",
     "",
-    "Iya, Nambang kotak 9x9 bakal butuh lebih banyak &aEnergi&r daripada Nambang 1 Blok.",
+    "Iya, Nambang kotak 9x9 bakal butuh lebih banyak &aEnergi&r daripada Nambang 1 Blok."
   ],
   "quest.4869D9DBDD1A15CD.quest_subtitle": "Semua Armor",
   "quest.7177653B736AB10E.quest_desc": [
@@ -1140,14 +1140,14 @@
     "",
     "Gimana cara bikin &eHohlraum&r? Tinggal &9Infuse &f4 &eGold Dust&r dengan 10mb &0Carbon&r di &9&lMetallurgic Infuser&r buat Craft &eHohlraum&r. ",
     "",
-    "Oh tunggu keluar kosong, masukin ke &5Mesin&r yang punya &5D-T Fuel&r buat isi. Terus, taro di Slot di GUI &c&lFusion Reactor&r, dan siap!",
+    "Oh tunggu keluar kosong, masukin ke &5Mesin&r yang punya &5D-T Fuel&r buat isi. Terus, taro di Slot di GUI &c&lFusion Reactor&r, dan siap!"
   ],
   "quest.77B6A7151B3E5980.quest_desc": [
     "&aVein Mining&r adalah FTB Ultimine yang terbatas. ",
     "",
     "Pas kita Nambang Ore atau Log, Blok yang sama yang nyambung bakal ikut hancur. ",
     "",
-    "Hemat banyak waktu... tapi kita juga punya FTB Ultimine... jadi. ",
+    "Hemat banyak waktu... tapi kita juga punya FTB Ultimine... jadi. "
   ],
   "quest.5B18676A77CD6069.quest_subtitle": "(QIO)",
   "quest.7B0764DDE94E73D0.title": "Fail Safe Canggih",
@@ -1158,7 +1158,7 @@
     "",
     "Lo perlu enable yang diset di Config. Lo gak bisa bikin Soil sama Farmland dari Grass yang sama! ",
     "",
-    "Kita gak bisa pake ini sama &7Shearing Unit&r atau &5Teleportation &7Unit&r.",
+    "Kita gak bisa pake ini sama &7Shearing Unit&r atau &5Teleportation &7Unit&r."
   ],
   "quest.795B80BF12D23897.quest_desc": [
     "Ada di namanya, tapi karena ini Treasure Enchantment gak semua orang tau. ",
@@ -1167,7 +1167,7 @@
     "",
     "&bEs&r gak bakal bertahan selamanya, bakal cair sebentar lagi! ",
     "",
-    "Makin banyak Frost Walker, makin banyak &bEs&r!",
+    "Makin banyak Frost Walker, makin banyak &bEs&r!"
   ],
   "quest.298A7BED5C2C7582.title": "&aInduction Cell",
   "quest.22171982D22CE15F.quest_desc": [
@@ -1175,7 +1175,7 @@
     "",
     "Ini penting buat jaga semua &a&lPart&r tetep Charged. ",
     "",
-    "Dan itu penting buat jaga lo tetep hidup!",
+    "Dan itu penting buat jaga lo tetep hidup!"
   ],
   "quest.7ECE00D12CFC50A4.quest_subtitle": "Meka-Tool",
   "quest.0133DA323E24A455.quest_subtitle": "Helmet",
@@ -1184,7 +1184,7 @@
     "",
     "Pas lo jalan di &6Magma&f, lewat &6Api&f, atau di &6Lava&r lo bakal dapet &aEnergi&r di &a&lMekaSuit Pants&r. ",
     "",
-    "Kalo punya &aCharge Distribution &7Unit&r di &a&lMekaSuit Bodyarmor&r, juga bakal Charge &a&lMekaSuit Part&r lain.",
+    "Kalo punya &aCharge Distribution &7Unit&r di &a&lMekaSuit Bodyarmor&r, juga bakal Charge &a&lMekaSuit Part&r lain."
   ],
   "quest.7ECE00D12CFC50A4.quest_desc": [
     "&bSilk Touch &7Unit&r bakal kerja kayak Enchantment Silk Touch buat &dMeka-Tool&r. ",
@@ -1193,7 +1193,7 @@
     "",
     "Jadi lo bisa ambil Stone sama Ore plus Grass sama Mycelium. ",
     "",
-    "Kita gak bisa pake &7Unit&r ini sama &dOre Refinement &7Unit&r di &dMeka-Tool&r.",
+    "Kita gak bisa pake &7Unit&r ini sama &dOre Refinement &7Unit&r di &dMeka-Tool&r."
   ],
-  "quest.298A7BED5C2C7582.quest_subtitle": "Storage",
+  "quest.298A7BED5C2C7582.quest_subtitle": "Storage"
 }

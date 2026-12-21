@@ -1,0 +1,13 @@
+name = "ATM: Compat"
+filename = "atmcompat-26.1.2-1.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "77bf5297c1eb072a1bbd381f157f5c60cc0fd6ff"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9631627
+project-id = 1730581

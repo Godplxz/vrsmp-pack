@@ -1,0 +1,13 @@
+name = "ForceCraft"
+filename = "ForceCraft-26.1.2-7.0.9.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "069b7ba5118e6a39bda99616d595d395282b1e63"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9777701
+project-id = 454802

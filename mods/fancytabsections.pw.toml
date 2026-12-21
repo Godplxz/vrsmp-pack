@@ -1,0 +1,13 @@
+name = "Fancy Tab Sections 6.2-NEOFORGE-26.1.2"
+filename = "fancytabsections-6.2-NEOFORGE-26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/K0NYarUG/versions/yWigbWI3/fancytabsections-6.2-NEOFORGE-26.1.2.jar"
+hash-format = "sha512"
+hash = "4cd2633667fb63256690ebd46d467f69601fb112502eea37c7212523a3b3f5c406a9b2a811d8ec40aeec39d41bf784d5f14e4b7764d5b1b01c7e183e46d9b2a4"
+
+[update]
+[update.modrinth]
+mod-id = "K0NYarUG"
+version = "yWigbWI3"

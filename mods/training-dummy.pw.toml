@@ -1,0 +1,13 @@
+name = "Training Dummy"
+filename = "trainingdummy-1.12.0-mc26.1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "086d8f24a188fbb7349177bd4ad9c4cbd8bc3cdc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10267960
+project-id = 1650278

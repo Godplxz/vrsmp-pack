@@ -22,7 +22,7 @@ $ServerEvents.recipes((allthemods) -> {
     .id("allthemods:essence/industrialforegoing/rubber")
   }
 
-  if ($Platform.isLoaded("hostilenetworks") && $Platform.isLoaded("reliquary")) {
+  if ($Platform.isLoaded("hostilenetworks")) {
     allthemods
     .shaped("mysticalagradditions:withering_soul", ["PRP", "BSB", "PRP"], [
         B: "productivebees:configurable_comb[productivebees:bee_type=\"productivebees:withered\"]",

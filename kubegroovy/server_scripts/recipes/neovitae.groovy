@@ -131,7 +131,7 @@ $ServerEvents.recipes(allthemods -> {
     ]
   ]
 
-  if ($Platform.isLoaded("geore")) for (def geore: georeMeteor) {
+  for (def geore: georeMeteor) {
     allthemods.recipes.neovitaeMeteor([
         [
           radius: 5,
@@ -184,7 +184,7 @@ $ServerEvents.recipes(allthemods -> {
     "unobtainium"
   ]
 
-  if ($Platform.isLoaded("geore")) for (def cat: georeCats) {
+  for (def cat: georeCats) {
     allthemods.recipes.occultismRitual("occultism:craft", "occultism:crystalline_infusion",[
         "occultism:book_of_binding_bound_foliot",
         "occultism:spirit_attuned_crystal",
@@ -299,7 +299,7 @@ $ServerEvents.recipes(allthemods -> {
     ]
   ]
 
-  if ($Platform.isLoaded("geore")) for (def mat: georeMats) {
+  for (def mat: georeMats) {
     allthemods.recipes.occultismRitual("occultism:craft", "occultism:crystalline_infusion", [
         "occultism:book_of_binding_bound_foliot",
         "occultism:spirit_attuned_crystal",

@@ -1,0 +1,13 @@
+name = "Agritech: Evolved (ATE) 2.2.0.9+neoforge-mc26.1.2"
+filename = "agritechevolved-2.2.0.9-neoforge-mc26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4dvZSdWl/versions/icaf6HWi/agritechevolved-2.2.0.9%2Bneoforge-mc26.1.2.jar"
+hash-format = "sha512"
+hash = "b6216f340c633da7df59881e29110850bc4320da0a216176c3dc7460fbbef55a21d273dffd1c43d9443bc7ecb1b65a3a1e4dfcc2f1278820be0a08f374d59f63"
+
+[update]
+[update.modrinth]
+mod-id = "4dvZSdWl"
+version = "icaf6HWi"

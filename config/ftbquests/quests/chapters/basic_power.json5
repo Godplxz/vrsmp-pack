@@ -470,12 +470,8 @@
           id: "4F94B0F7122D1380",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "rftoolspower:power_core1",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "rftoolspower:power_core1",
-              "ftbquests:missing_item_count": 1,
-            },
           },
           count: 2,
           random_bonus: 2,

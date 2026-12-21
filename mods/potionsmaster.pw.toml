@@ -1,0 +1,13 @@
+name = "Potions Master"
+filename = "potionsmaster-26.1.2.122-2.0.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "be545ad237abb1174fb089eb3e3123154c2c6584"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9500337
+project-id = 356801

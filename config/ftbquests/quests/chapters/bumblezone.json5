@@ -381,17 +381,13 @@
     },
     {
       icon: {
-        id: "ftbquests:missing_item",
+        id: "irons_jewelry:ring",
         count: 1,
         components: {
-          "ftbquests:missing_item": "irons_jewelry:ring",
-          "ftbquests:missing_item_count": 1,
-          "ftbquests:missing_item_data": {
-            "irons_jewelry:jewelry_data": {
-              pattern: "irons_jewelry:simple_band",
-              parts: {
-                "irons_jewelry:band_simple": "irons_jewelry:copper",
-              },
+          "irons_jewelry:jewelry_data": {
+            pattern: "irons_jewelry:simple_band",
+            parts: {
+              "irons_jewelry:band_simple": "irons_jewelry:copper",
             },
           },
         },

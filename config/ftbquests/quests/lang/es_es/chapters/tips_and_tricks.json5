@@ -13,7 +13,7 @@
   "quest.28E60192912BEBAD.title": "&l&2Easy Villagers",
   "quest.0790D3BB481162A6.title": "Fabricando... ¡en un Palo!",
   "quest.0C856BBB1679A7DD.quest_desc": [
-    "¡En esta página, encontrarás algunos objetos útiles e información para ayudarte en tu viaje!",
+    "¡En esta página, encontrarás algunos objetos útiles e información para ayudarte en tu viaje!"
   ],
   "quest.7EC8814940C4C3D7.quest_subtitle": "Cariño, me encogí",
   "quest.47043AF7D1FABC43.quest_desc": [
@@ -21,12 +21,12 @@
     "",
     "Simplemente pon un Objeto Encantado en la Ranura Izquierda y un Libro en la Ranura Central. ¡Entonces, los Encantamientos irán a la Ranura Derecha en forma de Libro! ",
     "",
-    "También puedes usar Libros Encantados en lugar del Objeto para dividir sus Encantamientos.",
+    "También puedes usar Libros Encantados en lugar del Objeto para dividir sus Encantamientos."
   ],
   "quest.7A514E27E1A7FE32.quest_desc": [
     "Los diamantes también nos permiten crear algunos artilugios geniales para ayudarnos a construir usando el mod &l&cArtilugios de Construcción&r.",
     "",
-    "Estas son excelentes herramientas para ayudarte a construir bases más grandes, o para despejar espacio usando el &cArtilugio de Destrucción&r.",
+    "Estas son excelentes herramientas para ayudarte a construir bases más grandes, o para despejar espacio usando el &cArtilugio de Destrucción&r."
   ],
   "quest.637981B64BBE0D92.title": "&l&aCargando Artilugios",
   "quest.219AA017149C36E2.quest_subtitle": "¡No más Comerciantes Molestos!",
@@ -35,12 +35,12 @@
     "",
     "Como todos los packs de &6AllTheMods&r están licenciados bajo &eTodos los Derechos Reservados&r, esta Misión no puede ser utilizada en ningún pack público no lanzado por el &6Equipo de AllTheMods&r sin permiso explícito.",
     "",
-    "Esta misión está intencionalmente oculta, si estás viendo esto, estás en modo edición.",
+    "Esta misión está intencionalmente oculta, si estás viendo esto, estás en modo edición."
   ],
   "quest.5EE945A1185E8336.quest_desc": [
     "¡&l&7Almacenamiento Funcional&r añade &7Cajones&r que pueden contener varias pilas de un objeto. ¡Estos se pueden mejorar para contener aún más pilas!",
     "",
-    "¡Esto es genial para objetos de los que obtienes muchos, como Adoquín o Semillas!",
+    "¡Esto es genial para objetos de los que obtienes muchos, como Adoquín o Semillas!"
   ],
   "quest.32ECD93A8F2FAB8F.quest_desc": [
     "Los &6Jetpacks&r son una forma querida de moverse. ",
@@ -55,7 +55,7 @@
     "",
     "Para aquellos que no disfrutan cayendo, entonces pueden activar Flotar (Sin asignar), cuando esté activado Volarás a la misma altitud; pudiendo ir más alto con (Espacio) y más bajo con (Shift). ",
     "",
-    "Para ajustar qué tan rápido vuelas, cambia tu Acelerador. ¡Disminuirlo es (,) por defecto y aumentarlo es (.) por defecto!",
+    "Para ajustar qué tan rápido vuelas, cambia tu Acelerador. ¡Disminuirlo es (,) por defecto y aumentarlo es (.) por defecto!"
   ],
   "quest.70B6C9409AE69284.quest_subtitle": "Ayuda a Encontrar Biomas/Estructuras",
   "quest.7EC8814940C4C3D7.title": "Dispositivo de Encogimiento Personal",
@@ -64,7 +64,7 @@
   "quest.219AA017149C36E2.quest_desc": [
     "¡Las Alfombras de Comerciante Atrapado matarán instantáneamente a cualquier Comerciante Ambulante que aparezca cerca!",
     "",
-    "Estos podrían ser los mejores objetos de todo el pack.",
+    "Estos podrían ser los mejores objetos de todo el pack."
   ],
   "quest.6E17595887A051C2.title": "Más Profesiones",
   "quest.6E17595887A051C2.quest_desc": [
@@ -93,13 +93,13 @@
     "",
     "Estación de Carga: &4Mecánico de Presión&r ",
     "",
-    "Sierra: &8Carpintero&r",
+    "Sierra: &8Carpintero&r"
   ],
   "task.47A1F59A538E3C4B.title": "Artilugios de Construcción",
   "quest.722978AC0C1B2649.quest_desc": [
     "Objeto fácil para automatizar &9agua&r infinita. ",
     "",
-    "¿Necesitas más &9agua&r? ¡Haz otro!",
+    "¿Necesitas más &9agua&r? ¡Haz otro!"
   ],
   "quest.51538F4DCE24E3E7.title": "&l&5Multi&f-&2Pistón",
   "quest.3B4BF42C55C8BBBF.quest_desc": [
@@ -111,7 +111,7 @@
     "",
     "Si no deseas continuar usando el &4Imán&r (encuentro que esto sucede cerca de Granjas de Mobs) entonces simplemente Haz Click Derecho con él de nuevo para desactivarlo. ",
     "",
-    "¡También puede mejorarse para aumentar el rango!",
+    "¡También puede mejorarse para aumentar el rango!"
   ],
   "quest.722978AC0C1B2649.title": "&9Agua&r Infinita",
   "quest.722978AC0C1B2649.quest_subtitle": "Puede usarse como Refrigerante de Reactor",
@@ -123,7 +123,7 @@
     "",
     "¡&l&2Easy Villagers&r es un mod para hacer que todo sea mucho más fácil de manejar! Para empezar, puedes recoger a un aldeano haciendo shift-clic derecho en ellos. ¡Luego pueden colocarse fácilmente en el mundo, o en bloques específicos del mod &l&2Easy Villager&r!",
     "",
-    "Puedes buscar &d@EasyVillagers&r en JEI para ver los bloques que ofrece el mod!",
+    "Puedes buscar &d@EasyVillagers&r en JEI para ver los bloques que ofrece el mod!"
   ],
   "task.58E3131A3EA2661E.title": "Brújulas",
   "quest.51538F4DCE24E3E7.quest_desc": [
@@ -134,12 +134,12 @@
     "El Espaciado es cuántos Bloques quieres que se muevan desde ese lado, si lo pones en 3, moverá 3 Bloques de un lado a otro.\\nSi lo pones en 30, se moverán 30 Bloques. ",
     "",
     "La Velocidad es simplemente qué tan rápido los mueve.\\n",
-    "Necesitará una &cSeñal de Redstone&r para funcionar realmente, y algunos Bloques como Cofres, no los puede mover.",
+    "Necesitará una &cSeñal de Redstone&r para funcionar realmente, y algunos Bloques como Cofres, no los puede mover."
   ],
   "quest.0790D3BB481162A6.quest_desc": [
     "¿Necesitas una Mesa de Fabricación portátil? ¿Qué tal una Mesa de Herrería portátil? ",
     "",
-    "¡&l&8Crafting On A Stick&r añade versiones portátiles de algunas de tus estaciones de fabricación favoritas! Esto es imprescindible en el juego temprano.",
+    "¡&l&8Crafting On A Stick&r añade versiones portátiles de algunas de tus estaciones de fabricación favoritas! Esto es imprescindible en el juego temprano."
   ],
   "quest.5EE945A1185E8336.quest_subtitle": "¿Cajones de Almacenamiento?",
   "quest.0E9CE6241CDBC420.quest_desc": [
@@ -149,24 +149,24 @@
     "",
     "Necesita Energía para funcionar, ¡pero vale la pena, tiene un rango enorme! ",
     "",
-    "El &9Agua&r recolectada en ella necesitará ser bombeada hacia afuera.",
+    "El &9Agua&r recolectada en ella necesitará ser bombeada hacia afuera."
   ],
   "quest.637981B64BBE0D92.quest_desc": [
     "La &aEstación de Carga&r es un Bloque muy útil al Principio del Juego. ",
     "",
     "Claramente se usa para cargar Objetos. O bien Entuba Energía o usa Combustible de Horno para generar Energía en forma de FE. ",
     "",
-    "Luego, puedes poner cualquier Objeto que necesite cargarse en la Ranura más a la Derecha.",
+    "Luego, puedes poner cualquier Objeto que necesite cargarse en la Ranura más a la Derecha."
   ],
   "quest.378C95C18798D413.quest_desc": [
     "Una forma rápida de cambiar entre herramientas.",
     "",
-    "Mejora con bolsas de cinturón en un yunque para aumentar la capacidad.",
+    "Mejora con bolsas de cinturón en un yunque para aumentar la capacidad."
   ],
   "quest.5EE945A1185E8336.title": "&l&7Almacenamiento Funcional&r",
   "quest.28E60192912BEBAD.quest_subtitle": "Aldeanos, hechos fáciles",
   "quest.7EC8814940C4C3D7.quest_desc": [
-    "Usa este objeto para encogerte. Útil para trabajar en automatización y también simplemente divertido en general.",
+    "Usa este objeto para encogerte. Útil para trabajar en automatización y también simplemente divertido en general."
   ],
   "task.3B1F1A7CAC8B7BC7.title": "Cajones",
   "task.6A965CD027BF762F.title": "TodosLosDerechosReservados",
@@ -175,6 +175,6 @@
     "",
     "Selecciona un bioma, luego presiona 'Buscar.' Verás algo de información en la esquina superior izquierda, y la brújula apuntará en la dirección del bioma.",
     "",
-    "La Brújula del Explorador funciona igual pero para estructuras, en lugar de biomas.",
-  ],
+    "La Brújula del Explorador funciona igual pero para estructuras, en lugar de biomas."
+  ]
 }
