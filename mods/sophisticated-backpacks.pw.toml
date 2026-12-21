@@ -1,0 +1,13 @@
+name = "Sophisticated Backpacks"
+filename = "sophisticatedbackpacks-26.1.2-3.26.28.2290.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d774289516130f7c9f2fda31147dc6a1c11ae68b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10219283
+project-id = 422301

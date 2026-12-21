@@ -1,0 +1,13 @@
+name = "Uranus"
+filename = "uranus-3.0-26.1.2-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "35f69ae4673afbdda5f4f02ddc99ece9cd891ccb"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10400326
+project-id = 1010827

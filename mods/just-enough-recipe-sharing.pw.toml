@@ -1,0 +1,13 @@
+name = "Just Enough Recipe Sharing (JERS)"
+filename = "justenoughrecipesharing-neoforge-26.1.2-1.1.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9685431573809ce6251d3df64ebc0b7c1a07ca96"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9433811
+project-id = 1511109

@@ -1,0 +1,13 @@
+name = "Alex's Mobs Continued"
+filename = "alexsmobs-2.3.0-neoforge-26.1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "62cc86e337c64eb1bebc2a697101b51dd619dc38"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9491012
+project-id = 1635121

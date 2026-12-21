@@ -1,0 +1,13 @@
+name = "Silent Gear Metalworks"
+filename = "sgearmetalworks-26.1.2-1.6.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "dd52f08ccc165f752d80c7c618fe2206129c3986"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9635273
+project-id = 1199188

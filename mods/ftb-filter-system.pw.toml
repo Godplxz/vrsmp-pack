@@ -1,0 +1,13 @@
+name = "FTB Filter System"
+filename = "ftb-filter-system-neoforge-26.1.2.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "99d6a2bff03d0a1466aa1ab3f198476dbdf352ea"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9668567
+project-id = 943925

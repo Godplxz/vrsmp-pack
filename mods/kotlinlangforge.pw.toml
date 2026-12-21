@@ -1,0 +1,13 @@
+name = "KotlinLangForge"
+filename = "KotlinLangForge-2.20.2-k2.5.0-3.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2c761024256ebdc4423da3c6d74da449294577ae"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10146579
+project-id = 1244682

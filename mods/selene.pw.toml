@@ -1,0 +1,13 @@
+name = "Moonlight Lib"
+filename = "moonlight-26.1.2-4.4.5-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "55e91660558f9f9a44f9d00accfeb2b478014c4f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10258815
+project-id = 499980

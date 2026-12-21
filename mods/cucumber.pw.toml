@@ -1,0 +1,13 @@
+name = "Cucumber Library"
+filename = "Cucumber-26.1.2-9.0.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3f1bede8ea278e0f6da4f971fc36d1387b28d510"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9459215
+project-id = 272335

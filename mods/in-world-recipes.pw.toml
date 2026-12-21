@@ -1,0 +1,13 @@
+name = "In World Recipes"
+filename = "inworldrecipes-26.1.2-2.6.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3c75b67892c771bcbe13b254a4b6d2fe383ba74d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9350970
+project-id = 1123257

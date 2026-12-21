@@ -1,0 +1,13 @@
+name = "Functional Storage"
+filename = "functionalstorage-26.1.2-1.6.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7ba8cddc42684255cf32f2d4e39a904922e00d91"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9896865
+project-id = 556861

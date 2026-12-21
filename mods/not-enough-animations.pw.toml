@@ -1,0 +1,13 @@
+name = "1.12.8-26.1.2 - NeoForge"
+filename = "notenoughanimations-neoforge-1.12.8-mc26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/MPCX6s5C/versions/lELFAHku/notenoughanimations-neoforge-1.12.8-mc26.1.2.jar"
+hash-format = "sha512"
+hash = "7f8ae9103c11fb54630464201f1997d2e535e897762d66c4e6d0216d32ed0093fd3e3c953f4d84479d223d11924b1e24023a3042a99f2493043db7b538edd769"
+
+[update]
+[update.modrinth]
+mod-id = "MPCX6s5C"
+version = "lELFAHku"

@@ -1,0 +1,13 @@
+name = "Simple Voice Chat"
+filename = "voicechat-neoforge-2.6.28-26.1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "bd2036a4bf596d58c6f0f3584e562ba4941bdb25"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10251468
+project-id = 416089

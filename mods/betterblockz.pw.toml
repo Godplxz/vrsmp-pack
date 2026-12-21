@@ -1,0 +1,13 @@
+name = "BetterBlockZ 0.3.3-26.1.2-neoforge"
+filename = "betterblockz-0.3.3-26.1.2-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/oPU4euBQ/versions/nhuaENIb/betterblockz-0.3.3-26.1.2-neoforge.jar"
+hash-format = "sha512"
+hash = "4d5f647dee9a469fea405b6e3753229ea3c0f10062e948b4374eba0ed9005b355c34e91402f8503f1725e652829b8d1f33aa218382014ad374b2e1dacea20ec7"
+
+[update]
+[update.modrinth]
+mod-id = "oPU4euBQ"
+version = "nhuaENIb"

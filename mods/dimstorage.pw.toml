@@ -1,0 +1,13 @@
+name = "DimStorage"
+filename = "DimStorage-26.1.2-10.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7b5636f3c10453d5af2ed79fc5831a0431844bd3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9354980
+project-id = 353882

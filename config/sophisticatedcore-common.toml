@@ -1,0 +1,3 @@
+#Item registry IDs to disable in recipes and creative tabs
+disabledItems = ["sophisticatedbackpacks:stack_upgrade_omega_tier", "sophisticatedstorage:stack_upgrade_omega_tier"]
+configVersion = 1

@@ -1,0 +1,13 @@
+name = "Additional Lanterns"
+filename = "additionallanterns-1.1.2-neoforge-mc26.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "80108b8163f4261741ac8cff9dfa4ee9d01f8a24"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8393816
+project-id = 501590

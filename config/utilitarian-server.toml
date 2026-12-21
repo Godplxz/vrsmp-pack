@@ -1,0 +1,101 @@
+#Enable No Soliciting module
+noSolicitingEnabled = true
+#Range in chunks for no soliciting banner.
+# Default: 6
+# Range: > 1
+noSolicitingChunkRangeBanner = 6
+#Range in chunks for players holding a restraining order.
+# Default: 6
+# Range: > 1
+noSolicitingChunkRangePlayer = 6
+#Range in chunks for players holding a restraining order.
+# Default: 6
+# Range: > 1
+noSolicitingChunkRangeCarpet = 6
+#Enable No Raider module
+noRaiderEnabled = true
+#Block range for muffling sounds with the sound muffler.
+# Default: 8
+# Range: > 1
+soundMufflerBlockRange = 8
+#How many blocks below a magnet it reaches, both to lift a block and to catch falling and rising blocks.
+# Default: 9
+# Range: 1 ~ 256
+magnetRange = 9
+#Enable Hoe planting module
+hoePlantingEnabled = true
+#Additional height for sugar cane and cactus when growing on snad
+# Default: 3
+# Range: > 0
+additionalGrowthHeight = 3
+#How many extra growth ticks to apply when on snad
+# Default: 5
+# Range: > 0
+additionalGrowthTicks = 5
+#Damage done by drit when you step on it
+# Default: 2.0
+# Range: 0.0 ~ 2.147483647E9
+dritDamage = 2.0
+#Tick rate for the fluid hopper. Lower number is faster ticking.
+# Default: 10
+# Range: > 1
+fluidHopperTickRate = 10
+#Minimum tick rate for the redstone clock. Set this higher if you're worried about performance.
+# Default: 5
+# Range: 1 ~ 24
+minimumRedstoneClockTick = 5
+#Get rid of the "too far away" and "there are monsters nearby" errors when trying to sleep.
+betterSleepEnabled = true
+#Enable No Trampling module
+noTramplingEnabled = true
+#Enable Flower Duplication. Duplicate small flowers when bonemealed just like tall flowers
+flowerDuplicationEnabled = true
+#Enable to let mobs despawn despite them holding items
+despawnWhenHoldingItems = true
+#When true using a wind charge will replenish some of the players air supply
+windChargeAirSupplyEnabled = true
+#How much air should a charge refill. Full air supply for a player is 300.
+# Default: 100
+# Range: > 1
+windChargeAirAmount = 100
+#Enable Cursed Earth module
+cursedEarthEnabled = true
+#Allow using a dye on a shulker to change its color variant.
+shulkerDyeingEnabled = true
+#Speed up leaf decay when a nearby log is broken.
+fastLeafDecayEnabled = true
+#Radius around a broken log to schedule leaf decay ticks. Vanilla leaves decay at distance 7 from a log, so 6 covers all of them.
+# Default: 6
+# Range: 1 ~ 16
+fastLeafDecayRadius = 6
+#Maximum random delay (in ticks) for each scheduled leaf decay. Each leaf picks a delay between 1 and this value so decay looks staggered. 20 ticks = 1 second.
+# Default: 40
+# Range: > 1
+fastLeafDecayMaxDelay = 40
+#Enable the Thicc Torch and Critter Curfew spawn blocking module.
+spawnBlockerEnabled = true
+#How far a Thicc Torch keeps hostile mobs away, in blocks. The distance is measured on each axis on its own, so the protected area is a cube: a radius of 64 covers a 129x129x129 box with the torch in the middle.
+# Default: 64
+# Range: > 1
+thiccTorchRadius = 64
+#How far a Critter Curfew keeps non hostile mobs away, in blocks. Measured the same way as the Thicc Torch radius.
+# Default: 64
+# Range: > 1
+critterCurfewRadius = 64
+#Only stop mobs that appear on their own. Leave this on and mob spawners, spawn eggs, breeding and commands keep working inside the radius. Turn it off to stop mob spawners as well.
+spawnBlockerOnlyNaturalSpawns = true
+#Let the Thicc Torch stop the phantoms that come for players who have not slept. Phantoms do not go through the normal spawn check, so they need their own switch.
+thiccTorchBlocksPhantoms = true
+#Let the Thicc Torch stop zombie sieges that would start inside its radius.
+thiccTorchBlocksVillageSieges = true
+#Changes to the list of mobs the Thicc Torch stops. Out of the box it stops every hostile mob, including hostile mobs added by other mods.
+#Write one entity id per entry, with a + in front to also stop that mob or a - in front to let it spawn again.
+#For example "+minecraft:bat" makes the torch stop bats as well, and "-minecraft:creeper" lets creepers spawn inside it again.
+#Entries that are not a valid entity id are written to the log and ignored.
+thiccTorchEntityOverrides = []
+#Changes to the list of mobs the Critter Curfew stops. Out of the box it stops every mob that is not hostile: animals, bats, squid and the like, including ones added by other mods.
+#Same syntax as the Thicc Torch list: "+minecraft:zombie" also stops zombies, "-minecraft:cow" lets cows spawn again.
+#Entries that are not a valid entity id are written to the log and ignored.
+critterCurfewEntityOverrides = []
+#Also stop spawns that another mod has gone out of its way to allow. Only turn this on in a pack where something else forces mobs to spawn inside the radius anyway.
+spawnBlockerAggressiveChecks = false

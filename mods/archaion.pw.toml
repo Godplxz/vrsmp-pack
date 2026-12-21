@@ -1,0 +1,13 @@
+name = "Archaion: Echoes of the Fallen"
+filename = "archaion-26.1.2-1.4.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "88e92cbeda7f1b1679aba1791ef618e64c9383c2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8784848
+project-id = 1620396

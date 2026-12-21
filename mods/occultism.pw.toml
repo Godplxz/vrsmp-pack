@@ -1,0 +1,13 @@
+name = "Occultism"
+filename = "occultism-26.1.2-neoforge-1.268.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3a2d120131de01fbb64b4ba52e8130d89285f652"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10302953
+project-id = 361026

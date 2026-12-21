@@ -1,0 +1,13 @@
+name = "Productive Bees"
+filename = "productivebees-26.1.2-15.6.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f6cb6c8ecc57d9f7c6ba751c54c7fb7826a9b9ad"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9851867
+project-id = 377897

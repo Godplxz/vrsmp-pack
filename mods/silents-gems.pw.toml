@@ -1,0 +1,13 @@
+name = "Silent's Gems"
+filename = "silentgems-26.1.2-neoforge-5.1.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c371d24fd71ea043a757e55ee26ac6e0eed2b670"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8103909
+project-id = 220311

@@ -1,0 +1,13 @@
+name = "Forbidden and Arcanus"
+filename = "forbidden_arcanus-26.1.2-2.8.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "94ceffaa059a755a6c6da96cfc2c49589f2fceaa"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9774018
+project-id = 309858

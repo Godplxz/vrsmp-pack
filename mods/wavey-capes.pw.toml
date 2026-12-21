@@ -1,0 +1,13 @@
+name = "1.11.3-26.1.2 - NeoForge"
+filename = "waveycapes-neoforge-1.11.3-mc26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kYuIpRLv/versions/D1vDE6CI/waveycapes-neoforge-1.11.3-mc26.1.2.jar"
+hash-format = "sha512"
+hash = "11bc6b10fa40d8caa43adc7380723a6b1d51bd60171f8eb3bd796f5d44f6a70b1bc6342abfa237611ec5f5633d82c07b7d8668302dbdea21bcddbd4dd28bebc1"
+
+[update]
+[update.modrinth]
+mod-id = "kYuIpRLv"
+version = "D1vDE6CI"

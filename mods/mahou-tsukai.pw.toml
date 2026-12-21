@@ -1,0 +1,13 @@
+name = "Mahou Tsukai"
+filename = "mahoutsukai-26.1.2-v1.36.38.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c9fe2da3e9e6f1a04466c143108e5c04a280755b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10126557
+project-id = 342543

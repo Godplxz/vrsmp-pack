@@ -1,0 +1,13 @@
+name = "Fast IP Ping"
+filename = "fast-ip-ping-v1.0.13-mc26.1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "79a942fc7deb96521f0947e4617d359404335890"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10221486
+project-id = 904356

@@ -1,0 +1,13 @@
+name = "Aquaculture 2"
+filename = "Aquaculture-26.1.2-2.9.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "47d6943bdf5041cdfecd72714d1fa525cffb89ca"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9426608
+project-id = 60028

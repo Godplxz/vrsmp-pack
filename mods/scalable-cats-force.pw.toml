@@ -1,0 +1,13 @@
+name = "Scalable Cat's Force"
+filename = "ScalableCatsForce-NeoForge-6.1.1-mc26.1.2-3.9.0-all.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "dc0139447974dfb0ad70835b0c101f8f549ca3f6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8954492
+project-id = 320926

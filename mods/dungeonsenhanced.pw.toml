@@ -1,0 +1,13 @@
+name = "Dungeons Enhanced"
+filename = "dungeons_enhanced-26.1.2-6.4.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "19581f195620ae7aadb94c95e5687472614c26da"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8835473
+project-id = 480715

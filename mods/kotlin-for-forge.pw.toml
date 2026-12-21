@@ -1,0 +1,13 @@
+name = "Kotlin for Forge"
+filename = "kotlinforforge-6.6.0-all.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "96ed834b627e3957f27b78627d16c5f88fc6aa73"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10182188
+project-id = 351264

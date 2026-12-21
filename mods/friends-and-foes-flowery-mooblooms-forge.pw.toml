@@ -1,0 +1,13 @@
+name = "Friends&Foes - Flowery Mooblooms (Forge/NeoForge)"
+filename = "flowerymooblooms-neoforge-3.0.4-mc26.1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3ed96c3ef810ac76fa93aa283319165c1e55d236"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10186750
+project-id = 782443

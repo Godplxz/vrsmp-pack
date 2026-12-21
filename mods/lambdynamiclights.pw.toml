@@ -1,0 +1,13 @@
+name = "LambDynamicLights"
+filename = "lambdynamiclights-4.11.3-26.1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f2baf4ba025e85f1ca137765e23e30269b27d8b0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10123600
+project-id = 393442

@@ -1,0 +1,13 @@
+name = "Architectury API"
+filename = "architectury-neoforge-20.2.19.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fcc0085769b9fae7593ff45334063e0c00a734ed"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9793489
+project-id = 419699

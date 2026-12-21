@@ -1,0 +1,13 @@
+name = "Dungeons and Taverns"
+filename = "dungeons-and-taverns-5.2.0 [NeoForge].jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "823effb1b6a11e8fde56314d1e2ec7a07bbfd4e5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7816696
+project-id = 853794

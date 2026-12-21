@@ -1,0 +1,13 @@
+name = "Traveler's Backpack"
+filename = "travelersbackpack-neoforge-26.1.2-11.2.14.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "28723ebc038e963a43444c3eca0f4f3714d5b27c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10344755
+project-id = 321117

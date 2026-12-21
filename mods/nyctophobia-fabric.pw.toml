@@ -1,0 +1,13 @@
+name = "Nyctophobia (Fabric/Neoforge)"
+filename = "nyctophobia-neoforge-mc26.1.2-2.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "bc21d5c80c43725da688a625a6d11306f3bf425a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9748575
+project-id = 584511

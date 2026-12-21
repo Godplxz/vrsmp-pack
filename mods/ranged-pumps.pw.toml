@@ -1,0 +1,13 @@
+name = "Ranged Pumps"
+filename = "rangedpumps-2.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "39b3b2f5760f338ddad0f4d883751333ae0993ba"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8425210
+project-id = 247496

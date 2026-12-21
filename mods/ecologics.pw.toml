@@ -1,0 +1,13 @@
+name = "Ecologics"
+filename = "Ecologics-NeoFab-26.1.2-2.5.10.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "033d3239bd4513204e16965bb143de567291833e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10227637
+project-id = 570463

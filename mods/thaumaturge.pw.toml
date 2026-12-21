@@ -1,0 +1,13 @@
+name = "Thaumaturge"
+filename = "thaumaturge-26.1.2-NeoForge-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a95554503a7cf9d8e6ca6468ce2f8e1032ee7417"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9428045
+project-id = 1628024

@@ -1,0 +1,13 @@
+name = "Universal Grid"
+filename = "universalgrid-neoforge-26.1.2-1.0.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a86816f16465af8d977483e113c96abcce0f7778"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9574065
+project-id = 536160

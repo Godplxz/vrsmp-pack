@@ -1,0 +1,13 @@
+name = "Zoomify"
+filename = "zoomify-2.17.2-mc26.1.2-universal.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c63fb824608e6404f634e8a087b3486ba09c135f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10155476
+project-id = 574741

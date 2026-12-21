@@ -1,0 +1,13 @@
+name = "Railcraft Reborn"
+filename = "railcraft-reborn-26.1.2-1.4.15.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "128d28fd40ea8d052acc9c5c8cf1bb20839d435f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10306839
+project-id = 901491

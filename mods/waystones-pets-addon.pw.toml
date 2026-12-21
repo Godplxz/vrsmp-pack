@@ -1,0 +1,13 @@
+name = "Waystones Pets Addon"
+filename = "waystonespetsaddon-neoforge-0.1.1-26.1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9106963e38df4a771655d6fcb2fbb8bc74635e9f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9279842
+project-id = 1260141

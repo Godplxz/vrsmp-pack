@@ -1,0 +1,13 @@
+name = "1.120.0"
+filename = "cc-tweaked-26.1.2-forge-1.120.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/gu7yAYhd/versions/AX1iOJxi/cc-tweaked-26.1.2-forge-1.120.0.jar"
+hash-format = "sha512"
+hash = "5d18014f54c969377a1b6fb8612df0a0d36f03f36cd971ff5c85bfc9086bb7131bcc61ffd33f2356cc868345254523ff0edc1f3d1ebf265c97277e42f75858ae"
+
+[update]
+[update.modrinth]
+mod-id = "gu7yAYhd"
+version = "AX1iOJxi"

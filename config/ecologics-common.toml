@@ -1,0 +1,51 @@
+#Ecologics
+
+#Configurations marked with [*] denote that those configurations only work on Fabric, unless otherwise noted. NeoForge side of Ecologics has its own data pack entries.
+#NOTE: As of Fabric API 0.166+ for versions 26.3+, Fabric settings are legacy and will no longer apply if you use the newer version of Fabric API as the mod now uses data-driven biome modifications.
+
+[Animal]
+	#How often (in percentage) should Coconut Crabs spawn when a coconut breaks? Set it to 0.0 to disable this. (Values: 0.0 ~ 1.0) | default: 0.25
+	coconutCrabSpawnChance = 0.25
+	#Spawn Penguins in snowy and icy biomes. [*Fabric] | default: true
+	spawnPenguins = true
+	#Spawn Squirrels in the plains and forest biomes. [*Fabric] | default: true
+	spawnSquirrels = true
+	#Spawn Foxes in all Forest biomes. [*Fabric] | default: true
+	spawnFoxesInForests = true
+	#Spawn Rabbits in all Forest biomes. [*Fabric] | default: true
+	spawnRabbitsInForests = true
+	#Should Foxes attack Squirrels? | default: true
+	foxesAttackSquirrels = true
+	#Should you be able to place Chests on vanilla Camels? Disable for compatibility with certain camel mods. | default: true
+	camelChestsEnabled = true
+
+[Tree]
+	#Vanilla Azalea trees will have azalea logs instead of oak logs. If you disable this, you can still obtain this mod's azalea wood by growing a tree from an Azalea Flower.  [*Fabric Worldgen] | default: true
+	replaceAzaleaTrees = true
+	#Generate Coconut Trees on beaches. [*Fabric] | default: true
+	generateCoconutTrees = true
+	#Generate Walnut trees in plains biomes. [*Fabric] | default: true
+	generateWalnutTrees = true
+	#Generate Maple trees in certain forest biomes. [*Fabric] | default: true
+	generateMapleTrees = true
+	#The probability that Sappy Maple Logs will deplete when the bucket hanging from Spile completely fills up. (Values: 0.0 ~ 1.0) | default: true
+	mapleSapDepletionChance = true
+
+[World Feature]
+	#Should Prickly Pears generate naturally on top of cacti during worldgen? [*Fabric] | default: true
+	generatePricklyPears = true
+	#How often (in percentage) should Prickly Pears grow when a cactus reaches full height? Set it to 0.0 to disable this. (Values: 0.0 ~ 1.0) | default: true
+	pricklyPearGrowthChance = true
+	#Generate Seashells on beaches. [*Fabric] | default: true
+	generateSeashells = true
+	#Generate surface moss in lush cave biomes. [*Fabric] | default: true
+	generateSurfaceMoss = true
+	#Generate Thin Ice patches in icy biomes. [*Fabric] | default: true
+	generateThinIcePatches = true
+	#Generate Nether Gold Ore Veins in Nether Wastes. [*Fabric] | default: true
+	generateNetherGoldOreVeins = true
+
+[Miscellaneous]
+	#Should Ecologics items be added to vanilla Creative Tabs? | default: true
+	useVanillaCreativeTabs = true
+

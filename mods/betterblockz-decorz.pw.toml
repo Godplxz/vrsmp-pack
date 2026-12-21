@@ -1,0 +1,13 @@
+name = "BetterBlockZ: DecorZ 0.1.1-26.1.2-neoforge"
+filename = "decorz-0.1.1-26.1.2-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Sfj1QYsu/versions/kp61Puwk/decorz-0.1.1-26.1.2-neoforge.jar"
+hash-format = "sha512"
+hash = "8df35afd8eaa6c914171eda2af539de4374a03327197cdc3cbad00d85eb5842eca2c15340af101e7ccb3ca04694b0138504ea4fb83edb3575e228f10b45e3346"
+
+[update]
+[update.modrinth]
+mod-id = "Sfj1QYsu"
+version = "kp61Puwk"

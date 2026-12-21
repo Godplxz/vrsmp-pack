@@ -1,0 +1,13 @@
+name = "Energized Power"
+filename = "energizedpower-3.0.13-26.1.x-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c8a427fbf07ad3d8cf95229b57c428fe1ea22a65"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10118801
+project-id = 782147

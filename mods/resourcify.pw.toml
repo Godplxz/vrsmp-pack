@@ -1,0 +1,13 @@
+name = "Resourcify"
+filename = "Resourcify-26.1-neoforge-1.8.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6b99f2903e2952061302418993a75471e6758aef"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10115761
+project-id = 870076

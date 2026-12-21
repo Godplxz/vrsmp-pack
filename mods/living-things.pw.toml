@@ -1,0 +1,13 @@
+name = "LivingThings"
+filename = "livingthings-neoforge-26.1.2-2.3.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "365f0dde007f00b516520b037dd579f3fc8713e5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9225477
+project-id = 397252

@@ -1,0 +1,10 @@
+#When joining a multiplayer server without Unrestricted, show a chat line saying that chat on that server can still be reported.
+warnOnReportableServer = true
+#Send no telemetry at all. This is the "None" choice for Data Collection in the game's Telemetry Data screen; it takes effect from the next world you join.
+disableTelemetry = false
+#Hide the "chat messages can't be verified" toast shown when joining.
+hideWarningToast = true
+#Hide the grey bar next to system messages. The server sends player chat as system messages, so most chat would carry it.
+hideSystemMessageIndicators = true
+#Hide the "Not Secure" indicator on other players' messages. The server strips signatures, so every player message would carry it.
+hideInsecureMessageIndicators = true

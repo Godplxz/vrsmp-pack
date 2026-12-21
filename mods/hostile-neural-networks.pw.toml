@@ -1,0 +1,13 @@
+name = "Hostile Neural Networks"
+filename = "HostileNeuralNetworks-26.1.2-7.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "30d21ce4801b6493eaf496ab0d5d670cb8cdbab5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9921384
+project-id = 552574

@@ -1,0 +1,13 @@
+name = "spark"
+filename = "spark-1.10.199-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "62dacce525bee56dac1200612aea31243a23814b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10143618
+project-id = 361579

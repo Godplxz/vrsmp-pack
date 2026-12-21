@@ -1,0 +1,13 @@
+name = "GeckoLib"
+filename = "geckolib-neoforge-26.1.2-5.5.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "75d6b0ba7fff196719f0205e6e607b3c43609f7d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9770647
+project-id = 388172

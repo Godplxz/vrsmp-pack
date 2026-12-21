@@ -1,0 +1,13 @@
+name = "Potentials"
+filename = "potentials-neoforge-26.1.2-0.11.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6e77a0b502a1f1a518cdd735ea878dc556915adf"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9979103
+project-id = 1165185

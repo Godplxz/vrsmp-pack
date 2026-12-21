@@ -1,0 +1,13 @@
+name = "1.12.3-26.1.2 - NeoForge"
+filename = "entityculling-neoforge-1.12.3-mc26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NNAgCjsB/versions/4VuJpetg/entityculling-neoforge-1.12.3-mc26.1.2.jar"
+hash-format = "sha512"
+hash = "2bbc389a6d769b0bb21aee8de71bf5ee525f577be554e8712ea8c6e642b801a952839c6e5b09f6dd6f12350ca0f9597e8514a4db6df23bced13a4d09367d1754"
+
+[update]
+[update.modrinth]
+mod-id = "NNAgCjsB"
+version = "4VuJpetg"

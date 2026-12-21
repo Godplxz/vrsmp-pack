@@ -1,0 +1,13 @@
+name = "VR SMP"
+author = "VR SMP"
+version = "0.0.3"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "fc793a6c1f26513b3d70faf9f6aa5bc1ce1a2d2cd39b62fbdbab9a56296fe4e3"
+
+[versions]
+minecraft = "26.1.2"
+neoforge = "26.1.2.130"

@@ -1,0 +1,13 @@
+name = "Mystical Agriculture"
+filename = "MysticalAgriculture-26.1.2-9.0.12.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "06f9feb73c031ddda18ab3e20ebedc1e6184a2e7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10120402
+project-id = 246640

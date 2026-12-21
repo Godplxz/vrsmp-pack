@@ -1,0 +1,13 @@
+name = "All The Tweaks"
+filename = "allthetweaks-26.1.2-3.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2ec8df3abe9a001854fed764f37078e0bcfec3af"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10151909
+project-id = 364120

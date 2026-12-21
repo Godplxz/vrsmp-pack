@@ -1,0 +1,13 @@
+name = "Utilitarian"
+filename = "utilitarian-26.1.2-0.24.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9fdba6ecf3d5b4d2a12fb4b70dd5e804bece5626"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9871570
+project-id = 929559

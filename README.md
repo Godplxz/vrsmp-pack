@@ -1,0 +1,28 @@
+# VR SMP
+
+Auto-update files for the VR SMP modpack (Minecraft 26.1.2, NeoForge 26.1.2.130).
+Every time you press Play, the pack checks for updates and installs them for you.
+
+## Install (once)
+
+1. Install **[Prism Launcher](https://prismlauncher.org/download/)**. It's free and runs on Windows, macOS and Linux.
+2. Open Prism and sign in with your Microsoft account (**Accounts → Manage accounts → Add Microsoft**).
+3. Click **Add Instance → Import**, paste this link, then click **OK**:
+
+   ```
+   https://godplxz.github.io/vrsmp-pack/VR-SMP-Prism.zip
+   ```
+
+4. Select the new **VR SMP** instance and press **Launch**. The first launch downloads about
+   250 MB of mods, which takes a few minutes. Later launches only download what changed.
+
+## Good to know
+
+- The pack is set to 6 GB of RAM. If your computer has 8 GB or less, lower it under **Edit → Settings → Java**.
+  Don't go below 5 GB.
+- While the updater window is open, don't click **Optional mods…**. This pack has none, and the
+  updater waits until you click OK on the message.
+- Your own settings (controls, video, server list) and any mods or shaders you add yourself are
+  left alone by updates.
+- Mods download straight from CurseForge and Modrinth. This repository only holds the mod list,
+  configs, quests and scripts.

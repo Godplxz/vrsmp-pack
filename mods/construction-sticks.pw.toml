@@ -1,0 +1,13 @@
+name = "Construction Sticks"
+filename = "ConstructionSticks-26.1.2-3.2.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8fae2c3f4fe6db54b0b98dbbaa9b2e0d86344d71"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10063033
+project-id = 1156098

@@ -1,0 +1,13 @@
+name = "Farming for Blockheads"
+filename = "farmingforblockheads-neoforge-26.1.2-26.1.2.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "df98e9cf903fa9d3f90c54b43dd0214a4ec85f32"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9406285
+project-id = 261924

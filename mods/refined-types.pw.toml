@@ -1,0 +1,13 @@
+name = "Refined Types"
+filename = "refined-types-26.1.2-1.0.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "87b42aa97915e4cf96712f418f982d60edb3f31a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10303504
+project-id = 1327983

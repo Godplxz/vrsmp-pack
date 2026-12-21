@@ -1,0 +1,13 @@
+name = "Macaw's Paintings"
+filename = "mcw-paintings-1.1.0-mc26.1neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "455c0733ce7ce19ef5121ced2b1db216daafc163"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7845049
+project-id = 438116

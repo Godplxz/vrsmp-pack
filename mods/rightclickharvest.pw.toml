@@ -1,0 +1,13 @@
+name = "RightClickHarvest"
+filename = "rightclickharvest-neoforge-4.7.2-26.1.x.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "139cbd7eb23618c0b748db0122efc1b45693fe57"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9750946
+project-id = 452834

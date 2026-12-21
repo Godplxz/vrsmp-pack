@@ -1,0 +1,13 @@
+name = "Allthemodium"
+filename = "allthemodium-26.1.2-4.3.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7dd64e258a85106b99e3bfa81418d52cc2a465f0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9435802
+project-id = 364466

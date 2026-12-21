@@ -1,0 +1,12 @@
+{
+	"galleons": {
+		"salt": 121047156,
+		"separation": 19,
+		"spacing": 31
+	},
+	"road_signs": {
+		"salt": 431041526,
+		"separation": 10,
+		"spacing": 19
+	}
+}

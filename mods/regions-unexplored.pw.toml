@@ -1,0 +1,13 @@
+name = "Regions Unexplored"
+filename = "regions-unexplored-0.7.0+beta4-neoforge-26.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e064a1e17878604b7e13c65731d88a109addaf85"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9251786
+project-id = 659110

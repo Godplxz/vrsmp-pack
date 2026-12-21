@@ -1,0 +1,13 @@
+name = "ImmediatelyFast"
+filename = "ImmediatelyFast-NeoForge-1.15.4-26.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "bdba8227d22d7d5bc103e59a7534f57bc908c362"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10309772
+project-id = 686911

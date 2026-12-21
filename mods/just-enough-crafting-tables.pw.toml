@@ -1,0 +1,13 @@
+name = "Just Enough Crafting Tables"
+filename = "justenoughcraftingtables-neoforge-26.1.2-1.0.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f20ff875dd0ab9a480ce091443a1485273ff8b71"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10416066
+project-id = 1757848

@@ -1,0 +1,13 @@
+name = "Jade Addons (Neo/Forge)"
+filename = "JadeAddons-26.1.2-NeoForge-26.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "adeb4438764e4fc9d1ed525a2ada099b62e79cf3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9006586
+project-id = 583345

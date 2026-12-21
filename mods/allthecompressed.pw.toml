@@ -1,0 +1,13 @@
+name = "AllTheCompressed"
+filename = "allthecompressed-26.1.2-5.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8854593c8780552bb97243dacd5abb4d40ce1001"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8840728
+project-id = 514045

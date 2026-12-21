@@ -1,0 +1,13 @@
+name = "Dragons"
+filename = "skywyrms-2.0.8-neoforge-26.1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "43e94f046c6f2af27aa0a30d97756585a0bf619b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10358606
+project-id = 1711514

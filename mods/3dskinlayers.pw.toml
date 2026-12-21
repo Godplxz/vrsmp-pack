@@ -1,0 +1,13 @@
+name = "1.12.0-26.1.2 - NeoForge"
+filename = "skinlayers3d-neoforge-1.12.0-mc26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zV5r3pPn/versions/yeIo8OIY/skinlayers3d-neoforge-1.12.0-mc26.1.2.jar"
+hash-format = "sha512"
+hash = "82de26b81b9e013599efe8e0b7139d7e4600fb6d3839b60498f485a1827dcdf0cbfab44c3df85d0d358abd1e39ea3dc0d8f7b66181eb57a093cbed4dc6cfa3fc"
+
+[update]
+[update.modrinth]
+mod-id = "zV5r3pPn"
+version = "yeIo8OIY"

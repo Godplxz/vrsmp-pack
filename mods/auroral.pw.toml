@@ -1,0 +1,13 @@
+name = "Auroral"
+filename = "auroral-26.1.2-1.5.12.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d9dedb4b9ee643eba643449f1b4fec4620f88477"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9769677
+project-id = 1422678

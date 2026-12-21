@@ -1,0 +1,13 @@
+name = "The Aether II"
+filename = "aether_ii-26.1.2-alpha.4.2-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a8671c2f96793413503d889b05746f31d3a73032"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9517609
+project-id = 223796

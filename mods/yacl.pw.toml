@@ -1,0 +1,13 @@
+name = "YetAnotherConfigLib"
+filename = "yet_another_config_lib_v3-3.9.12-26.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e440c862e47e23dbc25b08e77e600a3cbd926420"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10154153
+project-id = 667299

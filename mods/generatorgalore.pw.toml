@@ -1,0 +1,13 @@
+name = "Generator Galore"
+filename = "generatorgalore-26.1.2-1.8.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e589e7bfb0ebbd3f233774dd95aacd092d7b1981"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9036723
+project-id = 691049

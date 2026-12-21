@@ -1,0 +1,13 @@
+name = "Simple Hats"
+filename = "simplehats-neoforge-26.1.2-0.4.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a457d91e235251363edfec0c016b21c020aefe27"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9234164
+project-id = 631990

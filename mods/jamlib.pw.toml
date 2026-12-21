@@ -1,0 +1,13 @@
+name = "JamLib"
+filename = "jamlib-neoforge-2.3.3-26.1.x.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d4da63042862acadc34c798c3d420177f94e4202"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9633217
+project-id = 623764

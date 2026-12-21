@@ -1,0 +1,13 @@
+name = "Dungeons and Taverns Woodland Mansion Overhaul 2.1"
+filename = "DnT-woodland-mansion-overhaul-2.1 [NeoForge].jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3GfxWFCy/versions/dsjaLkbk/dungeons-and-taverns-woodland-mansion-overhaul-2.1.jar"
+hash-format = "sha512"
+hash = "4202ccbce07ab4d5e452c66cedf9d70ae2108d1de065bf2f35d93993a00f50d5b010638285492bbe3f96c113dec0d5747a9eddf3daf4e88f66aecb4c7a378990"
+
+[update]
+[update.modrinth]
+mod-id = "3GfxWFCy"
+version = "dsjaLkbk"

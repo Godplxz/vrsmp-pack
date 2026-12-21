@@ -1,0 +1,13 @@
+name = "Leaderboards"
+filename = "leaderboards-26.1.2-NeoForge-2.0.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3e277ee224964f4b75cee761a8afb543ccd66e82"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8201379
+project-id = 1367888

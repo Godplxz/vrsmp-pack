@@ -1,0 +1,13 @@
+name = "JourneyMap"
+filename = "journeymap-neoforge-26.1.2-6.0.12.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9ba153917e906d668e7a04d954504c63dc9fc1ea"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10140873
+project-id = 32274

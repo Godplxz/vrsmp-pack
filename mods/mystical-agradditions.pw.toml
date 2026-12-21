@@ -1,0 +1,13 @@
+name = "Mystical Agradditions"
+filename = "MysticalAgradditions-26.1.2-9.0.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "cc9f4fcbe97fd14d2fad7fc5bc851e59cae3c3b2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10129665
+project-id = 256247

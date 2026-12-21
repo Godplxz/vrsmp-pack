@@ -1,0 +1,13 @@
+name = "Load My F***ing Tags"
+filename = "lmft-1.1.2-26.1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8c607fb8e9ba05a9d9e0f0e7875a6d44e161a5d2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10202767
+project-id = 656346

@@ -1,0 +1,13 @@
+name = "[NeoForge 26.1.2] Fish of Thieves v26.1.2.3.3"
+filename = "fish_of_thieves-mc26.1.2-v26.1.2.3.3-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BzOTnuqM/versions/mOt5Wrxc/fish_of_thieves-mc26.1.2-v26.1.2.3.3-neoforge.jar"
+hash-format = "sha512"
+hash = "d29843e12ea71ee647cc7a59a7c569135db07e0ed2c3e5d0f68b46f3542f8faabd826524a82609480d0d95e6cb167bd0d8019078e855fef4251d5025735bbe63"
+
+[update]
+[update.modrinth]
+mod-id = "BzOTnuqM"
+version = "mOt5Wrxc"

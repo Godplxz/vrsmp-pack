@@ -1,0 +1,13 @@
+name = "Integrated Tunnels"
+filename = "integratedtunnels-26.1.2-neoforge-1.13.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6b984e5c2b4e8665a27e12ead195c658aeb88d44"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10351645
+project-id = 251389

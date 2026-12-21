@@ -1,0 +1,13 @@
+name = "TrashSlot"
+filename = "trashslot-neoforge-26.1.2-26.1.2.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "aab951d3e2a0295cb9d083f4a973a8ba733560db"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9406270
+project-id = 235577

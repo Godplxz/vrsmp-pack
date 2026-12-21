@@ -1,0 +1,13 @@
+name = "FTB Chunks (NeoForge)"
+filename = "ftb-chunks-neoforge-26.1.2.11.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8c9e95bc73d23323fe862f6842d6a6962787a0b4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9572524
+project-id = 314906

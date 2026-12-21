@@ -1,0 +1,13 @@
+name = "Chunk Sending"
+filename = "chunksending-26.1-4.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "35fd4a6bb9a202d0fb9dd18d4c16bc83b67bcf25"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9051342
+project-id = 831663
