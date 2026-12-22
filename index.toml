@@ -14453,6 +14453,10 @@ file = "kubegroovy/client_scripts/tooltips/toolbelt.groovy"
 hash = "e112a2093babd739ac703b558e9fe8ae80ac91e12c13dd2e74b160480fb856e0"
 
 [[files]]
+file = "kubegroovy/client_scripts/vrsmp/low_graphics.groovy"
+hash = "f29a1da91e2ac3e3c2375c9509c33d05de0f8893c94cae3b3d8e319cdd9df053"
+
+[[files]]
 file = "kubegroovy/client_scripts/vrsmp/nametags.groovy"
 hash = "48a42fa23f1276e3e2f5a5f2c1db4495c1bb17c2e66be0e30574be748c9adcca"
 

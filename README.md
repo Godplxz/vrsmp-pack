@@ -28,6 +28,9 @@ If you already have 0.0.5, the update on 22 Dec only adds 12 mods (about 16 MB).
   (tick **Memory**, then **Maximum memory allocation**).
 - While the updater window is open, don't click **Optional mods…**. This pack has none, and the
   updater waits until you click OK on the message.
+- The first time you start the game with this pack, the video settings switch once to Minecraft's
+  **Fast** preset (render distance 8, low effects) so it runs well on most PCs. If your PC can take
+  more, raise them in **Options → Video Settings**: they stay as you set them.
 - Your own settings (controls, video, server list) and any mods or shaders you add yourself are
   left alone by updates.
 - Mods download straight from CurseForge and Modrinth. This repository only holds the mod list,
