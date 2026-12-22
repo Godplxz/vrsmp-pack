@@ -1,6 +1,4 @@
 {
-  "replace": false,
-  "values": [
-    "allthemodium:crimson_forest"
-  ]
+  "replace": true,
+  "values": ["allthemodium:crimson_forest"]
 }

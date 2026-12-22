@@ -1,6 +1,4 @@
 {
-  "replace": false,
-  "values": [
-    "allthemodium:desert"
-  ]
+  "replace": true,
+  "values": ["allthemodium:desert"]
 }

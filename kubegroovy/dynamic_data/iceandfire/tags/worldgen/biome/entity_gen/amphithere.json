@@ -1,7 +1,4 @@
 {
-  "replace": false,
-  "values": [
-    "allthemodium:desert",
-    "allthemodium:desert_hills"
-  ]
+  "replace": true,
+  "values": ["allthemodium:desert", "allthemodium:desert_hills"]
 }

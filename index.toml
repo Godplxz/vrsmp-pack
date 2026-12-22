@@ -14457,6 +14457,10 @@ file = "kubegroovy/client_scripts/vrsmp/low_graphics.groovy"
 hash = "f29a1da91e2ac3e3c2375c9509c33d05de0f8893c94cae3b3d8e319cdd9df053"
 
 [[files]]
+file = "kubegroovy/client_scripts/vrsmp/memory_check.groovy"
+hash = "39032a2caaa066b20d4d2b46391196392e42ae0c7f50446c41c22cea911cad02"
+
+[[files]]
 file = "kubegroovy/client_scripts/vrsmp/nametags.groovy"
 hash = "48a42fa23f1276e3e2f5a5f2c1db4495c1bb17c2e66be0e30574be748c9adcca"
 
@@ -15222,103 +15226,103 @@ hash = "75199768755377ebfbafe8bc4a07432dc1be77b35841efae985029d408e20535"
 
 [[files]]
 file = "kubegroovy/dynamic_data/iceandfire/tags/worldgen/biome/entity_gen/amphithere.json"
-hash = "606b3b438f67dbe918c5987063821ebb91b1b6757cc24a590cc73c06925aa486"
+hash = "8cb6e6d0ee49f3bf6a55824a8565123a3c258619c79cc14e0c657c65daa8dd2a"
 
 [[files]]
 file = "kubegroovy/dynamic_data/iceandfire/tags/worldgen/biome/entity_gen/cockatrice.json"
-hash = "606b3b438f67dbe918c5987063821ebb91b1b6757cc24a590cc73c06925aa486"
+hash = "8cb6e6d0ee49f3bf6a55824a8565123a3c258619c79cc14e0c657c65daa8dd2a"
 
 [[files]]
 file = "kubegroovy/dynamic_data/iceandfire/tags/worldgen/biome/entity_gen/deathworm.json"
-hash = "9c6fbdfa05da10d3b9bfad827d6f53a7afd598295ccd663e7ceebcd024ecbac1"
+hash = "eaa10b527e26551741e1e1343ae5d2f89d62528b47f3d7dc9edbc4ed7a83598e"
 
 [[files]]
 file = "kubegroovy/dynamic_data/iceandfire/tags/worldgen/biome/entity_gen/hippogryph_black.json"
-hash = "32d4b1f6ceccbeccc0f79f9189651403f147d3c2a0a94a62bc81b16cc712bcbe"
+hash = "bb6da332226e0fae1bf05f5a2944b6ac528631dfd43c6fc01f68d3a2c4dd12d7"
 
 [[files]]
 file = "kubegroovy/dynamic_data/iceandfire/tags/worldgen/biome/entity_gen/hippogryph_brown.json"
-hash = "32d4b1f6ceccbeccc0f79f9189651403f147d3c2a0a94a62bc81b16cc712bcbe"
+hash = "bb6da332226e0fae1bf05f5a2944b6ac528631dfd43c6fc01f68d3a2c4dd12d7"
 
 [[files]]
 file = "kubegroovy/dynamic_data/iceandfire/tags/worldgen/biome/entity_gen/hippogryph_chestnut.json"
-hash = "32d4b1f6ceccbeccc0f79f9189651403f147d3c2a0a94a62bc81b16cc712bcbe"
+hash = "bb6da332226e0fae1bf05f5a2944b6ac528631dfd43c6fc01f68d3a2c4dd12d7"
 
 [[files]]
 file = "kubegroovy/dynamic_data/iceandfire/tags/worldgen/biome/entity_gen/hippogryph_creamy.json"
-hash = "32d4b1f6ceccbeccc0f79f9189651403f147d3c2a0a94a62bc81b16cc712bcbe"
+hash = "bb6da332226e0fae1bf05f5a2944b6ac528631dfd43c6fc01f68d3a2c4dd12d7"
 
 [[files]]
 file = "kubegroovy/dynamic_data/iceandfire/tags/worldgen/biome/entity_gen/hippogryph_dark_brown.json"
-hash = "32d4b1f6ceccbeccc0f79f9189651403f147d3c2a0a94a62bc81b16cc712bcbe"
+hash = "bb6da332226e0fae1bf05f5a2944b6ac528631dfd43c6fc01f68d3a2c4dd12d7"
 
 [[files]]
 file = "kubegroovy/dynamic_data/iceandfire/tags/worldgen/biome/entity_gen/hippogryph_gray.json"
-hash = "32d4b1f6ceccbeccc0f79f9189651403f147d3c2a0a94a62bc81b16cc712bcbe"
+hash = "bb6da332226e0fae1bf05f5a2944b6ac528631dfd43c6fc01f68d3a2c4dd12d7"
 
 [[files]]
 file = "kubegroovy/dynamic_data/iceandfire/tags/worldgen/biome/entity_gen/hippogryph_white.json"
-hash = "32d4b1f6ceccbeccc0f79f9189651403f147d3c2a0a94a62bc81b16cc712bcbe"
+hash = "bb6da332226e0fae1bf05f5a2944b6ac528631dfd43c6fc01f68d3a2c4dd12d7"
 
 [[files]]
 file = "kubegroovy/dynamic_data/iceandfire/tags/worldgen/biome/entity_gen/stymphalian_bird.json"
-hash = "75408e2b627866df30d1538ce539a5a9c9b8c9e6f89d54314cd5ddf228f0a2d7"
+hash = "ed70c651bdeb81dd1c44e7faca0bcfafbb35555d1c9d63d663847c4161d8c586"
 
 [[files]]
 file = "kubegroovy/dynamic_data/iceandfire/tags/worldgen/biome/entity_gen/troll_forest.json"
-hash = "23626b7d5d734156de96748f931f1842a6b7bc04cdb17a3c61b25141f8c4d412"
+hash = "0e7bcd58ca737baeeda6d01e38a61ea4f064c4fc2cc2918a6978e994246e356b"
 
 [[files]]
 file = "kubegroovy/dynamic_data/iceandfire/tags/worldgen/biome/entity_gen/troll_mountain.json"
-hash = "32d4b1f6ceccbeccc0f79f9189651403f147d3c2a0a94a62bc81b16cc712bcbe"
+hash = "bb6da332226e0fae1bf05f5a2944b6ac528631dfd43c6fc01f68d3a2c4dd12d7"
 
 [[files]]
 file = "kubegroovy/dynamic_data/iceandfire/tags/worldgen/biome/entity_gen/troll_snowy.json"
-hash = "75408e2b627866df30d1538ce539a5a9c9b8c9e6f89d54314cd5ddf228f0a2d7"
+hash = "ed70c651bdeb81dd1c44e7faca0bcfafbb35555d1c9d63d663847c4161d8c586"
 
 [[files]]
 file = "kubegroovy/dynamic_data/iceandfire/tags/worldgen/biome/entity_gen/wandering_cyclops.json"
-hash = "83d05da3f0844de18c3d116e5730a8a09b5852e74d7eb8d9d9816aa4320bcd19"
+hash = "8e91a507e1b1a61216030d8d83194e31dd95e0e032835fc231c37390be9f4f26"
 
 [[files]]
 file = "kubegroovy/dynamic_data/iceandfire/tags/worldgen/biome/structure_gen/cyclops_cave.json"
-hash = "f659f2acf67750c39de50099bc225291c4a0758f0fddd752170b11ed0da63ea6"
+hash = "eaa10b527e26551741e1e1343ae5d2f89d62528b47f3d7dc9edbc4ed7a83598e"
 
 [[files]]
 file = "kubegroovy/dynamic_data/iceandfire/tags/worldgen/biome/structure_gen/fire.json"
-hash = "4c941fb0b9f8c83da7c9dac5c251bbf98f671f9b8a6e644a7950b4bae1a57b0b"
+hash = "0e7bcd58ca737baeeda6d01e38a61ea4f064c4fc2cc2918a6978e994246e356b"
 
 [[files]]
 file = "kubegroovy/dynamic_data/iceandfire/tags/worldgen/biome/structure_gen/gorgon_temple.json"
-hash = "6fbb2a146aa3bc2476df72fbb84025c8dfc065ef9c78370cac4c79a62d0cbfad"
+hash = "7cc5733f0e1d68b5d8653df3dae36de3e3f6a778bae36031e62fd859f3b98afe"
 
 [[files]]
 file = "kubegroovy/dynamic_data/iceandfire/tags/worldgen/biome/structure_gen/graveyard.json"
-hash = "64a0f23c36b7ae57c9d24ca91235f1b7556235e136fde89ae3998d0d96028e54"
+hash = "bb6da332226e0fae1bf05f5a2944b6ac528631dfd43c6fc01f68d3a2c4dd12d7"
 
 [[files]]
 file = "kubegroovy/dynamic_data/iceandfire/tags/worldgen/biome/structure_gen/hydra_cave.json"
-hash = "05c3e16e005566ef77e5f5e92d20da2b712023d261f0498a6ac2eb35c5a9f742"
+hash = "ed70c651bdeb81dd1c44e7faca0bcfafbb35555d1c9d63d663847c4161d8c586"
 
 [[files]]
 file = "kubegroovy/dynamic_data/iceandfire/tags/worldgen/biome/structure_gen/ice.json"
-hash = "05c3e16e005566ef77e5f5e92d20da2b712023d261f0498a6ac2eb35c5a9f742"
+hash = "ed70c651bdeb81dd1c44e7faca0bcfafbb35555d1c9d63d663847c4161d8c586"
 
 [[files]]
 file = "kubegroovy/dynamic_data/iceandfire/tags/worldgen/biome/structure_gen/lightning.json"
-hash = "bc5740be25fbf9e921b2aec1eb16b8d282cdd7529752c93d4b69fe8dcbc9cbf5"
+hash = "8cb6e6d0ee49f3bf6a55824a8565123a3c258619c79cc14e0c657c65daa8dd2a"
 
 [[files]]
 file = "kubegroovy/dynamic_data/iceandfire/tags/worldgen/biome/structure_gen/mausoleum.json"
-hash = "6fbb2a146aa3bc2476df72fbb84025c8dfc065ef9c78370cac4c79a62d0cbfad"
+hash = "7cc5733f0e1d68b5d8653df3dae36de3e3f6a778bae36031e62fd859f3b98afe"
 
 [[files]]
 file = "kubegroovy/dynamic_data/iceandfire/tags/worldgen/biome/structure_gen/myrmex_hive_desert.json"
-hash = "f659f2acf67750c39de50099bc225291c4a0758f0fddd752170b11ed0da63ea6"
+hash = "eaa10b527e26551741e1e1343ae5d2f89d62528b47f3d7dc9edbc4ed7a83598e"
 
 [[files]]
 file = "kubegroovy/dynamic_data/iceandfire/tags/worldgen/biome/structure_gen/myrmex_hive_jungle.json"
-hash = "64a0f23c36b7ae57c9d24ca91235f1b7556235e136fde89ae3998d0d96028e54"
+hash = "bb6da332226e0fae1bf05f5a2944b6ac528631dfd43c6fc01f68d3a2c4dd12d7"
 
 [[files]]
 file = "kubegroovy/dynamic_data/iceandfire/tags/worldgen/biome/structure_gen/no_graveyard.json"
@@ -15326,11 +15330,11 @@ hash = "4c1e8e7c48aa31464fa8aadff3ca01c34f4ff9f87333cab7e497dbfbbff926cb"
 
 [[files]]
 file = "kubegroovy/dynamic_data/iceandfire/tags/worldgen/biome/structure_gen/pixie_village.json"
-hash = "4c941fb0b9f8c83da7c9dac5c251bbf98f671f9b8a6e644a7950b4bae1a57b0b"
+hash = "0e7bcd58ca737baeeda6d01e38a61ea4f064c4fc2cc2918a6978e994246e356b"
 
 [[files]]
 file = "kubegroovy/dynamic_data/iceandfire/tags/worldgen/biome/structure_gen/siren_island.json"
-hash = "6fbb2a146aa3bc2476df72fbb84025c8dfc065ef9c78370cac4c79a62d0cbfad"
+hash = "7cc5733f0e1d68b5d8653df3dae36de3e3f6a778bae36031e62fd859f3b98afe"
 
 [[files]]
 file = "kubegroovy/dynamic_data/immersiveengineering/recipe/arc_recycling_list.json"
@@ -15338,7 +15342,7 @@ hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
 [[files]]
 file = "kubegroovy/dynamic_data/index.json"
-hash = "8008eb3ce5a910cb5c71953345f54f295d4fdaf31aa220b2adc7ffffb0b94ef0"
+hash = "15ba351ccafb55f173a06f2f6a5874d33bd9b855f27a4f69cec91a278337bfeb"
 
 [[files]]
 file = "kubegroovy/dynamic_data/industrialforegoing/kubejs/kjs71/recipe_schema/dissolution_chamber.json"
