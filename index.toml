@@ -1302,7 +1302,7 @@ hash = "25b0d09d18412b688625a4817fc78acc26a55d5d24165096782aee0df972a62b"
 
 [[files]]
 file = "config/bcc-common.json"
-hash = "e66ac4d4a197e4069923b9a2f74c40a15f21cba6815dec1651ead3245ecb1a5b"
+hash = "2077ef12c153545a2da9a4493f771e5a085a93feaf0525427872b562f4e49822"
 
 [[files]]
 file = "config/better-advanced-tooltips-client.toml"
