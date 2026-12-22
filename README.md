@@ -25,7 +25,7 @@ If you already have 0.0.5, the update on 22 Dec only adds 12 mods (about 16 MB).
 
 - The pack is set to 6 GB of RAM, so your computer needs about 12 GB. Don't lower it. If the game
   stutters a lot or crashes with an out-of-memory error, raise it under **Edit → Settings → Java**
-  (tick **Memory**, then **Maximum memory allocation**).
+  (tick **Memory**, then set the maximum to **6144** MiB).
   If your game has less than 6 GB, a pop-up on the title screen tells you so and how to fix it.
 - While the updater window is open, don't click **Optional mods…**. This pack has none, and the
   updater waits until you click OK on the message.

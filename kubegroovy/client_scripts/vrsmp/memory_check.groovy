@@ -55,7 +55,7 @@ $NativeEvents.onEvent(ClientTickEvent.Post, (event) -> {
       "Your game only has " + gb + " GB. With less than 6 GB the modpack stutters and can crash " +
       "with an out-of-memory error.\n\n" +
       "Prism Launcher: close the game, select the VR SMP instance, click Edit > Settings > Java, " +
-      "tick Memory and set Maximum memory allocation to 6144 MiB.\n\n" +
+      "tick Memory and set the maximum to 6144 MiB.\n\n" +
       "CurseForge app: Profile Options > Allocated Memory: 6 GB (6144 MB).")
     def goBack = () -> {
       try {

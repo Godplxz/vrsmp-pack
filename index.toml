@@ -14458,7 +14458,7 @@ hash = "f29a1da91e2ac3e3c2375c9509c33d05de0f8893c94cae3b3d8e319cdd9df053"
 
 [[files]]
 file = "kubegroovy/client_scripts/vrsmp/memory_check.groovy"
-hash = "39032a2caaa066b20d4d2b46391196392e42ae0c7f50446c41c22cea911cad02"
+hash = "0c3df9d5ae8ce8fe3090ac1f59e7d3fbeccc70409f2510472abc0a4b1eab2b1d"
 
 [[files]]
 file = "kubegroovy/client_scripts/vrsmp/nametags.groovy"
