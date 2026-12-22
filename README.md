@@ -14,11 +14,12 @@ Every time you press Play, the pack checks for updates and installs them for you
    ```
 
 4. Select the new **VR SMP** instance and press **Launch**. The first launch downloads about
-   1.1 GB of mods (388 mods), which takes a few minutes. Later launches only download what changed.
+   1.1 GB of mods (400 mods), which takes a few minutes. Later launches only download what changed.
 
 ## Already installed before 0.0.5?
 
-Nothing to do: 0.0.5 downloads by itself the next time you press Launch (116 mods, about 250 MB).
+Nothing to do: 0.0.5 downloads by itself the next time you press Launch (128 mods, about 270 MB).
+If you already have 0.0.5, the update on 22 Dec only adds 12 mods (about 16 MB).
 
 ## Good to know
 

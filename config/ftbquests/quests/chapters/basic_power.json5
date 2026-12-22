@@ -1135,11 +1135,8 @@
           id: "18736EFD68DF29F2",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:mycelial_reactor",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:mycelial_reactor",
-            },
           },
         },
       ],
@@ -1148,11 +1145,8 @@
           id: "6D0DCA6D5E4D9A46",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:machine_frame_supreme",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:machine_frame_supreme",
-            },
           },
         },
         {
@@ -1300,22 +1294,16 @@
           id: "122A80350E32318A",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_machines:extractor",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_machines:extractor",
-            },
           },
         },
         {
           id: "0E8994B88ABB9271",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "appflux:charged_redstone_block",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "appflux:charged_redstone_block",
-            },
           },
         },
       ],

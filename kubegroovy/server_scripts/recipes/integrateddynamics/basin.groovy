@@ -25,7 +25,8 @@ $ServerEvents.recipes((allthemods) -> {
     ])
   }
 
-  def mechanicalBasin = { output, input, duration ->
+  // VR SMP: duration needs a default, the XyCraft resin call below passes only two arguments
+  def mechanicalBasin = { output, input, Integer duration = 30 ->
     def fluidStack = $Fluid.of(input)
     def itemStack = $Item.of(output)
     allthemods.custom([

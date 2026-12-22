@@ -804,11 +804,8 @@
     },
     {
       icon: {
-        id: "ftbquests:missing_item",
+        id: "xycraft_world:lamp_lantern_white",
         count: 1,
-        components: {
-          "ftbquests:missing_item": "xycraft_world:lamp_lantern_white",
-        },
       },
       x: 14.0,
       y: -4.0,
@@ -1162,11 +1159,8 @@
     },
     {
       icon: {
-        id: "ftbquests:missing_item",
+        id: "xycraft_world:glass_viewer_rgb_white",
         count: 1,
-        components: {
-          "ftbquests:missing_item": "xycraft_world:glass_viewer_rgb_white",
-        },
       },
       x: -8.0,
       y: -3.0,
@@ -2736,11 +2730,8 @@
     },
     {
       icon: {
-        id: "ftbquests:missing_item",
+        id: "xycraft_world:inverted_bricks_cloud_blue",
         count: 1,
-        components: {
-          "ftbquests:missing_item": "xycraft_world:inverted_bricks_cloud_blue",
-        },
       },
       x: -1.5,
       y: 4.5,
@@ -2768,11 +2759,8 @@
           id: "4FEAADB2A35AA5A0",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_world:xychorium_gem_blue",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_world:xychorium_gem_blue",
-            },
           },
           count: 2,
           random_bonus: 2,
@@ -2781,11 +2769,8 @@
           id: "3F367C54EECC5722",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_world:xychorium_gem_green",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_world:xychorium_gem_green",
-            },
           },
           count: 2,
           random_bonus: 2,
@@ -2794,11 +2779,8 @@
           id: "3C6A8A9FB9D8EC33",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_world:xychorium_gem_red",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_world:xychorium_gem_red",
-            },
           },
           count: 2,
           random_bonus: 2,
@@ -2807,11 +2789,8 @@
           id: "6ACB599EE6DA155F",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_world:xychorium_gem_dark",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_world:xychorium_gem_dark",
-            },
           },
           count: 2,
           random_bonus: 2,
@@ -2820,11 +2799,8 @@
           id: "49492C8F5CDF5A47",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_world:xychorium_gem_light",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_world:xychorium_gem_light",
-            },
           },
           count: 2,
           random_bonus: 2,

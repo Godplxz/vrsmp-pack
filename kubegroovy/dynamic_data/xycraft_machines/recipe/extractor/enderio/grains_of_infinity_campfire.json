@@ -5,37 +5,39 @@
       "modid": "enderio"
     }
   ],
-  "type": "xycraft_machines:extractor",
+  "type": "xycraft:extractor",
   "adjacent": [
     {
       "block": "minecraft:cobbled_deepslate",
-      "predicate_type": "xycraft_core:block_rule"
+      "context_matters:rule_type": "context_matters:block"
     },
     {
       "block": "minecraft:cobbled_deepslate",
-      "predicate_type": "xycraft_core:block_rule"
+      "context_matters:rule_type": "context_matters:block"
     },
     {
       "block": "minecraft:cobbled_deepslate",
-      "predicate_type": "xycraft_core:block_rule"
+      "context_matters:rule_type": "context_matters:block"
     },
     {
       "block": "minecraft:cobbled_deepslate",
-      "predicate_type": "xycraft_core:block_rule"
+      "context_matters:rule_type": "context_matters:block"
     }
   ],
   "catalyst": {
     "block": "minecraft:campfire",
-    "predicate_type": "xycraft_core:block_rule"
+    "context_matters:rule_type": "context_matters:block"
   },
   "output": {
-    "Count": 1,
+    "type": "xycraft:item",
     "id": "enderio:grains_of_infinity"
   },
   "target": {
     "block": "enderio:reinforced_obsidian_block",
-    "predicate_type": "xycraft_core:block_rule"
+    "context_matters:rule_type": "context_matters:block"
   },
   "ticks": 200,
-  "valid_directions": ["down"]
+  "valid_directions": [
+    "down"
+  ]
 }

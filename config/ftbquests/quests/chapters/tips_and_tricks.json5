@@ -46,9 +46,6 @@
       x: -1.0,
       y: 2.5,
       shape: "diamond",
-      dependencies: [
-        "7DBB7A7665164D61",
-      ],
       size: 1.0,
       id: "7EC8814940C4C3D7",
       tasks: [
@@ -56,11 +53,8 @@
           id: "30C938C85BED7956",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "shrink:shrinking_device",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "shrink:shrinking_device",
-            },
           },
         },
       ],

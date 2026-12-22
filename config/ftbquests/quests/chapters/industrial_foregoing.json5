@@ -3,14 +3,10 @@
   group: "2B51AC12041E3F89",
   order_index: 3,
   icon: {
-    id: "ftbquests:missing_item",
+    id: "industrialforegoing:dryrubber",
     count: 1,
-    components: {
-      "ftbquests:missing_item": "industrialforegoing:dryrubber",
-    },
   },
   filename: "industrial_foregoing",
-  always_invisible: true,
   default_quest_shape: "",
   default_hide_dependency_lines: false,
   quests: [
@@ -22,9 +18,6 @@
       x: 0.5,
       y: -3.0,
       shape: "gear",
-      dependencies: [
-        "1C0ABA26D63858DF",
-      ],
       size: 1.5,
       id: "55820773BDD5319D",
       tasks: [
@@ -32,11 +25,8 @@
           id: "24FE04E93501ED42",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:machine_frame_pity",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:machine_frame_pity",
-            },
           },
         },
       ],
@@ -61,7 +51,6 @@
       y: 0.0,
       dependencies: [
         "55820773BDD5319D",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "0EC2053B191C55C6",
@@ -70,11 +59,8 @@
           id: "3CEAE2B50AD7C5ED",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:fluid_extractor",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:fluid_extractor",
-            },
           },
         },
       ],
@@ -96,7 +82,6 @@
       y: -1.5,
       dependencies: [
         "55820773BDD5319D",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       optional: true,
@@ -106,11 +91,8 @@
           id: "3DD12A969161A5B6",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:pitiful_generator",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:pitiful_generator",
-            },
           },
         },
       ],
@@ -131,7 +113,6 @@
       y: 0.0,
       dependencies: [
         "321FA7348E532F4E",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "6FF04DD735346BED",
@@ -140,11 +121,8 @@
           id: "163B2434699EEF1A",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:latex_processing_unit",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:latex_processing_unit",
-            },
           },
         },
       ],
@@ -166,7 +144,6 @@
       y: -1.5,
       dependencies: [
         "55820773BDD5319D",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "339DF320DDCAD98B",
@@ -175,22 +152,16 @@
           id: "5AE0559068C0050A",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:item_transporter_type",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:item_transporter_type",
-            },
           },
         },
         {
           id: "7D17F00002916197",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:fluid_transporter_type",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:fluid_transporter_type",
-            },
           },
         },
       ],
@@ -199,11 +170,8 @@
           id: "4BEE831683A26355",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:item_transporter_type",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:item_transporter_type",
-            },
           },
           count: 5,
         },
@@ -211,11 +179,8 @@
           id: "754E8997E9493E96",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:fluid_transporter_type",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:fluid_transporter_type",
-            },
           },
           count: 5,
         },
@@ -226,7 +191,6 @@
       y: 0.0,
       dependencies: [
         "0EC2053B191C55C6",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "321FA7348E532F4E",
@@ -235,11 +199,8 @@
           id: "689C55CA37B213C2",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:latex_bucket",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:latex_bucket",
-            },
           },
         },
       ],
@@ -248,11 +209,8 @@
           id: "1E76436287ED80AC",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "enderio:fluid_tank",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "mekanism:basic_fluid_tank",
-            },
           },
         },
       ],
@@ -262,7 +220,6 @@
       y: 0.0,
       dependencies: [
         "6FF04DD735346BED",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "0EA9E52B67B533DF",
@@ -271,11 +228,8 @@
           id: "5D603D532B9CD94B",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:dryrubber",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:dryrubber",
-            },
           },
         },
       ],
@@ -293,7 +247,6 @@
       shape: "rsquare",
       dependencies: [
         "0EA9E52B67B533DF",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "690CFF61CE787D43",
@@ -302,11 +255,8 @@
           id: "6D63126EADD9A7D9",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:plastic",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:plastic",
-            },
           },
         },
       ],
@@ -315,11 +265,8 @@
           id: "41FDECEBC7DDB3F6",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:plastic",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:plastic",
-            },
           },
           count: 3,
         },
@@ -335,7 +282,6 @@
       y: 2.0,
       dependencies: [
         "690CFF61CE787D43",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "57C4A0BAE739E903",
@@ -344,11 +290,8 @@
           id: "5D2DF35BECE01E94",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:dissolution_chamber",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:dissolution_chamber",
-            },
           },
         },
       ],
@@ -370,7 +313,6 @@
       y: 0.0,
       dependencies: [
         "690CFF61CE787D43",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "1823CC81D613892B",
@@ -379,11 +321,8 @@
           id: "5CB2BAC07633F15B",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:mob_slaughter_factory",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:mob_slaughter_factory",
-            },
           },
         },
       ],
@@ -406,7 +345,6 @@
       shape: "rsquare",
       dependencies: [
         "1823CC81D613892B",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "0E8647B8EB4AAC41",
@@ -415,11 +353,8 @@
           id: "3F52AEF4BF3FE722",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:pink_slime_bucket",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:pink_slime_bucket",
-            },
           },
         },
         {
@@ -427,11 +362,8 @@
           type: "item",
           optional_task: true,
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:meat_bucket",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:meat_bucket",
-            },
           },
         },
       ],
@@ -440,22 +372,16 @@
           id: "034B5F87BEED5F23",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "enderio:fluid_tank",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "mekanism:basic_fluid_tank",
-            },
           },
         },
         {
           id: "1E7025EA7C262BFE",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "enderio:fluid_tank",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "mekanism:basic_fluid_tank",
-            },
           },
         },
         {
@@ -470,7 +396,6 @@
       y: 1.0,
       dependencies: [
         "690CFF61CE787D43",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "616CFD4078D67B51",
@@ -479,11 +404,8 @@
           id: "0632C71309E4726C",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:conveyor",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:conveyor",
-            },
           },
         },
       ],
@@ -492,11 +414,8 @@
           id: "6C5045E055FD5551",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:conveyor",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:conveyor",
-            },
           },
           count: 8,
         },
@@ -507,7 +426,6 @@
       y: 1.5,
       dependencies: [
         "616CFD4078D67B51",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "3027584AA6138E6D",
@@ -516,22 +434,16 @@
           id: "706E6BE855C4AE5C",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:conveyor_insertion_upgrade",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:conveyor_insertion_upgrade",
-            },
           },
         },
         {
           id: "1D7CB07E1E6F7A29",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:conveyor_extraction_upgrade",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:conveyor_extraction_upgrade",
-            },
           },
         },
       ],
@@ -540,11 +452,8 @@
           id: "7D6160CAB260B39C",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:conveyor",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:conveyor",
-            },
           },
           count: 8,
         },
@@ -555,7 +464,6 @@
       y: 2.0,
       dependencies: [
         "616CFD4078D67B51",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       optional: true,
@@ -565,55 +473,40 @@
           id: "1F78346AC1AA58B4",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:conveyor_bouncing_upgrade",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:conveyor_bouncing_upgrade",
-            },
           },
         },
         {
           id: "3DB99B677678BCDD",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:conveyor_dropping_upgrade",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:conveyor_dropping_upgrade",
-            },
           },
         },
         {
           id: "1A64390CFB75F256",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:conveyor_detection_upgrade",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:conveyor_detection_upgrade",
-            },
           },
         },
         {
           id: "387D0194F77E1870",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:conveyor_blinking_upgrade",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:conveyor_blinking_upgrade",
-            },
           },
         },
         {
           id: "4C5292076C0A9E83",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:conveyor_splitting_upgrade",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:conveyor_splitting_upgrade",
-            },
           },
         },
       ],
@@ -622,11 +515,8 @@
           id: "66A3E488F1A371C4",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:conveyor",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:conveyor",
-            },
           },
           count: 8,
         },
@@ -637,7 +527,6 @@
       y: -3.0,
       dependencies: [
         "690CFF61CE787D43",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "427C3AFC0FF131CD",
@@ -646,22 +535,16 @@
           id: "31CC6D6C9BD14E1E",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:fluid_placer",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:fluid_placer",
-            },
           },
         },
         {
           id: "62B10DA5B0939647",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:fluid_collector",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:fluid_collector",
-            },
           },
         },
       ],
@@ -678,7 +561,6 @@
       y: -3.0,
       dependencies: [
         "690CFF61CE787D43",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "2CCFEE98FE3B2E97",
@@ -687,22 +569,16 @@
           id: "796061CC713A9A91",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:block_placer",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:block_placer",
-            },
           },
         },
         {
           id: "294C729B9EBD7A3C",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:block_breaker",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:block_breaker",
-            },
           },
         },
       ],
@@ -719,7 +595,6 @@
       y: -2.0,
       dependencies: [
         "690CFF61CE787D43",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "485AFAE5BBEF2FC7",
@@ -728,33 +603,24 @@
           id: "6C73F85B66281095",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:animal_rancher",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:animal_rancher",
-            },
           },
         },
         {
           id: "30C6C62788FBA50C",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:animal_feeder",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:animal_feeder",
-            },
           },
         },
         {
           id: "7C6B876555C4EA90",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:animal_baby_separator",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:animal_baby_separator",
-            },
           },
         },
       ],
@@ -771,7 +637,6 @@
       y: -2.0,
       dependencies: [
         "690CFF61CE787D43",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "6C001E18093FC037",
@@ -780,22 +645,16 @@
           id: "3B2B3F7BC100A618",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:plant_gatherer",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:plant_gatherer",
-            },
           },
         },
         {
           id: "3E049A1A52EA89E7",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:plant_sower",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:plant_sower",
-            },
           },
         },
       ],
@@ -809,17 +668,13 @@
     },
     {
       icon: {
-        id: "ftbquests:missing_item",
+        id: "industrialforegoing:bioreactor",
         count: 1,
-        components: {
-          "ftbquests:missing_item": "industrialforegoing:bioreactor",
-        },
       },
       x: 5.5,
       y: -1.0,
       dependencies: [
         "690CFF61CE787D43",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "540B857F043C24D5",
@@ -828,33 +683,24 @@
           id: "6DBD9D66E78E0D58",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:bioreactor",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:bioreactor",
-            },
           },
         },
         {
           id: "28A15B47904E918A",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:biofuel_generator",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:biofuel_generator",
-            },
           },
         },
         {
           id: "2B4FB79E4A0A5DEC",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:biofuel_bucket",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:biofuel_bucket",
-            },
           },
         },
       ],
@@ -868,18 +714,14 @@
     },
     {
       icon: {
-        id: "ftbquests:missing_item",
+        id: "industrialforegoing:sewer",
         count: 1,
-        components: {
-          "ftbquests:missing_item": "industrialforegoing:sewer",
-        },
       },
       x: 9.5,
       y: -1.0,
       hide_dependent_lines: true,
       dependencies: [
         "690CFF61CE787D43",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "3E6706BC4C318A40",
@@ -888,33 +730,24 @@
           id: "12D5AB213386B50C",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:sewer",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:sewer",
-            },
           },
         },
         {
           id: "5C4709BF8222D900",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:sewage_composter",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:sewage_composter",
-            },
           },
         },
         {
           id: "08DD030CC15CB0F8",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:sewage_bucket",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:sewage_bucket",
-            },
           },
         },
       ],
@@ -932,7 +765,6 @@
       dependencies: [
         "690CFF61CE787D43",
         "1823CC81D613892B",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "4C366515E3CCB0B2",
@@ -941,11 +773,8 @@
           id: "5A179AB910BCFF36",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:meat_feeder",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:meat_feeder",
-            },
           },
         },
       ],
@@ -963,7 +792,6 @@
       shape: "rsquare",
       dependencies: [
         "57C4A0BAE739E903",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "3514E9C1A8C7400C",
@@ -972,11 +800,8 @@
           id: "38AFAC87CD5FDEDF",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:machine_frame_simple",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:machine_frame_simple",
-            },
           },
         },
       ],
@@ -1000,7 +825,6 @@
       dependencies: [
         "3514E9C1A8C7400C",
         "0E8647B8EB4AAC41",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "0BCCDE24D378F260",
@@ -1009,11 +833,8 @@
           id: "6C58377563CFA587",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:machine_frame_advanced",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:machine_frame_advanced",
-            },
           },
         },
       ],
@@ -1035,7 +856,6 @@
       y: 6.5,
       dependencies: [
         "3514E9C1A8C7400C",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "22702838FC507A2E",
@@ -1044,11 +864,8 @@
           id: "2A7583C77451F99F",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:hydroponic_bed",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:hydroponic_bed",
-            },
           },
         },
       ],
@@ -1057,11 +874,8 @@
           id: "3054D88BA5043C5E",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:hydroponic_simulation_processor",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:hydroponic_simulation_processor",
-            },
           },
         },
         {
@@ -1076,7 +890,6 @@
       y: 5.5,
       dependencies: [
         "3514E9C1A8C7400C",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "0D2DD9AA960843A3",
@@ -1085,11 +898,8 @@
           id: "68BC9A96E04080FC",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:mob_detector",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:mob_detector",
-            },
           },
         },
       ],
@@ -1106,7 +916,6 @@
       y: 6.5,
       dependencies: [
         "3514E9C1A8C7400C",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       optional: true,
@@ -1116,11 +925,8 @@
           id: "183086ACEB713E82",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:mycelial_furnace",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:mycelial_furnace",
-            },
           },
         },
       ],
@@ -1137,7 +943,6 @@
       y: 5.5,
       dependencies: [
         "3514E9C1A8C7400C",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "605A5AC65BC7E864",
@@ -1146,11 +951,8 @@
           id: "49FC37D89FD38158",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:marine_fisher",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:marine_fisher",
-            },
           },
         },
       ],
@@ -1167,7 +969,6 @@
       y: 7.5,
       dependencies: [
         "3514E9C1A8C7400C",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       optional: true,
@@ -1177,11 +978,8 @@
           id: "54E7A3F21AE2CA54",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:mycelial_culinary",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:mycelial_culinary",
-            },
           },
         },
       ],
@@ -1198,7 +996,6 @@
       y: 9.5,
       dependencies: [
         "3514E9C1A8C7400C",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       optional: true,
@@ -1208,11 +1005,8 @@
           id: "3ECC5C50C2436DB2",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:mycelial_pink",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:mycelial_pink",
-            },
           },
         },
       ],
@@ -1230,7 +1024,6 @@
       dependencies: [
         "3514E9C1A8C7400C",
         "3E6706BC4C318A40",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "224C07AC71C5F40E",
@@ -1239,11 +1032,8 @@
           id: "202DCA2B9D9F2E74",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:plant_fertilizer",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:plant_fertilizer",
-            },
           },
         },
       ],
@@ -1260,7 +1050,6 @@
       y: 8.5,
       dependencies: [
         "3514E9C1A8C7400C",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       optional: true,
@@ -1270,11 +1059,8 @@
           id: "345746E883043F2A",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:mycelial_frosty",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:mycelial_frosty",
-            },
           },
         },
       ],
@@ -1291,7 +1077,6 @@
       y: 4.5,
       dependencies: [
         "3514E9C1A8C7400C",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "1684D52FDAAC894B",
@@ -1300,11 +1085,8 @@
           id: "720D4B73408CD1F0",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:fermentation_station",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:fermentation_station",
-            },
           },
         },
       ],
@@ -1321,7 +1103,6 @@
       y: 0.0,
       dependencies: [
         "0E8647B8EB4AAC41",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "408203C29BAABA44",
@@ -1330,11 +1111,8 @@
           id: "4D5DF4BB8245C496",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:pink_slime_ingot",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:pink_slime_ingot",
-            },
           },
         },
       ],
@@ -1352,7 +1130,6 @@
       dependencies: [
         "408203C29BAABA44",
         "0BCCDE24D378F260",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "0B35172E47705205",
@@ -1361,11 +1138,8 @@
           id: "2C3E1AF774DC6DEB",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:washing_factory",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:washing_factory",
-            },
           },
         },
       ],
@@ -1379,17 +1153,13 @@
     },
     {
       icon: {
-        id: "ftbquests:missing_item",
+        id: "industrialforegoing:laser_drill",
         count: 1,
-        components: {
-          "ftbquests:missing_item": "industrialforegoing:laser_drill",
-        },
       },
       x: 12.0,
       y: 5.0,
       dependencies: [
         "0BCCDE24D378F260",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "418E57E34FFC19E1",
@@ -1398,11 +1168,8 @@
           id: "21285C89735F67FC",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:laser_drill",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:laser_drill",
-            },
           },
           count: 4,
         },
@@ -1410,22 +1177,16 @@
           id: "39B89950413E16A6",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:ore_laser_base",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:ore_laser_base",
-            },
           },
         },
         {
           id: "6F5B80FDEECCE7BC",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:fluid_laser_base",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:fluid_laser_base",
-            },
           },
         },
       ],
@@ -1447,7 +1208,6 @@
       y: 5.0,
       dependencies: [
         "0BCCDE24D378F260",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "2E8E292ED596A104",
@@ -1456,11 +1216,8 @@
           id: "16AC71DDD21F0323",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:purple_laser_lens",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:purple_laser_lens",
-            },
           },
         },
       ],
@@ -1483,7 +1240,6 @@
       dependencies: [
         "2E8E292ED596A104",
         "418E57E34FFC19E1",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "7E39FB9F3E973009",
@@ -1492,11 +1248,8 @@
           id: "5DD28ED08FB23701",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:ether_gas_bucket",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:ether_gas_bucket",
-            },
           },
         },
       ],
@@ -1513,7 +1266,6 @@
       y: 10.5,
       dependencies: [
         "7B4AF35313D7D779",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       optional: true,
@@ -1523,11 +1275,8 @@
           id: "6D24AD02DA331FA5",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:mycelial_reactor",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:mycelial_reactor",
-            },
           },
         },
       ],
@@ -1549,7 +1298,6 @@
       y: 8.0,
       dependencies: [
         "7E39FB9F3E973009",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "7B4AF35313D7D779",
@@ -1558,11 +1306,8 @@
           id: "0DC23FAFFD8954C2",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:machine_frame_supreme",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:machine_frame_supreme",
-            },
           },
         },
       ],
@@ -1584,7 +1329,6 @@
       y: 6.5,
       dependencies: [
         "0BCCDE24D378F260",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       optional: true,
@@ -1594,11 +1338,8 @@
           id: "285EB289271FF17A",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:mycelial_explosive",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:mycelial_explosive",
-            },
           },
         },
       ],
@@ -1615,7 +1356,6 @@
       y: 6.5,
       dependencies: [
         "0BCCDE24D378F260",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       optional: true,
@@ -1625,11 +1365,8 @@
           id: "4AF8DF7BC38E419B",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:mycelial_slimey",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:mycelial_slimey",
-            },
           },
         },
       ],
@@ -1646,7 +1383,6 @@
       y: 6.5,
       dependencies: [
         "0BCCDE24D378F260",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       optional: true,
@@ -1656,11 +1392,8 @@
           id: "56ACF4EA4F91E75C",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:mycelial_crimed",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:mycelial_crimed",
-            },
           },
         },
       ],
@@ -1677,7 +1410,6 @@
       y: 6.5,
       dependencies: [
         "0BCCDE24D378F260",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       optional: true,
@@ -1687,11 +1419,8 @@
           id: "1E468D6A624E64E2",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:mycelial_potion",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:mycelial_potion",
-            },
           },
         },
       ],
@@ -1708,7 +1437,6 @@
       y: 3.5,
       dependencies: [
         "0BCCDE24D378F260",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "287B47E27EBC2C18",
@@ -1717,11 +1445,8 @@
           id: "4F813C90DC8DE4F0",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:enchantment_factory",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:enchantment_factory",
-            },
           },
         },
       ],
@@ -1738,7 +1463,6 @@
       y: 6.5,
       dependencies: [
         "0BCCDE24D378F260",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       optional: true,
@@ -1748,11 +1472,8 @@
           id: "6F96A800F8BDA3FD",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:mycelial_rocket",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:mycelial_rocket",
-            },
           },
         },
       ],
@@ -1769,7 +1490,6 @@
       y: 3.5,
       dependencies: [
         "0BCCDE24D378F260",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "3AFDE3396861A944",
@@ -1778,11 +1498,8 @@
           id: "74E4102326A71945",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:enchantment_applicator",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:enchantment_applicator",
-            },
           },
         },
       ],
@@ -1799,7 +1516,6 @@
       y: 3.5,
       dependencies: [
         "0BCCDE24D378F260",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "4A8C60412E59E971",
@@ -1808,11 +1524,8 @@
           id: "18A5C86DE82D9671",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:enchantment_sorter",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:enchantment_sorter",
-            },
           },
         },
       ],
@@ -1829,7 +1542,6 @@
       y: 3.0,
       dependencies: [
         "0BCCDE24D378F260",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "2DC012EF21FB359E",
@@ -1838,11 +1550,8 @@
           id: "45B306381A723562",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:enchantment_extractor",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:enchantment_extractor",
-            },
           },
         },
       ],
@@ -1859,7 +1568,6 @@
       y: 6.5,
       dependencies: [
         "0BCCDE24D378F260",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       optional: true,
@@ -1869,11 +1577,8 @@
           id: "0D2B10E4838ACFA2",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:mycelial_death",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:mycelial_death",
-            },
           },
         },
       ],
@@ -1890,7 +1595,6 @@
       y: 4.5,
       dependencies: [
         "0BCCDE24D378F260",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "7CB4D47ABC295B92",
@@ -1899,11 +1603,8 @@
           id: "43C5F3AECB9F88F1",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:potion_brewer",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:potion_brewer",
-            },
           },
         },
       ],
@@ -1920,7 +1621,6 @@
       y: 4.5,
       dependencies: [
         "0BCCDE24D378F260",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "15551AC6C68E12E0",
@@ -1929,11 +1629,8 @@
           id: "532B0FD90F4D6AF6",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:mob_duplicator",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:mob_duplicator",
-            },
           },
         },
       ],
@@ -1950,7 +1647,6 @@
       y: 6.5,
       dependencies: [
         "0BCCDE24D378F260",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       optional: true,
@@ -1960,11 +1656,8 @@
           id: "185FE487EF5B3069",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:mycelial_disenchantment",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:mycelial_disenchantment",
-            },
           },
         },
       ],
@@ -1981,7 +1674,6 @@
       y: 6.5,
       dependencies: [
         "0BCCDE24D378F260",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       optional: true,
@@ -1991,11 +1683,8 @@
           id: "2C993EEE2B11D440",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:mycelial_ender",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:mycelial_ender",
-            },
           },
         },
       ],
@@ -2012,7 +1701,6 @@
       y: 6.5,
       dependencies: [
         "0BCCDE24D378F260",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       optional: true,
@@ -2022,11 +1710,8 @@
           id: "04F5D3F7B29D441B",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:mycelial_magma",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:mycelial_magma",
-            },
           },
         },
       ],
@@ -2044,7 +1729,6 @@
       dependencies: [
         "0BCCDE24D378F260",
         "483E93500E645835",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "06F84E2C484FAC5B",
@@ -2053,11 +1737,8 @@
           id: "5949367631EAD828",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:material_stonework_factory",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:material_stonework_factory",
-            },
           },
         },
       ],
@@ -2074,7 +1755,6 @@
       y: 4.0,
       dependencies: [
         "0BCCDE24D378F260",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "4F3EF1574F31A7E2",
@@ -2083,11 +1763,8 @@
           id: "2AE2EF5EFC693F5B",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:stasis_chamber",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:stasis_chamber",
-            },
           },
         },
       ],
@@ -2104,7 +1781,6 @@
       y: 4.5,
       dependencies: [
         "0BCCDE24D378F260",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "2782EA80C1C74EBD",
@@ -2113,11 +1789,8 @@
           id: "3EFA144FCF33A935",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:mob_crusher",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:mob_crusher",
-            },
           },
         },
       ],
@@ -2135,7 +1808,6 @@
       dependencies: [
         "0BCCDE24D378F260",
         "483E93500E645835",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "34AA079FFAFC64BD",
@@ -2144,11 +1816,8 @@
           id: "363855E6A408A2E5",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:fluid_sieving_machine",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:fluid_sieving_machine",
-            },
           },
         },
       ],
@@ -2165,7 +1834,6 @@
       y: -1.5,
       dependencies: [
         "0E8647B8EB4AAC41",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "65C147F5282E8FCD",
@@ -2174,11 +1842,8 @@
           id: "4433BF1BB60F88E5",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:infinity_charger",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:infinity_charger",
-            },
           },
         },
       ],
@@ -2195,7 +1860,6 @@
       y: -3.0,
       dependencies: [
         "65C147F5282E8FCD",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "41E8550FC36ABCA5",
@@ -2204,73 +1868,52 @@
           id: "6D1A2543E374542A",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:infinity_trident",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:infinity_trident",
-            },
           },
         },
         {
           id: "798860AC37F98D4E",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:infinity_drill",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:infinity_drill",
-            },
           },
         },
         {
           id: "75341FD6B58D8988",
           type: "item",
           icon: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:infinity_saw",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:infinity_saw",
-            },
           },
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:infinity_saw",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:infinity_saw",
-            },
           },
         },
         {
           id: "291E22AEBC7FBCE2",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:infinity_hammer",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:infinity_hammer",
-            },
           },
         },
         {
           id: "1A3351BC0935160A",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:infinity_backpack",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:infinity_backpack",
-            },
           },
         },
         {
           id: "2A17E564B75F2C7C",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:infinity_nuke",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:infinity_nuke",
-            },
           },
         },
       ],
@@ -2287,7 +1930,6 @@
       y: 9.5,
       dependencies: [
         "7B4AF35313D7D779",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       optional: true,
@@ -2297,11 +1939,8 @@
           id: "42FC1011D077857F",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:mycelial_meatallurgic",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:mycelial_meatallurgic",
-            },
           },
         },
       ],
@@ -2318,7 +1957,6 @@
       y: 9.5,
       dependencies: [
         "7B4AF35313D7D779",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       optional: true,
@@ -2328,11 +1966,8 @@
           id: "26CFE6CE592741D6",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:mycelial_halitosis",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:mycelial_halitosis",
-            },
           },
         },
       ],
@@ -2349,7 +1984,6 @@
       y: 9.5,
       dependencies: [
         "7B4AF35313D7D779",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       optional: true,
@@ -2359,11 +1993,8 @@
           id: "077D65D9C7397844",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:mycelial_netherstar",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:mycelial_netherstar",
-            },
           },
         },
       ],
@@ -2380,7 +2011,6 @@
       y: 8.0,
       dependencies: [
         "7B4AF35313D7D779",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "28B3591BFC0FA08B",
@@ -2389,11 +2019,8 @@
           id: "0A0596A9E941F606",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:wither_builder",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:wither_builder",
-            },
           },
         },
       ],
@@ -2431,7 +2058,6 @@
         "014262BDF1BBA54D",
         "7DC044EFFDC208D7",
         "0F8FE6692717AA6A",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       optional: true,
@@ -2457,7 +2083,6 @@
         "4F3EF1574F31A7E2",
         "418E57E34FFC19E1",
         "2E8E292ED596A104",
-        "1C0ABA26D63858DF",
       ],
       dependency_requirement: "one_started",
       size: 1.0,
@@ -2482,7 +2107,6 @@
       hide_dependency_lines: true,
       dependencies: [
         "0EC2053B191C55C6",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       optional: true,
@@ -2508,9 +2132,6 @@
       x: 0.5,
       y: -4.5,
       shape: "circle",
-      dependencies: [
-        "1C0ABA26D63858DF",
-      ],
       size: 1.0,
       optional: true,
       invisible: true,
@@ -2531,7 +2152,6 @@
       y: -3.5,
       dependencies: [
         "690CFF61CE787D43",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "5FE631066CAB7397",
@@ -2540,11 +2160,8 @@
           id: "1253CC16AA372F04",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:mob_imprisonment_tool",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:mob_imprisonment_tool",
-            },
           },
         },
       ],
@@ -2554,7 +2171,6 @@
       y: 0.0,
       dependencies: [
         "0E8647B8EB4AAC41",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "483E93500E645835",
@@ -2563,11 +2179,8 @@
           id: "112E949FC7F91037",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:pink_slime",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:pink_slime",
-            },
           },
         },
       ],
@@ -2584,7 +2197,6 @@
       y: 2.0,
       dependencies: [
         "57C4A0BAE739E903",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "4DB5DD6E20619B4D",
@@ -2616,17 +2228,13 @@
     },
     {
       icon: {
-        id: "ftbquests:missing_item",
+        id: "industrialforegoing:sludge_refiner",
         count: 1,
-        components: {
-          "ftbquests:missing_item": "industrialforegoing:sludge_refiner",
-        },
       },
       x: 10.0,
       y: -2.0,
       dependencies: [
         "690CFF61CE787D43",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "6E131A32A96D7BF5",
@@ -2635,22 +2243,16 @@
           id: "4E46DFEA15F79AF1",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:sludge_refiner",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:sludge_refiner",
-            },
           },
         },
         {
           id: "707D3AE9D7B98CF0",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:sludge_bucket",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:sludge_bucket",
-            },
           },
         },
       ],
@@ -2664,17 +2266,13 @@
     },
     {
       icon: {
-        id: "ftbquests:missing_item",
+        id: "industrialforegoing:simulated_hydroponic_bed",
         count: 1,
-        components: {
-          "ftbquests:missing_item": "industrialforegoing:simulated_hydroponic_bed",
-        },
       },
       x: 6.0,
       y: 7.5,
       dependencies: [
         "22702838FC507A2E",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "2580135392DEF522",
@@ -2683,22 +2281,16 @@
           id: "31BE1171159B7FA0",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:hydroponic_simulation_processor",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:hydroponic_simulation_processor",
-            },
           },
         },
         {
           id: "4FF24F0190153DD5",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:simulated_hydroponic_bed",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:simulated_hydroponic_bed",
-            },
           },
         },
       ],
@@ -2712,17 +2304,13 @@
     },
     {
       icon: {
-        id: "ftbquests:missing_item",
+        id: "industrialforegoingsouls:soul_laser_base",
         count: 1,
-        components: {
-          "ftbquests:missing_item": "industrialforegoingsouls:soul_laser_base",
-        },
       },
       x: 10.5,
       y: 8.0,
       dependencies: [
         "7B4AF35313D7D779",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "79D48F8F31B152C3",
@@ -2731,44 +2319,32 @@
           id: "6CB105B7421A5DC5",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:blue_laser_lens",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:blue_laser_lens",
-            },
           },
         },
         {
           id: "1F9D857338C9731B",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoingsouls:soul_laser_base",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoingsouls:soul_laser_base",
-            },
           },
         },
         {
           id: "3053F8371CE0158E",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoingsouls:soul_network_pipe",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoingsouls:soul_network_pipe",
-            },
           },
         },
         {
           id: "127F33E4DD658827",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoingsouls:soul_surge",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoingsouls:soul_surge",
-            },
           },
         },
       ],
@@ -2790,7 +2366,6 @@
       y: 7.5,
       dependencies: [
         "79D48F8F31B152C3",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       optional: true,
@@ -2831,7 +2406,6 @@
       y: 8.5,
       dependencies: [
         "79D48F8F31B152C3",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       optional: true,
@@ -2841,11 +2415,8 @@
           id: "7683CF8C750FE6DB",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "refinedtypes:1k_soul_storage_part",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "refinedtypes:1k_soul_storage_part",
-            },
           },
         },
       ],
@@ -2867,7 +2438,6 @@
       y: 5.0,
       dependencies: [
         "7CB4D47ABC295B92",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "538186D01429F05F",
@@ -2929,7 +2499,6 @@
       shape: "gear",
       dependencies: [
         "55820773BDD5319D",
-        "1C0ABA26D63858DF",
       ],
       size: 1.0,
       id: "1F66CDC9799B5DEC",

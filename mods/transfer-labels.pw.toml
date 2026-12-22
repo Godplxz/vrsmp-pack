@@ -1,0 +1,13 @@
+name = "26.1"
+filename = "transfer_labels-0.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hRrzpz5p/versions/6q9D4kEn/transfer_labels-0.2.0.jar"
+hash-format = "sha512"
+hash = "1ffbdabf62ceb96377016486fdf2618610b3e59ca3de5c18a050f025f0dc35b57c700d145fae96234c0f6c314295dc3664581f0ad89736fbbeced96f0f7fb62e"
+
+[update]
+[update.modrinth]
+mod-id = "hRrzpz5p"
+version = "6q9D4kEn"

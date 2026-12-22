@@ -10,13 +10,15 @@
   ],
   "output": {
     "count": 1,
-    "tag": "c:raw_materials/allthemodium"
+    "ingredient": "#c:raw_materials/allthemodium"
   },
   "rarity": [
     {
       "biome_filter": {
         "blacklist": [],
-        "whitelist": ["atm10:allthemodium_spawnable"]
+        "whitelist": [
+          "atm10:allthemodium_spawnable"
+        ]
       },
       "dimension_filter": {
         "blacklist": [],
@@ -28,8 +30,6 @@
     }
   ],
   "pointer": 0,
-  "catalyst": {
-    "item": "allthemodium:allthemodium_pickaxe"
-  },
+  "catalyst": "allthemodium:allthemodium_pickaxe",
   "type": "industrialforegoing:laser_drill_ore"
 }

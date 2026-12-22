@@ -4690,11 +4690,8 @@
     },
     {
       icon: {
-        id: "ftbquests:missing_item",
+        id: "appflux:charged_redstone",
         count: 1,
-        components: {
-          "ftbquests:missing_item": "appflux:charged_redstone",
-        },
       },
       x: -1.0,
       y: 19.0,
@@ -4702,7 +4699,6 @@
       hide_dependent_lines: true,
       dependencies: [
         "17419401147B5C02",
-        "77C830AA5A5DB44E",
       ],
       size: 1.0,
       id: "5AE851B8074BC7E6",
@@ -4714,7 +4710,7 @@
             id: "productivebees:configurable_honeycomb",
             count: 1,
             components: {
-              "productivebees:bee_type": "productivebees:redstone_crystal",
+              "productivebees:bee_type": "productivebees:ae2/redstone_crystal",
             },
           },
           match_components: "fuzzy",
@@ -6778,11 +6774,8 @@
     },
     {
       icon: {
-        id: "ftbquests:missing_item",
+        id: "industrialforegoing:ether_gas_bucket",
         count: 1,
-        components: {
-          "ftbquests:missing_item": "industrialforegoing:ether_gas_bucket",
-        },
       },
       x: -10.5,
       y: 23.0,
@@ -6790,7 +6783,6 @@
       hide_dependent_lines: true,
       dependencies: [
         "17419401147B5C02",
-        "77C830AA5A5DB44E",
       ],
       size: 1.0,
       id: "677D0E27CAD7B145",
@@ -6802,7 +6794,7 @@
             id: "productivebees:configurable_honeycomb",
             count: 1,
             components: {
-              "productivebees:bee_type": "productivebees:ether_gas",
+              "productivebees:bee_type": "productivebees:industrialforegoing/ether_gas",
             },
           },
           match_components: "fuzzy",

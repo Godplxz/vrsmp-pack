@@ -236,9 +236,9 @@
             count: 1,
             components: {
               "minecraft:stored_enchantments": {
-                "minecraft:looting": 2,
                 "minecraft:sharpness": 2,
                 "minecraft:unbreaking": 2,
+                "minecraft:looting": 2,
               },
             },
           },
@@ -280,9 +280,9 @@
             count: 1,
             components: {
               "minecraft:stored_enchantments": {
-                "minecraft:looting": 5,
                 "minecraft:sharpness": 5,
                 "minecraft:unbreaking": 5,
+                "minecraft:looting": 5,
               },
             },
           },

@@ -3,14 +3,10 @@
   group: "2B51AC12041E3F89",
   order_index: 11,
   icon: {
-    id: "ftbquests:missing_item",
+    id: "xycraft_world:xychorium_gem_blue",
     count: 1,
-    components: {
-      "ftbquests:missing_item": "xycraft_world:xychorium_gem_blue",
-    },
   },
   filename: "xycraft",
-  always_invisible: true,
   default_quest_shape: "",
   default_hide_dependency_lines: false,
   autofocus_id: "2AC7BC448C007BDB",
@@ -19,9 +15,6 @@
       x: -1.0,
       y: 0.0,
       shape: "hexagon",
-      dependencies: [
-        "60B6E48120164587",
-      ],
       size: 2.0,
       id: "15540271BF17C2E4",
       tasks: [
@@ -51,7 +44,6 @@
       shape: "hexagon",
       dependencies: [
         "15540271BF17C2E4",
-        "60B6E48120164587",
       ],
       size: 1.0,
       id: "08E484DD3E751697",
@@ -60,11 +52,8 @@
           id: "53B3983C04A5CB1C",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_world:xychorium_gem_blue",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_world:xychorium_gem_blue",
-            },
           },
         },
       ],
@@ -73,11 +62,8 @@
           id: "15DDBBD1EDE8A843",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_world:xychorium_storage_blue",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_world:xychorium_storage_blue",
-            },
           },
           random_bonus: 1,
         },
@@ -94,7 +80,6 @@
       shape: "hexagon",
       dependencies: [
         "15540271BF17C2E4",
-        "60B6E48120164587",
       ],
       size: 1.0,
       id: "3F68BA498E877C8C",
@@ -103,11 +88,8 @@
           id: "59E3B2A8BA8579C0",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_world:xychorium_gem_green",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_world:xychorium_gem_green",
-            },
           },
         },
       ],
@@ -116,11 +98,8 @@
           id: "187352DA383B7DF6",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_world:xychorium_storage_green",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_world:xychorium_storage_green",
-            },
           },
           random_bonus: 1,
         },
@@ -137,7 +116,6 @@
       shape: "hexagon",
       dependencies: [
         "15540271BF17C2E4",
-        "60B6E48120164587",
       ],
       size: 1.0,
       id: "2B5E14A47062F83C",
@@ -146,11 +124,8 @@
           id: "4D389CB7B26F5EB5",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_world:xychorium_gem_red",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_world:xychorium_gem_red",
-            },
           },
         },
       ],
@@ -159,11 +134,8 @@
           id: "54AEEA17E0FA8135",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_world:xychorium_storage_red",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_world:xychorium_storage_red",
-            },
           },
           random_bonus: 1,
         },
@@ -180,7 +152,6 @@
       shape: "hexagon",
       dependencies: [
         "15540271BF17C2E4",
-        "60B6E48120164587",
       ],
       size: 1.0,
       id: "0D01524F249E25D7",
@@ -189,11 +160,8 @@
           id: "78DA1FE8F54FDAE8",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_world:xychorium_gem_dark",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_world:xychorium_gem_dark",
-            },
           },
         },
       ],
@@ -202,11 +170,8 @@
           id: "47406628118C4FAC",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_world:xychorium_storage_dark",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_world:xychorium_storage_dark",
-            },
           },
           random_bonus: 1,
         },
@@ -223,7 +188,6 @@
       shape: "hexagon",
       dependencies: [
         "15540271BF17C2E4",
-        "60B6E48120164587",
       ],
       size: 1.0,
       id: "69F11A94D44AB5CF",
@@ -232,11 +196,8 @@
           id: "08082713F1556E3A",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_world:xychorium_gem_light",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_world:xychorium_gem_light",
-            },
           },
         },
       ],
@@ -245,11 +206,8 @@
           id: "15F2DA96D08F45EE",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_world:xychorium_storage_light",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_world:xychorium_storage_light",
-            },
           },
           random_bonus: 1,
         },
@@ -264,9 +222,6 @@
       x: 6.0,
       y: 0.0,
       shape: "hexagon",
-      dependencies: [
-        "60B6E48120164587",
-      ],
       size: 2.0,
       id: "7574A782DCFB87CE",
       tasks: [
@@ -274,11 +229,8 @@
           id: "4BF8E17EC585CA54",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_world:kivi",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_world:kivi",
-            },
           },
         },
       ],
@@ -295,7 +247,6 @@
       y: 0.0,
       dependencies: [
         "7574A782DCFB87CE",
-        "60B6E48120164587",
       ],
       size: 1.25,
       id: "2AC7BC448C007BDB",
@@ -304,11 +255,8 @@
           id: "704B12123DFC3CDA",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_machines:machine_base",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_machines:machine_base",
-            },
           },
         },
       ],
@@ -317,11 +265,8 @@
           id: "588A664EA3133C1A",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_machines:machine_base",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_machines:machine_base",
-            },
           },
           count: 3,
           random_bonus: 2,
@@ -339,7 +284,6 @@
       dependencies: [
         "2B5E14A47062F83C",
         "2AC7BC448C007BDB",
-        "60B6E48120164587",
       ],
       size: 1.0,
       id: "5E1D4169C083ACEF",
@@ -348,11 +292,8 @@
           id: "2E515AF3D5E72596",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_machines:ignition_plate",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_machines:ignition_plate",
-            },
           },
         },
       ],
@@ -379,7 +320,6 @@
       dependencies: [
         "3F68BA498E877C8C",
         "2AC7BC448C007BDB",
-        "60B6E48120164587",
       ],
       size: 1.0,
       id: "3E970E76372AB094",
@@ -388,11 +328,8 @@
           id: "3C69F169CDF02BC0",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_machines:planter",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_machines:planter",
-            },
           },
         },
       ],
@@ -420,7 +357,6 @@
       dependencies: [
         "08E484DD3E751697",
         "2AC7BC448C007BDB",
-        "60B6E48120164587",
       ],
       size: 1.0,
       id: "623E6A855B363C8D",
@@ -429,11 +365,8 @@
           id: "308A581A02968EBB",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_machines:water_block",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_machines:water_block",
-            },
           },
         },
       ],
@@ -460,7 +393,6 @@
       dependencies: [
         "69F11A94D44AB5CF",
         "2AC7BC448C007BDB",
-        "60B6E48120164587",
       ],
       size: 1.0,
       id: "2C4ECA4F5B1639F4",
@@ -469,11 +401,8 @@
           id: "302ABCB249064D46",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_machines:light_field",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_machines:light_field",
-            },
           },
         },
       ],
@@ -501,7 +430,6 @@
       dependencies: [
         "0D01524F249E25D7",
         "2AC7BC448C007BDB",
-        "60B6E48120164587",
       ],
       size: 1.0,
       id: "64D0D69ADB8820DA",
@@ -510,11 +438,8 @@
           id: "4A432948E1F77298",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_machines:fluid_void",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_machines:fluid_void",
-            },
           },
         },
       ],
@@ -541,7 +466,6 @@
       y: -2.0,
       dependencies: [
         "7574A782DCFB87CE",
-        "60B6E48120164587",
       ],
       size: 1.0,
       id: "71D133BA3EC6F4FD",
@@ -550,11 +474,8 @@
           id: "2457D9787DD41867",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_machines:extractor",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_machines:extractor",
-            },
           },
         },
       ],
@@ -563,11 +484,8 @@
           id: "1A3909D004F030AA",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_world:kivi",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_world:kivi",
-            },
           },
           count: 5,
           random_bonus: 5,
@@ -582,9 +500,6 @@
     {
       x: 4.5,
       y: 2.0,
-      dependencies: [
-        "60B6E48120164587",
-      ],
       size: 1.0,
       id: "39E4FC9BA89E44BC",
       tasks: [
@@ -592,11 +507,8 @@
           id: "05930E109A92E8BB",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_machines:stake",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_machines:stake",
-            },
           },
         },
       ],
@@ -627,7 +539,6 @@
       shape: "pentagon",
       dependencies: [
         "7574A782DCFB87CE",
-        "60B6E48120164587",
       ],
       size: 1.2,
       id: "6D0876A402C22067",
@@ -636,11 +547,8 @@
           id: "1820FB689A9537EF",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_machines:port_item",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_machines:port_item",
-            },
           },
         },
       ],
@@ -649,11 +557,8 @@
           id: "20DDF24F5D642F86",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_machines:port_item",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_machines:port_item",
-            },
           },
           count: 2,
           random_bonus: 2,
@@ -671,7 +576,6 @@
       shape: "pentagon",
       dependencies: [
         "7574A782DCFB87CE",
-        "60B6E48120164587",
       ],
       size: 1.2,
       id: "2C7D62231AD6406A",
@@ -680,11 +584,8 @@
           id: "470DF61394ED606D",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_machines:port_fluid",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_machines:port_fluid",
-            },
           },
         },
       ],
@@ -693,11 +594,8 @@
           id: "1687EC60DA0E9D13",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_machines:port_fluid",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_machines:port_fluid",
-            },
           },
           count: 2,
           random_bonus: 2,
@@ -715,7 +613,6 @@
       dependencies: [
         "06B85804163DD18B",
         "6D0876A402C22067",
-        "60B6E48120164587",
       ],
       size: 1.0,
       id: "4A92237E17ED5F1C",
@@ -724,11 +621,8 @@
           id: "2B9EAD369BB9F233",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_machines:void_container",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_machines:void_container",
-            },
           },
         },
       ],
@@ -755,7 +649,6 @@
       y: 2.5,
       dependencies: [
         "6D0876A402C22067",
-        "60B6E48120164587",
       ],
       size: 1.0,
       id: "06B85804163DD18B",
@@ -764,11 +657,8 @@
           id: "366CCB18B6C9CC7A",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_machines:soaryn_box",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_machines:soaryn_box",
-            },
           },
         },
       ],
@@ -796,7 +686,6 @@
       dependencies: [
         "06B85804163DD18B",
         "6D0876A402C22067",
-        "60B6E48120164587",
       ],
       size: 1.0,
       id: "355244420EA47546",
@@ -805,11 +694,8 @@
           id: "6B60741F11E1F1AE",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_machines:fabricator",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_machines:fabricator",
-            },
           },
         },
       ],
@@ -818,11 +704,8 @@
           id: "525DB571EA0769AA",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_machines:soaryn_box",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_machines:soaryn_box",
-            },
           },
         },
         {
@@ -837,7 +720,6 @@
       y: -1.5,
       dependencies: [
         "2C7D62231AD6406A",
-        "60B6E48120164587",
       ],
       size: 1.0,
       id: "43F08B510FC1C06F",
@@ -846,11 +728,8 @@
           id: "781F65E2C16C94BB",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_machines:item_io",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_machines:item_io",
-            },
           },
         },
       ],
@@ -877,7 +756,6 @@
       y: -3.0,
       dependencies: [
         "2C7D62231AD6406A",
-        "60B6E48120164587",
       ],
       size: 1.0,
       id: "643FB1A3ED0EA9EC",
@@ -886,11 +764,8 @@
           id: "539E2D9E214F0142",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_machines:valve",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_machines:valve",
-            },
           },
         },
       ],
@@ -899,11 +774,8 @@
           id: "3647CEF5F7135475",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_machines:port_fluid",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_machines:port_fluid",
-            },
           },
           random_bonus: 1,
         },
@@ -922,7 +794,6 @@
         "643FB1A3ED0EA9EC",
         "43F08B510FC1C06F",
         "030AC1AF8F735550",
-        "60B6E48120164587",
       ],
       size: 1.0,
       id: "2278A98DCDF713D7",
@@ -951,7 +822,6 @@
       dependencies: [
         "6D0876A402C22067",
         "06B85804163DD18B",
-        "60B6E48120164587",
       ],
       size: 1.0,
       id: "1E00DBAACDF4404F",
@@ -960,11 +830,8 @@
           id: "2F151495F025EEB1",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_machines:collector",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_machines:collector",
-            },
           },
         },
       ],
@@ -973,11 +840,8 @@
           id: "36356C42D53FA44A",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_machines:soaryn_box",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_machines:soaryn_box",
-            },
           },
         },
         {
@@ -989,17 +853,13 @@
     },
     {
       icon: {
-        id: "ftbquests:missing_item",
+        id: "xycraft_machines:hydro_pump",
         count: 1,
-        components: {
-          "ftbquests:missing_item": "xycraft_machines:hydro_pump",
-        },
       },
       x: 6.5,
       y: -2.5,
       dependencies: [
         "2C7D62231AD6406A",
-        "60B6E48120164587",
       ],
       size: 1.0,
       id: "030AC1AF8F735550",
@@ -1008,11 +868,8 @@
           id: "4EA1F55E2C1D5795",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_machines:hydro_pump",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_machines:hydro_pump",
-            },
           },
         },
         {
@@ -1032,11 +889,8 @@
           id: "730C13184D1CCB8A",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_machines:water_block",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_machines:water_block",
-            },
           },
         },
         {
@@ -1052,11 +906,11 @@
       shape: "circle",
       dependencies: [
         "7574A782DCFB87CE",
-        "60B6E48120164587",
       ],
       hide_until_deps_complete: true,
       size: 1.0,
       optional: true,
+      invisible: true,
       id: "1A96C595CBA42840",
       tasks: [
         {
@@ -1077,11 +931,8 @@
           id: "540D42ACD0129963",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "xycraft_world:kivi",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "xycraft_world:kivi",
-            },
           },
           count: 8,
           random_bonus: 8,
@@ -1100,9 +951,6 @@
       x: 6.0,
       y: 1.5,
       shape: "circle",
-      dependencies: [
-        "60B6E48120164587",
-      ],
       size: 1.0,
       optional: true,
       invisible: true,

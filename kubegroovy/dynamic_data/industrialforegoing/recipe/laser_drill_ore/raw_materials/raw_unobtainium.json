@@ -10,13 +10,15 @@
   ],
   "output": {
     "count": 1,
-    "tag": "c:raw_materials/unobtainium"
+    "ingredient": "#c:raw_materials/unobtainium"
   },
   "rarity": [
     {
       "biome_filter": {
         "blacklist": [],
-        "whitelist": ["atm10:unobtainium_spawnable"]
+        "whitelist": [
+          "atm10:unobtainium_spawnable"
+        ]
       },
       "dimension_filter": {
         "blacklist": [],
@@ -27,8 +29,6 @@
       "weight": 0
     }
   ],
-  "catalyst": {
-    "item": "allthemodium:unobtainium_pickaxe"
-  },
+  "catalyst": "allthemodium:unobtainium_pickaxe",
   "type": "industrialforegoing:laser_drill_ore"
 }

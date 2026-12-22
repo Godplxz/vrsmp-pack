@@ -1018,9 +1018,6 @@
     {
       x: 10.0,
       y: 5.5,
-      dependencies: [
-        "6BB47AD40D1BC376",
-      ],
       size: 1.5,
       id: "6CD60A9D88227005",
       tasks: [
@@ -1041,11 +1038,8 @@
           id: "2CB69F170CB4080D",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "transfer_labels:label_accessor",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "transfer_labels:label_accessor",
-            },
           },
         },
       ],

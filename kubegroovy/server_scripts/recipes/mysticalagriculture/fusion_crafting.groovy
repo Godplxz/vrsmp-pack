@@ -14,9 +14,11 @@ $ServerEvents.recipes((allthemods) -> {
     .id("kubejs:mysticalagriculture/${essenceType}_essence_crafting")
   }
 
-  if ($Platform.isLoaded("xycraft_world")) {
-    essenceCircle("12x xycraft_world:kivi", "kivi")
-  }
+  // VR SMP: Mystical Agriculture for 26.1 has no kivi crop (no mysticalagriculture:kivi_essence), so this
+  // recipe can't be made. Kivi comes from XyCraft World worldgen instead.
+  // if ($Platform.isLoaded("xycraft_world")) {
+  //   essenceCircle("12x xycraft_world:kivi", "kivi")
+  // }
 
   essenceCircle("12x forbidden_arcanus:darkstone", "darkstone")
   essenceCircle("6x silentgear:azure_silver_ingot", "azure_silver")

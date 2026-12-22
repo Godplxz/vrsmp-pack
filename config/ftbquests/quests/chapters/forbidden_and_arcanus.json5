@@ -2222,11 +2222,8 @@
           id: "57625CDFA5E3E6EB",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:fluid_extractor",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:fluid_extractor",
-            },
           },
         },
       ],

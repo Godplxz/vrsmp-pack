@@ -1,0 +1,13 @@
+name = "26.1"
+filename = "industrial-foregoing-souls-26.1.2-1.10.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/R6YQjhwo/versions/GdnMCIOC/industrial-foregoing-souls-26.1.2-1.10.7.jar"
+hash-format = "sha512"
+hash = "30f0b659538c98397e9f7ba0b703630bfed4e4bb8af070a73d70e1cf3c8ea77f46ce7b04f10aaa1decb7964ca119d99b8423c396d80e3b4460457a12b3c1c686"
+
+[update]
+[update.modrinth]
+mod-id = "R6YQjhwo"
+version = "GdnMCIOC"

@@ -1,0 +1,6 @@
+{
+	"harvestable_node_set": {
+		"surface_geyser": true,
+		"underground_geyser": true
+	}
+}

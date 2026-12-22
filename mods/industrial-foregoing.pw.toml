@@ -1,0 +1,13 @@
+name = "26.1.2-3.7.5"
+filename = "industrialforegoing-26.1.2-3.7.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lWxpUd04/versions/cvM7gwzL/industrialforegoing-26.1.2-3.7.5.jar"
+hash-format = "sha512"
+hash = "ef411cab150c42ef2aa83d10fc7b92515a50eb84b82bd74aa2a1db996727aedeb3648809b31da83248cd7593eb6534869e6395379251b353130edc9f6f047568"
+
+[update]
+[update.modrinth]
+mod-id = "lWxpUd04"
+version = "cvM7gwzL"

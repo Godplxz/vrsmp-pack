@@ -10,13 +10,15 @@
   ],
   "output": {
     "count": 1,
-    "tag": "c:raw_materials/vibranium"
+    "ingredient": "#c:raw_materials/vibranium"
   },
   "rarity": [
     {
       "biome_filter": {
         "blacklist": [],
-        "whitelist": ["atm10:vibranium_spawnable"]
+        "whitelist": [
+          "atm10:vibranium_spawnable"
+        ]
       },
       "dimension_filter": {
         "blacklist": [],
@@ -27,8 +29,6 @@
       "weight": 0
     }
   ],
-  "catalyst": {
-    "item": "allthemodium:vibranium_pickaxe"
-  },
+  "catalyst": "allthemodium:vibranium_pickaxe",
   "type": "industrialforegoing:laser_drill_ore"
 }

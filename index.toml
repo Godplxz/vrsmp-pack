@@ -537,6 +537,10 @@ file = "config/apotheosis/name_generation.cfg"
 hash = "96d3c5af5cabb85c6aace1bcbf3e2f7947892313d3c5ee6282a95a4c3e200702"
 
 [[files]]
+file = "config/appflux-common.toml"
+hash = "4698fdc44f620d377a4ffac3fdcd3ee731a10ac7cc8003777a8ada3f270040ec"
+
+[[files]]
 file = "config/appleskin-client.toml"
 hash = "1c5066976c4ba38771a23927aa18c52c50d422a551134d529011e93a9280aa27"
 
@@ -1257,6 +1261,10 @@ file = "config/attributefix/witchery/vampire_sun_resistance.json"
 hash = "9b5b480316a525d0c0a7be8afa915587b84b218a86ec9e6ad2d54c1971cf11d5"
 
 [[files]]
+file = "config/attributefix/xycraft_machines/build_tool_range.json"
+hash = "f270d93d4be7c0bf97ecb1ad79c249f3996d6e1497a188831cfa0c02a9e895d8"
+
+[[files]]
 file = "config/auroral-client.toml"
 hash = "780ce92c089869e71f513e0ea7200d5c1b3ae5c05c7070b9aaa4d9868cef7ad5"
 
@@ -1857,6 +1865,14 @@ file = "config/cristellib/witchery/structure_toggle_config.json5"
 hash = "ae1bf0b05eb0c61946e182485eb600692c74e0faebf7dc843a75d088a665eb41"
 
 [[files]]
+file = "config/cristellib/xycraft_world/structure_placement_config.json5"
+hash = "263ab0b0004d6ef5c8ff5d44ac503d4ebb28486d80eb07b89375e03c61bf7465"
+
+[[files]]
+file = "config/cristellib/xycraft_world/structure_toggle_config.json5"
+hash = "a957e07762dd4d8b2ff889288cb1684251494634eadb55cdd7e7daf9743b2558"
+
+[[files]]
 file = "config/crystalix/crystalix-client.toml"
 hash = "c8caf7927305ef90753fd7260a29b89c274e1fea0e5374a3f0fdca303f48ee1b"
 
@@ -2434,7 +2450,7 @@ hash = "6b28953a229924f708dea007c5b2d964736150a608e03009bb384b726781afcf"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/apotheosis_2.json5"
-hash = "01477f04e3210e298a5216837af482d5a9232fba21c99c293494a40f9eab91ea"
+hash = "610a31c5c4300bce00a1d86447dc13776c4ba1ae4e3a2c0149ef5f5e3d1c5ee1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/apotheosis_gear.json5"
@@ -2442,7 +2458,7 @@ hash = "49ee68e71686d2e3aee8f5bf5eb9c9939b979c6a123f3ca1c58ea1187a1c389a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/apothic_enchanting.json5"
-hash = "36c579cac40cac97b8303063181d1a659ffed50f74346a6c49a8df460c8b33ea"
+hash = "aa8b93a9e96fe2a0a0b43bbe5e285577d31120599353c8fe1fe29f05b99f72e9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/applied_energistics_2.json5"
@@ -2462,11 +2478,11 @@ hash = "c6dbc4cf8008c94d3ae6752d7eeab98edffc1b453a226dd9a63eb18dc7bae801"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/basic_logistics.json5"
-hash = "3e21f9e72981251bc032b28e0235849f365af0c4ae5c8efa7d6a4e23914aa587"
+hash = "ca079a7be4a8e117ef2151170946d0f77144cef925dd0df95aada7b95b972b71"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/basic_power.json5"
-hash = "eb09f40cd82bfe95aa7717db356c130b5c5d91fcc97e290d870874e404237c3d"
+hash = "803fcf59951f0067498c2da7c3fd08b7fbc95d10679eb272ca82f471f554f968"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/basic_tools.json5"
@@ -2482,7 +2498,7 @@ hash = "d0ff7c82b122f9dc2329a5c9a4e4843fe45ca474c2552ce52fff5ef1ea79d105"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/building_tips.json5"
-hash = "975100ca4eb90e14a9cabc83c531a66527528b4a47701e60520bdc84d313a528"
+hash = "d1535e91fd7715f4d2167a0629242e6df852ce253a52a258b5139224839ea6d5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bumblezone.json5"
@@ -2542,7 +2558,7 @@ hash = "dca190d1f7c5b915e2d8a091ac120c6457fe0064da31e52dbd6e97d21593bacc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/forbidden_and_arcanus.json5"
-hash = "de7962c8730d2973c113d489f506db264f6811b53a84fb10606c23359aaa4145"
+hash = "7c97d94a0fec92ba1da9a26121e4537ee5c6f0a54d3e7cea66adab645f048d20"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/generators.json5"
@@ -2562,7 +2578,7 @@ hash = "82917e5c88f8845c9e1b5a65242e3abe7aa4ca0433583123224763888f1b9af5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/industrial_foregoing.json5"
-hash = "9f51e09e504bf1780a87ec9bd3405a47a94a5b13281be9cc670755ee5d997562"
+hash = "97059edf257e4208e1addc78ebb1a61704315ecc02279b2f4d6eec5bdd334168"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/integrated_dynamics.json5"
@@ -2638,7 +2654,7 @@ hash = "38c789e7ec6632e2a92e17fa8dd6a7d8d3c6c9d5b4dc2f767eaabeff6d4fc0dd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/productive_bees.json5"
-hash = "a4cf6acd1ba78fb79a3118b3b5923f7f19aaafb77d5c4c219a00122f81450a05"
+hash = "b2081a8386e726f86700f22a54fab0590262502bcdc4200ad76a41e67189636e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/productive_farming.json5"
@@ -2678,7 +2694,7 @@ hash = "f32bbe64f551ddacc61176606ed7fe98cad4d4b8b4b13585eed692d0d3d37693"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/thaumaturgy.json5"
-hash = "db167e4fe46aee2550e0e17f3e829f8ce2665963fab14744f57c4b8c7a883ce3"
+hash = "518b7207817dbef9b4a26ed97bf97f01d5b41f70f0196522b5d2194b3693080b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/theurgy.json5"
@@ -2686,7 +2702,7 @@ hash = "53306014ea3602959c10cb6ca8668fca2437c1d2ba89426de9e0489dc391ae27"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tips_and_tricks.json5"
-hash = "eaeea94927b3b29d425a726582f5dab7f144a9ad6b380c2eeab56e86ac448d2a"
+hash = "bf3d2e4e25cfb01c051af1625a00d6d475c22f8e5d6b5d9d6a64cade8b672e80"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/twilight_forest.json5"
@@ -2702,7 +2718,7 @@ hash = "f4482320c1861eacbd8cc8689325a93aa7555747f4c07ab0be6045e7f0ea85eb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/xycraft.json5"
-hash = "182e1ed337f09e9bda279e45764ff0b7f54d94a44eab1348a95329d431ba925a"
+hash = "80ee6ad6cfe528ccb4432ebe08716f6c1ef1aa34053cae17480a2b3a027c9128"
 
 [[files]]
 file = "config/ftbquests/quests/data.json5"
@@ -5618,11 +5634,11 @@ hash = "93f252bb1227bf206224cd2c81a68deb9948e1543ef14e3ce0af117128b8d71e"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/industrial_foregoing_advanced_bag.json5"
-hash = "0cb3ec877d594b77532ef4801773162e99d904da6a95e3a71d1a79db1a6cbeac"
+hash = "a3a6c67460c11cc2c5d796eef0a654546ec0510b32702647489217d2742a47de"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/industrial_foregoing_plastic_bag.json5"
-hash = "5148c8ef178218236eec3e6cb5583998fb3778409ee518f773a4cc2c6f0f1abb"
+hash = "d87f7c30566ba8e4306892f331e75b70cad1d7ec4bf51f660c16904e7ff31294"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/legendary.json5"
@@ -5855,6 +5871,42 @@ hash = "f4a662ce4ad85bd96a6edb59f5b0c2c89d6508f75f9c571079348e5664001044"
 [[files]]
 file = "config/immediatelyfast.json"
 hash = "8b1eb9b6d76457537a64d87add1445b6843e7ede9b229a3e5a0ca44331ccce88"
+
+[[files]]
+file = "config/industrialforegoing/client-config.toml"
+hash = "a4e582597ce3b8d8eb9fe18b7268f91c00ca907730b25d31af8356df0d732871"
+
+[[files]]
+file = "config/industrialforegoing/item-core.toml"
+hash = "2501dec928c53b7a8a71f05bb3bdafe597d949a05d4915840e26d5ef1cec8352"
+
+[[files]]
+file = "config/industrialforegoing/machine-agriculture-husbandry.toml"
+hash = "2db58061b82cec99a8f69bd64dbc8edc1d4ade5b965ce39edfb219f16191ad72"
+
+[[files]]
+file = "config/industrialforegoing/machine-core.toml"
+hash = "ef93ccd02efd0346144d6112b54f10bfaf4a2acbfde01cd51313e48a20f99c34"
+
+[[files]]
+file = "config/industrialforegoing/machine-generator.toml"
+hash = "7b868cb0a773ed208e676c188073437ab5b7ef35c0ce0dd9a55018f34f7bf480"
+
+[[files]]
+file = "config/industrialforegoing/machine-misc.toml"
+hash = "fa8b8b1d39b1d0752ad3f12b8b7fbb36fb55391aafe287988bd3ec9e6ec3780c"
+
+[[files]]
+file = "config/industrialforegoing/machine-resource-production.toml"
+hash = "a370b0dfd1bc1b18a1f8f416767daa058c61ab6ea086d160aa0b3b1443b9defe"
+
+[[files]]
+file = "config/industrialforegoingsouls/industrialforegoing-souls-client.toml"
+hash = "1d6e1b2b673ac9e079a0744edcc023e7f56952234a10464d0aa0b7abf2d87af2"
+
+[[files]]
+file = "config/industrialforegoingsouls/industrialforegoing-souls-machines.toml"
+hash = "d063761b583b9a2c089ee5bb9ea8144ec864efe79111d40cfc657ad64534ceb3"
 
 [[files]]
 file = "config/integratedcrafting-common.toml"
@@ -6541,6 +6593,10 @@ file = "config/playershells-common.toml"
 hash = "25214ffffbdab5511ba60d2abb67171bcbe877e2c4046aec5fe96dc1babc6129"
 
 [[files]]
+file = "config/polylib.json"
+hash = "504fd79c09971c716c715eb3f92768e025325e2e2a3c4a17892a3e74c31de32c"
+
+[[files]]
 file = "config/powah.json5"
 hash = "aeaedba1a7b7732e561467f71b136e5cade50ae561ae217361271fe5efbf87b2"
 
@@ -6771,6 +6827,10 @@ hash = "a4188329838f7e91d061358864a1e8d5b400638c2344210dcaf7be30db2f337f"
 [[files]]
 file = "config/sfm-server.toml"
 hash = "cc58cf665ba7e253280d029a56d13f0536e7fb56a1e9743f9ac93ffe68cc99eb"
+
+[[files]]
+file = "config/shrink.json5"
+hash = "f425d766957c85beb2a952855341b93ba2992dfb39a7cab079d685a720fcf961"
 
 [[files]]
 file = "config/silentgear-client.toml"
@@ -7069,6 +7129,10 @@ file = "config/trainingdummy-common.toml"
 hash = "bfcbcfc4c3cb5e4f97f391de87a798c2175f196881e7ba39dd96f808b95be961"
 
 [[files]]
+file = "config/transfer_labels/transfer_labels.toml"
+hash = "783a015912f4636e13d3e2f4865022a0e8dab61becfb838fbd9429b9b3e085ae"
+
+[[files]]
 file = "config/transition.json"
 hash = "60420a41571a4658b91babfa2b47d6fefb7c1766eeea969f51ff98ab34c2431c"
 
@@ -7223,6 +7287,10 @@ hash = "dc7468178bf85e2051c37553db4129ee331af8bac3bceb99f1f46c21b3e113f4"
 [[files]]
 file = "config/xnet-server.toml"
 hash = "652949e4b218bd56d55b4a12d10d9d4257d5dcd35b59d8ae408468d43161d20c"
+
+[[files]]
+file = "config/xycraft/core-client.toml"
+hash = "7949bf247d6103b848628b675f9630430269a13a47f18220fb089554f3f43c42"
 
 [[files]]
 file = "config/yacl.json5"
@@ -15294,27 +15362,27 @@ hash = "78642312bc206f301b2b0fc1b149e71f3fd52a9655ecd5b34e0b9e2014ea9fb7"
 
 [[files]]
 file = "kubegroovy/dynamic_data/industrialforegoing/recipe/laser_drill_ore/raw_materials/azure_silver.json"
-hash = "895e87b7e6b4891a98768bb2feebca517fd15b4db067713f5151c154f020014e"
+hash = "7652b9f12e6502f5d8f8dae61b1f533a3cdf01eaa079977e54d4e140445587e2"
 
 [[files]]
 file = "kubegroovy/dynamic_data/industrialforegoing/recipe/laser_drill_ore/raw_materials/glowstone_dust.json"
-hash = "88cae2e7d369b72d9a6188bd4f02e852f1733f5f6efedc9001b1bbe45b4a9f4f"
+hash = "47dc2654b20da62e4b68b1959da9bf33db6ddf5a28599caa8565256ab11bedae"
 
 [[files]]
 file = "kubegroovy/dynamic_data/industrialforegoing/recipe/laser_drill_ore/raw_materials/obsidian.json"
-hash = "884d42c8e92032d4bfaf7a5fe50e6a7b3f03709df73b96def08ad1b334559cd4"
+hash = "dbfd3b02389a1f1d3145bb5619d1296d802fc3979777bace4d6a8c825d569ba5"
 
 [[files]]
 file = "kubegroovy/dynamic_data/industrialforegoing/recipe/laser_drill_ore/raw_materials/raw_allthemodium.json"
-hash = "c4e592820886a5c92e9ac965801143f81486202740687dab6c357aefde27b2a6"
+hash = "d72625fd14399930d7b9c6db47a7a69bea44159fc68034b794d84a8d845d5518"
 
 [[files]]
 file = "kubegroovy/dynamic_data/industrialforegoing/recipe/laser_drill_ore/raw_materials/raw_unobtainium.json"
-hash = "eb05236a68ce846947d63041c67fba8a0a5d2dea73e0fb512b390103e4fd05e8"
+hash = "848c3e6173037fae937c705e09c79ada8ce4c968600c623ca1f3bc7c55a3d491"
 
 [[files]]
 file = "kubegroovy/dynamic_data/industrialforegoing/recipe/laser_drill_ore/raw_materials/raw_vibranium.json"
-hash = "6967a5e9f829c4ed847bac0544d0c5746d5f3cfbf0a18aefb8ac06faeb014128"
+hash = "1b977389956be267745be9d70b7122dedbfd091408608ad5e8944cb7e05e3861"
 
 [[files]]
 file = "kubegroovy/dynamic_data/industrialforegoing/recipe/stonework_generate/deepslate.json"
@@ -15970,7 +16038,7 @@ hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
 [[files]]
 file = "kubegroovy/dynamic_data/xycraft_machines/recipe/extractor/enderio/grains_of_infinity_campfire.json"
-hash = "2d9de97145e259440f86f32b832cbfbb1f742cc24082e51f22baf8d953cf2246"
+hash = "d6843c68b6854bc3f59aaf4d9786d4036277b50c4192eea33f0614c12692e7d8"
 
 [[files]]
 file = "kubegroovy/dynamic_data/xycraft_world/neoforge/biome_modifier/ore_aluminum.json"
@@ -16242,7 +16310,7 @@ hash = "6899adce452f4186056673332f729dfb3a23e991e7878e5c9e3b96966b0c14cf"
 
 [[files]]
 file = "kubegroovy/server_scripts/recipes/integrateddynamics/basin.groovy"
-hash = "090d87cb88d82d40434b8f2325570cd0cae87a3d8d4abf90aad2f8d6878aabac"
+hash = "694c5aa8bd1b87b6165cee77cdc2a082b6e3d70c6def27e2af67ea9b927c4583"
 
 [[files]]
 file = "kubegroovy/server_scripts/recipes/integrateddynamics/squeezer.groovy"
@@ -16310,7 +16378,7 @@ hash = "8b90b5340808eae80a87e4994e4d3e257fd9fb0166c0a0877747abac512b9a59"
 
 [[files]]
 file = "kubegroovy/server_scripts/recipes/mysticalagriculture/fusion_crafting.groovy"
-hash = "9f299b18bfff15669a8d2b582e10c93882a3577bf3e305a42e6477af0fc68552"
+hash = "7361b947a2739919f0e6e05df1d368109ccf3b2aec2babc9da03d388060d9d68"
 
 [[files]]
 file = "kubegroovy/server_scripts/recipes/mysticalagriculture/mysticalcustomization_agritech.groovy"
@@ -16677,6 +16745,14 @@ file = "kubegroovy/server_scripts/vrsmp/pvp_toggle.groovy"
 hash = "eb83e4269397eae997ac9efcfee99e1446e0431176161df5301de74a9ec9edce"
 
 [[files]]
+file = "kubegroovy/server_scripts/vrsmp/quest_placeholder_restore.groovy"
+hash = "00d8ff68fb4bc4427a50ebc59904daf68419723b29d2c52f0cb9103657670f49"
+
+[[files]]
+file = "kubegroovy/server_scripts/vrsmp/xycraft_ore_tags.groovy"
+hash = "e2c149b0d55bec00654b8ad620785033351837cb59d5aba7c28ea3771b9b6b58"
+
+[[files]]
 file = "kubegroovy/startup_scripts/behaviors/iceandfire_pearls.groovy"
 hash = "221d898309d46974a45ac1b7f3d64b71d3ea393e810d87e49631879bb83fa435"
 
@@ -16907,6 +16983,11 @@ hash = "f6abf30614bd921bf6827598747d5900be89ae5006c327a2d1f8826b668b3cfa"
 metafile = true
 
 [[files]]
+file = "mods/applied-flux.pw.toml"
+hash = "d9ea821a13873ed164e51568b2b9c901494abaaedbfc4cec414e294932ab7954"
+metafile = true
+
+[[files]]
 file = "mods/applied-thaumaturge.pw.toml"
 hash = "fc2c9a4da4021bd9ec99b9ff172c3b4b4e8f4957b7bd099f1a0e4635ed792afa"
 metafile = true
@@ -17134,6 +17215,11 @@ metafile = true
 [[files]]
 file = "mods/construction-sticks.pw.toml"
 hash = "391cf7f1a4d432eaf8e5c649e80ba5df2da11402ead2a1b4121dcf35d4543fd8"
+metafile = true
+
+[[files]]
+file = "mods/context-matters.pw.toml"
+hash = "7450757aa47fff1037bdc318003dc41381a6caaa50de44b58d3300e615c2e374"
 metafile = true
 
 [[files]]
@@ -17604,6 +17690,16 @@ metafile = true
 [[files]]
 file = "mods/in-world-recipes.pw.toml"
 hash = "3080823aa31d17268950edb4148e7a940f1dacda840d8e38c750ae18312df653"
+metafile = true
+
+[[files]]
+file = "mods/industrial-foregoing-souls.pw.toml"
+hash = "015071b02c4f105707d2065805a4755e34f6e94a3aa36e18898dde1e6f392d1e"
+metafile = true
+
+[[files]]
+file = "mods/industrial-foregoing.pw.toml"
+hash = "9831d955f8a779cbfe26cfa7a5d5bb1d868191b7ed4668d96288f77dbd6e2707"
 metafile = true
 
 [[files]]
@@ -18102,6 +18198,11 @@ hash = "3aee638c4339dce4c77b3339e74e15da5b602c302e233bfa43ea4d7dd1816869"
 metafile = true
 
 [[files]]
+file = "mods/pipe-graph.pw.toml"
+hash = "60a76fc0d0a808af206841685717d914408692e5365440bc04f34499cac0c72b"
+metafile = true
+
+[[files]]
 file = "mods/pipez.pw.toml"
 hash = "f0419946c97099f88c5d78523915a02859e4f7bcf91cfaa69c4611ce3b72ea48"
 metafile = true
@@ -18119,6 +18220,11 @@ metafile = true
 [[files]]
 file = "mods/player-shells.pw.toml"
 hash = "5e341370e40d1b00ff913247270203afcba5acce26ba7ce873e945add8b8b844"
+metafile = true
+
+[[files]]
+file = "mods/polylib.pw.toml"
+hash = "ec9041a7a4280582367e578157efaf49a59b50fedf7e9cd89f554f44a1fc10f7"
 metafile = true
 
 [[files]]
@@ -18324,6 +18430,11 @@ metafile = true
 [[files]]
 file = "mods/shogi.pw.toml"
 hash = "e9017246cfc4efd7c31ddb3bb75fcf0f7cde28a97ad1ff61c462eef5f60a3f1d"
+metafile = true
+
+[[files]]
+file = "mods/shrink.pw.toml"
+hash = "487479ced705c11bb8571e47cd04bc4ab05fec7d50625120a3492fda609c272c"
 metafile = true
 
 [[files]]
@@ -18562,6 +18673,11 @@ hash = "5ac689c49cc18f43340e2f2561b6e09536acd5567da102ae8b3a10fc057888ca"
 metafile = true
 
 [[files]]
+file = "mods/transfer-labels.pw.toml"
+hash = "9b73546da383b2747e983c7098e123113c1688a50aeb3a7cd9197d1c6e5911da"
+metafile = true
+
+[[files]]
 file = "mods/transmog.pw.toml"
 hash = "cc21c35fcb30c17b5c0d42da7efbec105e8f028a15428e0f017044a120ea0827"
 metafile = true
@@ -18627,6 +18743,11 @@ hash = "4dc290d7ba3606866dc83bf07ba0f3894329d0238f2df1fcd73dcb06e74c77ff"
 metafile = true
 
 [[files]]
+file = "mods/volumetrics.pw.toml"
+hash = "6376594439625de023c50ef4307ec0f98f3104c2ab68ae92db811b7a772522aa"
+metafile = true
+
+[[files]]
 file = "mods/wavey-capes.pw.toml"
 hash = "ec39a727a2ec0e645de33a7e26980de9ffc7e5115e2ca605abec0afd6b041a81"
 metafile = true
@@ -18664,6 +18785,21 @@ metafile = true
 [[files]]
 file = "mods/xnet.pw.toml"
 hash = "2329cf5563db5e39f5c7316a82dca11a54df99279461d1eba930da894747ed9c"
+metafile = true
+
+[[files]]
+file = "mods/xycraft-machines.pw.toml"
+hash = "88c7481164ea0b84dcdb0dfe0c31eba02ed54b272a06575b7fa759226f404bf6"
+metafile = true
+
+[[files]]
+file = "mods/xycraft-world.pw.toml"
+hash = "6dca46ebf5b2a695984ef76e11627f7755925d1dec19553c69d658dc81152f7a"
+metafile = true
+
+[[files]]
+file = "mods/xycraft.pw.toml"
+hash = "90829a144980e4b536f4cedca6c1528562be664ae7a737ee8d54b67a8c25de2d"
 metafile = true
 
 [[files]]

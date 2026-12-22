@@ -767,11 +767,8 @@
           id: "0B123D1F8C297D24",
           type: "item",
           item: {
-            id: "ftbquests:missing_item",
+            id: "industrialforegoing:mob_duplicator",
             count: 1,
-            components: {
-              "ftbquests:missing_item": "industrialforegoing:mob_duplicator",
-            },
           },
         },
       ],
