@@ -15342,7 +15342,11 @@ hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
 [[files]]
 file = "kubegroovy/dynamic_data/index.json"
-hash = "15ba351ccafb55f173a06f2f6a5874d33bd9b855f27a4f69cec91a278337bfeb"
+hash = "a2248ee21919475dbd4833f6e63da431e330a508bda4e2b977f4b0e3b4bb9c68"
+
+[[files]]
+file = "kubegroovy/dynamic_data/industrialforegoing/curios/entities/entities.json"
+hash = "e133cb3438c5a30ea4961bcee328efe55514140394524415819bcd46c972b395"
 
 [[files]]
 file = "kubegroovy/dynamic_data/industrialforegoing/kubejs/kjs71/recipe_schema/dissolution_chamber.json"
