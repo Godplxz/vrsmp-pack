@@ -169,6 +169,10 @@
       "part": true,
       "squeezer": true
     },
+    "xycraft": {
+      "energy_pipe_debug": true,
+      "extractor_component": true
+    },
     "mysticalagradditions": {
       "infused_farmland": true
     },

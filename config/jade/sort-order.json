@@ -197,5 +197,8 @@
   "twilightforest:chiseled_bookshelf_spawner": null,
   "twilightforest:drying_rack": null,
   "twilightforest:quest_ram_wool": null,
-  "witchery:cauldron_brew": null
+  "witchery:cauldron_brew": null,
+  "xycraft:energy_pipe_debug": null,
+  "xycraft:extractor_component": null,
+  "xycraft:extractor_output": null
 }

@@ -28,14 +28,26 @@ try {
   console.log("[graphics] could not read " + STATE_FILE + ", treating as first launch: " + e)
 }
 
+// KubeGroovy's sandbox refuses to hand some screens to scripts (for example the
+// "Connecting to server" screen, shown first when the game joins a server at launch).
+// Reading mc.screen then throws, which would crash the game, so treat that as
+// "not on the title screen yet" and look again next tick.
+def onTitleScreen = { mc ->
+  try {
+    return mc.screen instanceof TitleScreen
+  } catch (e) {
+    return false
+  }
+}
+
 if (appliedVersion < VERSION) {
   def done = false
   $NativeEvents.onEvent(ClientTickEvent.Post, (event) -> {
     if (done) return
     def mc = Minecraft.getInstance()
-    // Wait until loading has finished and the title screen (or a world) is showing.
+    // Wait until loading has finished and a world or the title screen is showing.
     if (mc.getOverlay() != null) return
-    if (!(mc.screen instanceof TitleScreen) && mc.level == null) return
+    if (mc.level == null && !onTitleScreen(mc)) return
     done = true
     // A script error must never crash the game: log it and carry on.
     try {

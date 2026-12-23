@@ -1382,7 +1382,7 @@ hash = "15fafb7fc5c19f7c59c7a3d56d70091195a10053454b3c7f54271df97b7e16d9"
 
 [[files]]
 file = "config/c2me.toml"
-hash = "b0bcca202a36b15fc41e0da2f3ba9b1dd81a43aed3ba4ab8955a6242522f99ab"
+hash = "a585ca415c7e096eacf1ccaef7e4f10107bc109602261205df9c568d4ac16afa"
 
 [[files]]
 file = "config/cabletiers-common.toml"
@@ -6050,19 +6050,19 @@ hash = "085ae084a98180d4659ef60f9cf91281152a6e7b74a5a76c53f86e4f8f0d17f9"
 
 [[files]]
 file = "config/jade/jade.json"
-hash = "5c293b4c66314d7b28195684f38c4a1994533d781a5170b6037f78225ae85248"
+hash = "2cf3af61f1758c12a3b622211eba6f2f392b2a9abae75a504e7b5c0e01ba69c1"
 
 [[files]]
 file = "config/jade/profiles/1/jade.json"
-hash = "4d72c3c7e571f1fa528ddf270430751f0409cb98f4ac598f8a4b39d8ec101552"
+hash = "e3df3f57ec53ceb33579e38d39a2e6b82158a9d7f2a6cf4db71b5821e6a1aa24"
 
 [[files]]
 file = "config/jade/profiles/2/jade.json"
-hash = "f03e3a517301122daff2c838577058fdf560daa45fe752200070b82397a62f4c"
+hash = "e028356844f3cc1fde04944ffaad9307407e28dbce08c2d49ae7bfcb272024d0"
 
 [[files]]
 file = "config/jade/profiles/3/jade.json"
-hash = "1d664681f0f28c1e143400338e67be88f101da0d7441faaddeffafac25f4c1e1"
+hash = "11d87fa8be2f330157c27b11a204afc455f75af311fadcf206961dc841945003"
 
 [[files]]
 file = "config/jade/server-plugin-overrides.json"
@@ -6070,7 +6070,7 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "config/jade/sort-order.json"
-hash = "a25a1102fcd39f95e2299a23a6f25c6f49d3576a1d53d911232f811f86c1dc2d"
+hash = "468998f8afcd23eff3f1cddbc3f0f0b59d0e8642d377a536a42274054136d76d"
 
 [[files]]
 file = "config/jamlib/known_suspicious_jars.txt"
@@ -6102,7 +6102,7 @@ hash = "e64349cae34367965848d7fb390dcd6a52d23c012c4711005a70084d958cee67"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "29c5bbc584459277e7c245086b64c9db086a9aa89672fecfe04a8cc9f21bcc50"
+hash = "bd3fb2c57f381e3f2d1029cabdc8cd2442110be55781e8482d0407dc0c042312"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -6118,7 +6118,7 @@ hash = "f7c830d1dc4810911051628f7a182bb2750da0681fe04e4feff40e99fa1ddfd0"
 
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
-hash = "57d6d7ab2dd55057b149136a3a11e76dc1493114ec5ffb634e5814a57547fcd1"
+hash = "1a5dcee11ee7cd46a73e03b00b133dee5752c055d9e865756100ad65380e3db9"
 
 [[files]]
 file = "config/jei/jei-client.ini"
@@ -6566,7 +6566,7 @@ hash = "6ffd90806e1a3db9973420dfa20a66a0a9bc1f41fc3585b869d70615d7ac50aa"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "d24c89660a8028342e1736f5a9b953f886df491e98bd00748c541ca7c0ef6693"
+hash = "24a7063941abc3e3aca7755d0109d63b07a178a7965346ffcc385bf91b07edb8"
 
 [[files]]
 file = "config/packingtape-server.toml"
@@ -14454,11 +14454,11 @@ hash = "e112a2093babd739ac703b558e9fe8ae80ac91e12c13dd2e74b160480fb856e0"
 
 [[files]]
 file = "kubegroovy/client_scripts/vrsmp/low_graphics.groovy"
-hash = "f29a1da91e2ac3e3c2375c9509c33d05de0f8893c94cae3b3d8e319cdd9df053"
+hash = "4c5a766eff27ba93a7244bb44d3f5a75bcc5a376cfd6d92417f31f5b9a6dc281"
 
 [[files]]
 file = "kubegroovy/client_scripts/vrsmp/memory_check.groovy"
-hash = "0c3df9d5ae8ce8fe3090ac1f59e7d3fbeccc70409f2510472abc0a4b1eab2b1d"
+hash = "ed0c310a4a08854d6aa55e85b6f62e562858a301dd2d5092c47ba333e79c0001"
 
 [[files]]
 file = "kubegroovy/client_scripts/vrsmp/nametags.groovy"
@@ -16753,6 +16753,14 @@ file = "kubegroovy/server_scripts/vrsmp/death_tag_cleaner.groovy"
 hash = "b64175f1ff085b93ed4f478bc6e524a9540242f4ade5d1c2f12ff233ad9de452"
 
 [[files]]
+file = "kubegroovy/server_scripts/vrsmp/no_dead_damage.groovy"
+hash = "8e34576289d93166302f945f5a344d723c4f9a65489bac6f549f8cd401ef1989"
+
+[[files]]
+file = "kubegroovy/server_scripts/vrsmp/no_mannequins.groovy"
+hash = "cc21b3a7aecdab281cfb20d1ba6aba6008d169e3cf949259cd23c952d941873c"
+
+[[files]]
 file = "kubegroovy/server_scripts/vrsmp/pvp_toggle.groovy"
 hash = "eb83e4269397eae997ac9efcfee99e1446e0431176161df5301de74a9ec9edce"
 
@@ -18566,7 +18574,7 @@ metafile = true
 
 [[files]]
 file = "mods/step-crafter.pw.toml"
-hash = "3d7424d717fd0411115c0b063e48101b261b13b9653b3db3c2326e5132548560"
+hash = "d690f05d49d486aa126efeaba42bd4fe2079bad72b863b3e4c2d84edeb1aa762"
 metafile = true
 
 [[files]]
